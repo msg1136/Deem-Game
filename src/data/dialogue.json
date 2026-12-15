@@ -1,0 +1,5374 @@
+{
+  "title": "دِيم وسر الوادي المنسي — نص الحوارات",
+  "status": "نص للتسجيل والدمج، لا يحتوي ملفات صوتية مسجلة",
+  "language": "العربية الفصحى المبسطة",
+  "characters": {
+    "دِيم": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+    "ورّوق": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+    "الجدة": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+    "حارس الجذور": "عميق وبطيء، مع تعب وارتباك في البداية، دون صراخ مرعب.",
+    "العم بندق": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+    "الخباز": "ودود ومطمئن، يضحك مع ورّوق.",
+    "طفلة الأرنب": "مرحة وواثقة حين تشرح طرق القرية.",
+    "غيمة النعاس": "ناعسة، جملها تتخللها تثاؤبات خفيفة.",
+    "لولو": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+    "فلفل": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+    "سارق الألوان": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+    "نيلو": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+    "مشمش": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+    "دوّامة النهر": "إيقاع متأرجح مرتبك، ثم هادئ عند انحسار الماء.",
+    "أم الحوت": "رقيق ورنان وبطيء، مع مساحة بين الكلمات.",
+    "توتة": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+    "ملك الصقيع": "جهوري ودود في أساسه، يحتج كأنه طفل يحمي لعبته.",
+    "نعاسة": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+    "الفأر": "صغير وسريع الكلام، يبتهج بعد المساعدة.",
+    "البطريق": "متردد لكن متحمس للمحاولة.",
+    "التنين الصغير": "خجول، ثم ضحكة قصيرة عند لمس الفقاعة.",
+    "النجمة الصغيرة": "خافت لكنه مسموع، يزداد ثقة بعد إضاءة المصابيح.",
+    "الجدة الصغيرة": "صوت طفلة دافئة، يربط أداؤها بنبرة الجدة الحالية.",
+    "نيلو الصغير": "مرح وخفيف في الذكرى، دون الحزن الذي في الحاضر.",
+    "آكل الأحلام": "حالم ومشتت، يتعامل مع الصور كأنها أشياء تتطاير منه.",
+    "مشاغب الفوانيس": "مقدم عرض احتفالي، حماسي ومطمئن."
+  },
+  "scenes": [
+    {
+      "id": "s01_m01",
+      "stage": 1,
+      "segment": 1,
+      "title": "سور البداية",
+      "story_purpose": "الزهرة توقظ الورقة؛ أول دليل إلى الوادي",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m01_l01",
+          "speaker": "الجدة",
+          "display_name": "الجدة",
+          "text": "هذه الزهرة هدية من صديق قديم.",
+          "voice_direction": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+          "actor_id": "actor_03",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل كان صديقك طائرًا؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l03",
+          "speaker": "الجدة",
+          "display_name": "الجدة",
+          "text": "كان سيغضب لو سمعك!",
+          "voice_direction": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+          "actor_id": "actor_03",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "آآتشو! أنتِ تدغدغينني!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l05",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ورقة تتكلم؟!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l06",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وأعرف القفز أيضًا! آه… أين هبطت؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l07",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "داخل حقيبتي!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m01_l08",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "مكان جميل. هل فيه بسكويت؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m02",
+      "stage": 1,
+      "segment": 2,
+      "title": "حديقة البذور",
+      "story_purpose": "مخلوقات البستان تحمي البذور التي بعثرتها العاصفة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m02_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "العاصفة بعثرت بذور الشجرة هنا.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لنعِدها إلى مكانها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m02_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "انتبهي، هذا الصغير يرمي الأوراق!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m03",
+      "stage": 1,
+      "segment": 3,
+      "title": "طاحونة الريح الصغيرة",
+      "story_purpose": "بذرة أولى تعيد نبض أحد جذور الباب",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m03_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الطاحونة لا تتحرك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m03_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "جربي هذا الزر الكبير.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m03_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ها هي البذرة الأولى!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m04",
+      "stage": 1,
+      "segment": 4,
+      "title": "سقف الحظيرة",
+      "story_purpose": "ارتفاع الحظيرة يتيح رؤية الساقية الجافة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m04_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأقفز قبلك لأريكِ الطريق!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لكن الطريق من هنا!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m04_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أعرف! كنت أختبره فقط.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m05",
+      "stage": 1,
+      "segment": 5,
+      "title": "كهف الفطر",
+      "story_purpose": "الفطر نما قرب جذور فقدت ماءها",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m05_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذا الفطر يشبه الوسادة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m05_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "لكنه يقفز أعلى منها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m05_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "واااو! مرة أخرى!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m06",
+      "stage": 1,
+      "segment": 6,
+      "title": "مجرى الساقية",
+      "story_purpose": "إعادة الماء تكشف البذرة الثانية",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الجذور عطشى. الماء لا يصل إليها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m06_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هذه العجلة تفتح الساقية.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m06_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الماء عاد! والبذرة الثانية هنا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m07",
+      "stage": 1,
+      "segment": 7,
+      "title": "جذع البلوط المجوّف",
+      "story_purpose": "ارتفاع الجذع يكشف اتجاه نور البذرة الأخيرة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m07_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "انظري إلى الضوء بين الأغصان.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "يمكننا الصعود من داخل الجذع.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m07_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأحرس الحقيبة من هنا.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m08",
+      "stage": 1,
+      "segment": 8,
+      "title": "جسر القرع",
+      "story_purpose": "جسر القرع يتجاوز حافة قطعتها الجذور",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m08_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الرافعة مرتفعة جدًا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m08_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وهذا الصندوق ينتظر من يدفعه!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m08_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الآن أستطيع الوصول.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m09",
+      "stage": 1,
+      "segment": 9,
+      "title": "ممر الجذور المتشابكة",
+      "story_purpose": "عودة البذرة الثالثة توقظ الحارس المحاصر بالغبار",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m09_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "وجدنا البذرة الثالثة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m09_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الشجرة تتحرك… هيا نعد إليها.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m10",
+      "stage": 1,
+      "segment": 10,
+      "title": "عودة نحو الشجرة",
+      "story_purpose": "الحارس المضطرب يحرك الجذور، فتسبقها دِيم إلى جذعه",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m10_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الجذور خلفنا!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m10_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "اقفز إلى حقيبتي!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m10_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وصلت قبل أن تنهي الجملة!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m11",
+      "stage": 1,
+      "segment": 11,
+      "title": "ساحة حارس الجذور",
+      "story_purpose": "نور الزهرة يكشف عقدة الغبار ويسمح بالمرور",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m11_l01",
+          "speaker": "حارس الجذور",
+          "display_name": "حارس الجذور",
+          "text": "ارجعا! الطريق مغلق.",
+          "voice_direction": "عميق وبطيء، مع تعب وارتباك في البداية، دون صراخ مرعب.",
+          "actor_id": "actor_04",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أعدنا بذورك وماءك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m11_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الغبار على صدره يلمع!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m11_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأضيئه بزهرتي.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s01_m12",
+      "stage": 1,
+      "segment": 12,
+      "title": "بوابة الوادي",
+      "story_purpose": "هدية الحارس تتيح الهبوط إلى القرية",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s01_m12_l01",
+          "speaker": "حارس الجذور",
+          "display_name": "حارس الجذور",
+          "text": "هذه الزهرة… أعرف من كان يحملها.",
+          "voice_direction": "عميق وبطيء، مع تعب وارتباك في البداية، دون صراخ مرعب.",
+          "actor_id": "actor_04",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m12_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "جدتي أعطتني إياها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m12_l03",
+          "speaker": "حارس الجذور",
+          "display_name": "حارس الجذور",
+          "text": "خذي مظلّتي. ستحملك إلى الوادي.",
+          "voice_direction": "عميق وبطيء، مع تعب وارتباك في البداية، دون صراخ مرعب.",
+          "actor_id": "actor_04",
+          "audio_asset": null
+        },
+        {
+          "id": "s01_m12_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أسمع جرسًا! هذا طريق بيتي!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m01",
+      "stage": 2,
+      "segment": 1,
+      "title": "ساحة النعاس",
+      "story_purpose": "العم بندق يحدد مشكلة الأجراس والغابة النائمة",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m01_l01",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "ورّوق! أين كنت؟",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m01_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أبحث عن المساعدة. وهذه دِيم!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m01_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لماذا ينام الجميع؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m01_l04",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "أجراسنا سكتت، والغيمة لا تتركنا نصحو.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m02",
+      "stage": 2,
+      "segment": 2,
+      "title": "مخبز السلال",
+      "story_purpose": "مساعدة الخباز تمنح الطريق إلى أول جرس",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m02_l01",
+          "speaker": "الخباز",
+          "display_name": "الخباز",
+          "text": "سلالي عالقة، والخبز سيبرد!",
+          "voice_direction": "ودود ومطمئن، يضحك مع ورّوق.",
+          "actor_id": "actor_06",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأرفعها لك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m02_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأساعد في تذوق الخبز.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m02_l04",
+          "speaker": "الخباز",
+          "display_name": "الخباز",
+          "text": "الجرس الأول فوق مدخنتي.",
+          "voice_direction": "ودود ومطمئن، يضحك مع ورّوق.",
+          "actor_id": "actor_06",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m03",
+      "stage": 2,
+      "segment": 3,
+      "title": "مدخنة الخباز",
+      "story_purpose": "رنين الجرس الأول يحرك بعض نوافذ القرية",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m03_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذا هو! هل أقرعه؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m03_l02",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "بلطف، يا دِيم!",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m03_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "استيقظت نافذة! أقصد… من خلفها.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m04",
+      "stage": 2,
+      "segment": 4,
+      "title": "شارع الغسيل",
+      "story_purpose": "الغسيل طريق سكان القرية القديم بين الأسطح",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m04_l01",
+          "speaker": "طفلة الأرنب",
+          "display_name": "طفلة الأرنب",
+          "text": "حبال الغسيل تصل إلى البرج.",
+          "voice_direction": "مرحة وواثقة حين تشرح طرق القرية.",
+          "actor_id": "actor_07",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تتحملني؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m04_l03",
+          "speaker": "طفلة الأرنب",
+          "display_name": "طفلة الأرنب",
+          "text": "نقفز عليها كل صباح.",
+          "voice_direction": "مرحة وواثقة حين تشرح طرق القرية.",
+          "actor_id": "actor_07",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m04_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأحاول ألا أرتدي الملاءة.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m05",
+      "stage": 2,
+      "segment": 5,
+      "title": "حديقة الساعات",
+      "story_purpose": "إصلاح الترس يسمح برفع الجرس التالي",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m05_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الترس يدور بسرعة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m05_l02",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "هذا المقبض يوقفه قليلًا.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m05_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ننتظر… ثم نعبر!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m06",
+      "stage": 2,
+      "segment": 6,
+      "title": "برج الجرس الغربي",
+      "story_purpose": "عودة الجرس الثاني تكشف ظلًا فوق الغيمة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الجرس الثاني عاد!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m06_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ما ذلك الظل فوق الغيمة؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m06_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سقط شيء أزرق. سأحتفظ به.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m07",
+      "stage": 2,
+      "segment": 7,
+      "title": "سوق الوسائد",
+      "story_purpose": "مساعدة الأرنب تفتح المرور عبر منزله",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m07_l01",
+          "speaker": "طفلة الأرنب",
+          "display_name": "طفلة الأرنب",
+          "text": "وسادتي في طريق البيت!",
+          "voice_direction": "مرحة وواثقة حين تشرح طرق القرية.",
+          "actor_id": "actor_07",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "تعالي، سأساعدك على العبور.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m07_l03",
+          "speaker": "طفلة الأرنب",
+          "display_name": "طفلة الأرنب",
+          "text": "باب منزلنا يفتح على الشرفة التالية.",
+          "voice_direction": "مرحة وواثقة حين تشرح طرق القرية.",
+          "actor_id": "actor_07",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m08",
+      "stage": 2,
+      "segment": 8,
+      "title": "ممر الفوانيس",
+      "story_purpose": "نور الفوانيس يرسم مسار الصعود إلى الجرس الأخير",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m08_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الفوانيس ترسم الطريق.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m08_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأفتح مظلّتي عند الهواء.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m08_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أنا أيضًا أريد مظلّة بحجم ورقة!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m09",
+      "stage": 2,
+      "segment": 9,
+      "title": "شرفة الشجرة العليا",
+      "story_purpose": "الجرس الثالث يهتز وتهبط ريشة الظل قرب دِيم",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m09_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذا الجرس الثالث.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m09_l02",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "جيد! عودي إلى الساحة.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m09_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أظن أن الغيمة سمعتنا.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m10",
+      "stage": 2,
+      "segment": 10,
+      "title": "مطر الوسائد",
+      "story_purpose": "أول رنين مجتمع يوقظ وسائد الغيمة فتتساقط",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m10_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الوسائد تتساقط!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m10_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "مكان الهبوط يلمع. ابتعدي عنه!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m11",
+      "stage": 2,
+      "segment": 11,
+      "title": "مواجهة غيمة النعاس",
+      "story_purpose": "الغيمة تحاول إسكات الصوت حتى تُبدد عقدة الغبار",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m11_l01",
+          "speaker": "غيمة النعاس",
+          "display_name": "غيمة النعاس",
+          "text": "من يقرع أجراسي؟ أريد النوم!",
+          "voice_direction": "ناعسة، جملها تتخللها تثاؤبات خفيفة.",
+          "actor_id": "actor_08",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "وأهل القرية يريدون الصباح.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m11_l03",
+          "speaker": "غيمة النعاس",
+          "display_name": "غيمة النعاس",
+          "text": "فقاعة أخيرة… ثم أنام.",
+          "voice_direction": "ناعسة، جملها تتخللها تثاؤبات خفيفة.",
+          "actor_id": "actor_08",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m11_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "النور يبعد الغبار عنها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s02_m12",
+      "stage": 2,
+      "segment": 12,
+      "title": "صباح صغير",
+      "story_purpose": "جرس دِيم يفتح الغابة التي يخرج منها اللون الأصفر",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s02_m12_l01",
+          "speaker": "غيمة النعاس",
+          "display_name": "غيمة النعاس",
+          "text": "ما أروع هذا النسيم!",
+          "voice_direction": "ناعسة، جملها تتخللها تثاؤبات خفيفة.",
+          "actor_id": "actor_08",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m12_l02",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "خذي هذا الجرس يا دِيم.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m12_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تعرف هذه الريشة؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m12_l04",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "أعرف صاحبها… كان صديقًا عزيزًا.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s02_m12_l05",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "أمسكوا الأصفر! إنه يهرب!",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m01",
+      "stage": 3,
+      "segment": 1,
+      "title": "عتبة الغابة الرمادية",
+      "story_purpose": "لولو تشرح اختباء الألوان والطريق الناقص",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m01_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "ابتعدي! الأصفر يعطس!",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m01_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "آآه! هل أصبحت موزة؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m01_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أصبحت أصفر تمامًا!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m01_l04",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "الحرباء خبأت ألواننا. ساعداني على استعادتها.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m02",
+      "stage": 3,
+      "segment": 2,
+      "title": "حديقة اليرقات",
+      "story_purpose": "فرشاة مستعارة تكشف أول منصة رمادية",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m02_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "هذه فرشاتي. لوني الورقة أمامك.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "صارت منصة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m02_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل ترسمين لي شطيرة أيضًا؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m03",
+      "stage": 3,
+      "segment": 3,
+      "title": "بركة الأصفر",
+      "story_purpose": "عودة الأصفر تفتح زهرات البركة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m03_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الأزهار مغلقة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m03_l02",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "افتحي الماء، وستستيقظ.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m03_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ظهر الأصفر في قلب الزهرة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m04",
+      "stage": 3,
+      "segment": 4,
+      "title": "ثمار التوت",
+      "story_purpose": "ثمار التوت تحمل اللون الذي تجمعه الحرباء",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m04_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هذه الثمرة تمشي!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "إنها خنفساء تحمل التوت.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m04_l03",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "انتظري حتى تنتهي اندفاعتها.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m05",
+      "stage": 3,
+      "segment": 5,
+      "title": "محطة لولو",
+      "story_purpose": "لولو تعلم دِيم رسم قنطرة تصل أجزاء المسار",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m05_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ينتهي الطريق هنا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m05_l02",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "ارسمي بين النقطتين اللامعتين.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m05_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "جسر بألوان قوس قزح! أعجبني.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m06",
+      "stage": 3,
+      "segment": 6,
+      "title": "أرجوحات الكرمة",
+      "story_purpose": "عودة لون ثان تجعل الكروم تتمدد",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m06_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "الكرمة ستتمدد عندما يعود اللون.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m06_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ها هو اللون الثاني!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m06_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أمسكي الفرع بعد أن يمرّ.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m07",
+      "stage": 3,
+      "segment": 7,
+      "title": "مملكة الفطر",
+      "story_purpose": "الفطر الملون ينمو ويكشف طريق أعلى الأشجار",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m07_l01",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "هل تبحثان عن أعلى شجرة؟",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "نعم!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m07_l03",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "اتبعا الفطر. أنا سأختصر الطريق.",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m08",
+      "stage": 3,
+      "segment": 8,
+      "title": "نفق الأجنحة",
+      "story_purpose": "أثر الغبار في النفق يدل إلى المرسم",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m08_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الألوان تطير فوق رأسي!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m08_l02",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "هذا خفاش الطلاء. انتظري مرور غباره.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m09",
+      "stage": 3,
+      "segment": 9,
+      "title": "شجرة البنفسجي",
+      "story_purpose": "اللحن يستدعي البنفسجي فتكتمل لوحة الطريق",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m09_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "البنفسجي لا يظهر.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m09_l02",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "إنه يحب الموسيقى.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m09_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "اضغطي الرموز كما تضيء.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m10",
+      "stage": 3,
+      "segment": 10,
+      "title": "ركضة فلفل",
+      "story_purpose": "باب المرسم يطلق سيل طلاء ويستدعي ركضة فلفل",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m10_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الطلاء خلفنا!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m10_l02",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "اركبا ظهري، بسرعة!",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m10_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تعرف الطريق؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m10_l04",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "سأعرفه بعد المنعطف!",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m11",
+      "stage": 3,
+      "segment": 11,
+      "title": "منصة سارق الألوان",
+      "story_purpose": "الحرباء تحرس الثمرة خوفًا على آخر ألوانها",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m11_l01",
+          "speaker": "سارق الألوان",
+          "display_name": "سارق الألوان",
+          "text": "هذه ألواني! لن أتركها تبهت.",
+          "voice_direction": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+          "actor_id": "actor_11",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "نحتاجها كي تزهر الغابة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m11_l03",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "انظري إلى الغبار حول عباءته.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m11_l04",
+          "speaker": "سارق الألوان",
+          "display_name": "سارق الألوان",
+          "text": "ابتعدوا عن النافورة!",
+          "voice_direction": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+          "actor_id": "actor_11",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s03_m12",
+      "stage": 3,
+      "segment": 12,
+      "title": "إزهار الغابة",
+      "story_purpose": "الثمرة تظهر علامات المرسى، والظل يعترض بصوت متردد",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s03_m12_l01",
+          "speaker": "سارق الألوان",
+          "display_name": "سارق الألوان",
+          "text": "كل هذه الألوان… كنت أخفيها؟",
+          "voice_direction": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+          "actor_id": "actor_11",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m12_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لمن هذه الرسمة؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m12_l03",
+          "speaker": "سارق الألوان",
+          "display_name": "سارق الألوان",
+          "text": "مخلوق أزرق وصديقته الصغيرة. كانا يزورانني.",
+          "voice_direction": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+          "actor_id": "actor_11",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m12_l04",
+          "speaker": "نيلو",
+          "display_name": "صوت بعيد",
+          "text": "أعيدي الثمار… قبل أن يتغير كل شيء.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s03_m12_l05",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "جاء الصوت من جهة النهر!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m01",
+      "stage": 4,
+      "segment": 1,
+      "title": "مرسى مشمش",
+      "story_purpose": "مشمش يملك القارب الذي يستطيع صعود النهر",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m01_l01",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "أهلًا على متن أعظم سفينة!",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m01_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لكنها مقلوبة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m01_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "أفحص بطنها. فحص مهم جدًا.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m01_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وهل ترتجف السفن أيضًا؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m02",
+      "stage": 4,
+      "segment": 2,
+      "title": "أوراق الزنبق",
+      "story_purpose": "الأصداف الصامتة تلمح إلى فقدان الأصوات",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m02_l01",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "اقفزي إلى الصخرة أولًا.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ثم إلى الورقة الكبيرة؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m02_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "أجل. وأنا… سأبقى قرب القارب.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m03",
+      "stage": 4,
+      "segment": 3,
+      "title": "شلال الأنغام",
+      "story_purpose": "علامة اللحن الأولى تعيد أول صوت ماء",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m03_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لا أسمع الشلال.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m03_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "حتى بطني صامت!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m03_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "الأصداف تحفظ نغمات النهر. هذه أول علامة.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m04",
+      "stage": 4,
+      "segment": 4,
+      "title": "قارب الغصن",
+      "story_purpose": "القارب يصل إلى جزيرة لا يمكن بلوغها سيرًا",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m04_l01",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "القارب يعرف طريقه.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "والجذع لا يتركه يمر!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m04_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "نقفز فوقه عندما يقترب.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m05",
+      "stage": 4,
+      "segment": 5,
+      "title": "كهف الصدف",
+      "story_purpose": "صدف الكهف يحفظ جزءًا من اللحن القديم",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m05_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هذه الصدفة تلمع.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m05_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لكن الحلقة المائية أمامها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m05_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "انتظري مرور الحلقة، ثم اقفزي.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m06",
+      "stage": 4,
+      "segment": 6,
+      "title": "سلّم الجزر",
+      "story_purpose": "العلامة الثانية تحرك مصاعد الماء",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "العلامة الثانية هنا!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m06_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سمعت ماءً! وأخيرًا سمعت بطني.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m06_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "المصعد المائي بدأ يتحرك.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m07",
+      "stage": 4,
+      "segment": 7,
+      "title": "حديقة القناديل",
+      "story_purpose": "الفقاعات تقود إلى جذور جزيرة الحوت",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m07_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أي الفقاعات تحملنا؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m07_l02",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "التي بداخلها زهرة.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m07_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "والقنديل يرسل الفقاعة الأخرى. انتبهي!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m08",
+      "stage": 4,
+      "segment": 8,
+      "title": "جذور الجزيرة",
+      "story_purpose": "تحرير الحوت يجعله رفيق الصعود",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m08_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الحوت الصغير عالق!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m08_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ثلاث عقد مضيئة حوله.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m08_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأفتحها واحدة واحدة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m09",
+      "stage": 4,
+      "segment": 9,
+      "title": "نداء الحوت",
+      "story_purpose": "علامة ثالثة تكمل نداء الأم",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m09_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "اكتمل اللحن.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m09_l02",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "اضغطي الأصداف بالترتيب اللامع.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m09_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أمه ستسمعه هذه المرة!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m10",
+      "stage": 4,
+      "segment": 10,
+      "title": "السباحة في الغيوم",
+      "story_purpose": "الحوت يقود دِيم إلى مسافة تسمع فيها الأم",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m10_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تسمح لنا بالركوب؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m10_l02",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "إنه يومئ برأسه!",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m10_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ظهره أوسع من غرفتي!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m11",
+      "stage": 4,
+      "segment": 11,
+      "title": "ساحة دوّامة النهر",
+      "story_purpose": "الدوامة تقطع اللقاء وتحمل ثمرة الأصوات",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m11_l01",
+          "speaker": "دوّامة النهر",
+          "display_name": "دوّامة النهر",
+          "text": "النغمات تدور في رأسي!",
+          "voice_direction": "إيقاع متأرجح مرتبك، ثم هادئ عند انحسار الماء.",
+          "actor_id": "actor_14",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سنساعدك على الهدوء.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m11_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "الصخرة تحمينا من الموجة الكبيرة!",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s04_m12",
+      "stage": 4,
+      "segment": 12,
+      "title": "لحن الأم",
+      "story_purpose": "الأم تسمي نيلو، وصافرة القطار تفتح السؤال التالي",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s04_m12_l01",
+          "speaker": "أم الحوت",
+          "display_name": "أم الحوت",
+          "text": "شكرًا لأنك أعدت صوت صغيري.",
+          "voice_direction": "رقيق ورنان وبطيء، مع مساحة بين الكلمات.",
+          "actor_id": "actor_15",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m12_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تعرفين صاحب هذه الريشة؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m12_l03",
+          "speaker": "أم الحوت",
+          "display_name": "أم الحوت",
+          "text": "نيلو. لم أسمع غناءه منذ رحيل صديقته.",
+          "voice_direction": "رقيق ورنان وبطيء، مع مساحة بين الكلمات.",
+          "actor_id": "actor_15",
+          "audio_asset": null
+        },
+        {
+          "id": "s04_m12_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "اسمعوا! القطار يطلب المساعدة.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m01",
+      "stage": 5,
+      "segment": 1,
+      "title": "المحطة الخضراء",
+      "story_purpose": "توتة تكشف أن وصلات القطار تعطلت مع اختلال الفصول",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m01_l01",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "أهلًا! هل تحبان السفر؟",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m01_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل هذه العربة تثلج؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m01_l03",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "نعم. على البطيخ للأسف!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m01_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سنساعدك على وصل العربات.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m02",
+      "stage": 5,
+      "segment": 2,
+      "title": "عربة الربيع",
+      "story_purpose": "تفتح زهرات الربيع طريق أول عربة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m02_l01",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "المسي رمز الربيع.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الأزهار تفتح لنا الطريق!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m02_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "يا ليت البطيخ يفتح نفسه أيضًا.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m03",
+      "stage": 5,
+      "segment": 3,
+      "title": "وصلة الربيع",
+      "story_purpose": "الوصلة الأولى تمنع انفصال الذيل",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m03_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذه الوصلة الأولى.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m03_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "اسحبي المقبض حتى تضيء الزهرة.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m03_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "العربة توقفت عن الابتعاد!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m04",
+      "stage": 5,
+      "segment": 4,
+      "title": "سقف الصيف",
+      "story_purpose": "فوضى الصيف تظهر أثر فقدان تنظيم الفصول",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m04_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "شمس وثلج في الرحلة نفسها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأعبر فوق المظلات.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m04_l03",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "وانتبهي إلى ركلة الرمل.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m05",
+      "stage": 5,
+      "segment": 5,
+      "title": "صالون الفصول",
+      "story_purpose": "تبديل الرمز يمد الشجرة بدل انتظار طريق غائب",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m05_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الغصن أقصر من الفجوة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m05_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "بدّلي الفصل على اللوحة.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m05_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الآن صار جسرًا!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m06",
+      "stage": 5,
+      "segment": 6,
+      "title": "عربة الخريف",
+      "story_purpose": "الوصلة الثانية تثبت عربتي الخريف والصيف",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الوَصلة الثانية ثبتت.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m06_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "بقيت عربة واحدة!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m06_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأحرس الأوراق كي لا تهرب.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m07",
+      "stage": 5,
+      "segment": 7,
+      "title": "سطح الشتاء",
+      "story_purpose": "ثلج الشتاء يمنع الوصول إلى لوحة القيادة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m07_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الأرض زلقة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m07_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "الألواح الخشبية توقف الانزلاق.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m07_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "والكرة القادمة لا تتوقف وحدها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m08",
+      "stage": 5,
+      "segment": 8,
+      "title": "ممر العجلات",
+      "story_purpose": "إيقاف البخار يفتح طريق العربة الأمامية",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m08_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "البخار يحجب المقبض.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m08_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "أغلقي الصمام أولًا.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m08_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ثم نستعمل المصعد، صحيح؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m09",
+      "stage": 5,
+      "segment": 9,
+      "title": "لوحة توتة",
+      "story_purpose": "الوصلة الثالثة تسمح بإعادة ترتيب العربات",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m09_l01",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "أي فصل يأتي بعد الربيع؟",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m09_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الصيف. ثم الخريف والشتاء!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m09_l03",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "والآن الوصلة الثالثة جاهزة.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m10",
+      "stage": 5,
+      "segment": 10,
+      "title": "قفزات القنطرة",
+      "story_purpose": "في هزة القنطرة تنفتح عربة الأمتعة وتظهر صورة الجدة",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m10_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أمسكت هذه الصورة قبل سقوطها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m10_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الطفلة… إنها جدتي!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m10_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ومعها صاحب الريشة.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m10_l04",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "تمسكا! القنطرة أمامنا!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m11",
+      "stage": 5,
+      "segment": 11,
+      "title": "ميدان ملك الصقيع",
+      "story_purpose": "تاج ملك الصقيع يحتجز ثمرة الفصول",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m11_l01",
+          "speaker": "ملك الصقيع",
+          "display_name": "ملك الصقيع",
+          "text": "لن يأخذ أحد الشتاء!",
+          "voice_direction": "جهوري ودود في أساسه، يحتج كأنه طفل يحمي لعبته.",
+          "actor_id": "actor_17",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الفصول تحتاج إلى دورها أيضًا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m11_l03",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "تحت تاجه ثمرة الفصول.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m11_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "استعدي، تلك كرة كبيرة!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s05_m12",
+      "stage": 5,
+      "segment": 12,
+      "title": "الوعد في الصورة",
+      "story_purpose": "نغمة الصدفة والصورة القديمة تفتحان مسار الأحلام",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s05_m12_l01",
+          "speaker": "ملك الصقيع",
+          "display_name": "ملك الصقيع",
+          "text": "أشعر بدفء لطيف.",
+          "voice_direction": "جهوري ودود في أساسه، يحتج كأنه طفل يحمي لعبته.",
+          "actor_id": "actor_17",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m12_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أريد معرفة ما حدث لجدتي ونيلو.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m12_l03",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "الصورة تحمل حلمًا قديمًا.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m12_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل تأخذنا إليه؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s05_m12_l05",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "اعزفي نغمة الصدفة، وسأجد السكة.",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m01",
+      "stage": 6,
+      "segment": 1,
+      "title": "بوابة الوسائد",
+      "story_purpose": "نعاسة تتعرف على الباب المصور خلف الجدة",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m01_l01",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "أهلًا بكم في مدينة… ززز.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m01_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل وصلنا إلى وقت النوم؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m01_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لدينا صورة نبحث عن قصتها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m01_l04",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "هذا الباب أعرفه! نحتاج شظاياه الثلاث.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m02",
+      "stage": 6,
+      "segment": 2,
+      "title": "حلم الفأر العملاق",
+      "story_purpose": "مساعدة الفأر تكشف أين سقط جزء الباب",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m02_l01",
+          "speaker": "الفأر",
+          "display_name": "الفأر",
+          "text": "صار منزلي كبيرًا جدًا!",
+          "voice_direction": "صغير وسريع الكلام، يبتهج بعد المساعدة.",
+          "actor_id": "actor_19",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأصل إلى رف دميتك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m02_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "كوب الشاي هنا أكبر من بيت!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m03",
+      "stage": 6,
+      "segment": 3,
+      "title": "باب الشجاعة",
+      "story_purpose": "شظية أولى تعيد مشهد ضحك الطفلة ونيلو",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m03_l01",
+          "speaker": "الفأر",
+          "display_name": "الفأر",
+          "text": "وجدت هذه الشظية قرب دميتي.",
+          "voice_direction": "صغير وسريع الكلام، يبتهج بعد المساعدة.",
+          "actor_id": "actor_19",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m03_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أرى طفلة تضحك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m03_l03",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "احتفظي بها. إنها جزء من الباب.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m04",
+      "stage": 6,
+      "segment": 4,
+      "title": "حلم البطريق الطائر",
+      "story_purpose": "ثقة البطريق تقود إلى مسار الحلم التالي",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m04_l01",
+          "speaker": "البطريق",
+          "display_name": "البطريق",
+          "text": "أرفرف، لكنني لا أطير.",
+          "voice_direction": "متردد لكن متحمس للمحاولة.",
+          "actor_id": "actor_20",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لنجرّب هذه الفقاعة معًا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m04_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أنا أطير أحيانًا. غالبًا بلا اختيار!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m05",
+      "stage": 6,
+      "segment": 5,
+      "title": "شرفة نعاسة",
+      "story_purpose": "الجسر يربط بين ذكريات كانت معزولة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m05_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الجسر لا يصل إلى الحلم التالي.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m05_l02",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "ضعي النجمتين قرب بعضهما.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m05_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "سأنظر بعين واحدة كي لا أنام.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m06",
+      "stage": 6,
+      "segment": 6,
+      "title": "حلم التنين والفقاعات",
+      "story_purpose": "مساعدة التنين تمنح شظية ثانية تبيّن بابًا انغلق",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m06_l01",
+          "speaker": "التنين الصغير",
+          "display_name": "التنين الصغير",
+          "text": "الفقاعة ستفرقع!",
+          "voice_direction": "خجول، ثم ضحكة قصيرة عند لمس الفقاعة.",
+          "actor_id": "actor_21",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m06_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سألمسها معك. واحد… اثنان…",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m06_l03",
+          "speaker": "التنين الصغير",
+          "display_name": "التنين الصغير",
+          "text": "هاها! دغدغت أنفي!",
+          "voice_direction": "خجول، ثم ضحكة قصيرة عند لمس الفقاعة.",
+          "actor_id": "actor_21",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m06_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "وظهرت الشظية الثانية.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m07",
+      "stage": 6,
+      "segment": 7,
+      "title": "حلم النجمة الخجولة",
+      "story_purpose": "نور النجمة يرشد إلى مكتبة الشظية الأخيرة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m07_l01",
+          "speaker": "النجمة الصغيرة",
+          "display_name": "النجمة الصغيرة",
+          "text": "أخاف أن أضيء وحدي.",
+          "voice_direction": "خافت لكنه مسموع، يزداد ثقة بعد إضاءة المصابيح.",
+          "actor_id": "actor_22",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سنضيء المصابيح معك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m07_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وأنا سألمع بالضحك!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m08",
+      "stage": 6,
+      "segment": 8,
+      "title": "مكتبة الأحلام",
+      "story_purpose": "تطابق صورة الكتاب مع الصورة الأصلية يدل إلى الباب",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m08_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذا الغلاف يشبه صورتنا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m08_l02",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "افتحيه. الكتب هنا تصنع طرقًا.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m08_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "إلا كتب الطبخ. تصنع الجوع!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m09",
+      "stage": 6,
+      "segment": 9,
+      "title": "الباب الأزرق",
+      "story_purpose": "تكتمل الشظايا الثلاث وتنفتح الذاكرة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m09_l01",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "هذه الشظية الثالثة.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m09_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "اكتملت الزهرة على الباب!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m09_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل سنرى جدتك صغيرة؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m10",
+      "stage": 6,
+      "segment": 10,
+      "title": "رحلة ذكرى الجدة",
+      "story_purpose": "يظهر انتظار نيلو ومحاولة الجدة العثور على الممر",
+      "delivery": "حوار حلم على منصات ثابتة، مع توقف الحركة عند ظهور الذكرى",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m10_l01",
+          "speaker": "الجدة الصغيرة",
+          "display_name": "الجدة الصغيرة",
+          "text": "سأعود غدًا يا نيلو!",
+          "voice_direction": "صوت طفلة دافئة، يربط أداؤها بنبرة الجدة الحالية.",
+          "actor_id": "actor_23",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m10_l02",
+          "speaker": "نيلو الصغير",
+          "display_name": "نيلو الصغير",
+          "text": "سأنتظرك عند السور.",
+          "voice_direction": "مرح وخفيف في الذكرى، دون الحزن الذي في الحاضر.",
+          "actor_id": "actor_24",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m10_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الباب أغلق… جدتي تحاول فتحه!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m10_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ونيلو لم يرها من الجانب الآخر.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m11",
+      "stage": 6,
+      "segment": 11,
+      "title": "شرفة آكل الأحلام",
+      "story_purpose": "آكل الأحلام يحجب الثمرة بين صور الحلم المتناثرة",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m11_l01",
+          "speaker": "آكل الأحلام",
+          "display_name": "آكل الأحلام",
+          "text": "لا أستطيع ترك هذه الصور!",
+          "voice_direction": "حالم ومشتت، يتعامل مع الصور كأنها أشياء تتطاير منه.",
+          "actor_id": "actor_25",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "دعنا نعيدها إلى أصحابها.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m11_l03",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "الثمرة بين جناحيه. النور يزيل غبارها.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s06_m12",
+      "stage": 6,
+      "segment": 12,
+      "title": "نور الذكرى",
+      "story_purpose": "مصباح نعاسة يجعل علامات طريق الجبل مرئية",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s06_m12_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "جدتي لم تنسه. حاولت العودة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m12_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "علينا أن نخبره.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m12_l03",
+          "speaker": "نعاسة",
+          "display_name": "نعاسة",
+          "text": "خذي مصباحي. سيكشف طريق الجبل.",
+          "voice_direction": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+          "actor_id": "actor_18",
+          "audio_asset": null
+        },
+        {
+          "id": "s06_m12_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أنا قادمة يا نيلو.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m01",
+      "stage": 7,
+      "segment": 1,
+      "title": "سفح الغيوم",
+      "story_purpose": "المصباح يضيء العلامات القديمة التي يعرفها نيلو",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m01_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "لم أعد أرى الطريق.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m01_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "المصباح يكشف علامات على الصخور.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m01_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هذه منارات الجبل. أصدقاؤنا سيعرفون مكاننا!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m02",
+      "stage": 7,
+      "segment": 2,
+      "title": "سلم الصخور",
+      "story_purpose": "الجبل يختبر توقيت القفز قبل دخول الريح",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m02_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأنتظر حتى تتوقف الحصاة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m02_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "ثم نقفز. خطوة خطوة.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m03",
+      "stage": 7,
+      "segment": 3,
+      "title": "محطة فلفل",
+      "story_purpose": "المنارة الأولى توجه قارب مشمش إلى دِيم",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m03_l01",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "هل اشتقتما إلى سرعتي؟",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m03_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أوصلنا إلى تلك المنارة!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m03_l03",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "تمسكا. هذه قفزتي المفضلة.",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m04",
+      "stage": 7,
+      "segment": 4,
+      "title": "ممر تيارات الريح",
+      "story_purpose": "المظلة تعبر تيارًا لا يعبره القفز وحده",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m04_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الهواء يصعد من هنا.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأفتح المظلّة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m04_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وأنا سأتمسك بخصلة شعرك!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m05",
+      "stage": 7,
+      "segment": 5,
+      "title": "رصيف مشمش المعلّق",
+      "story_purpose": "مشمش يصل استجابة للمنارة وينقل الأصدقاء",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m05_l01",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "وصل القبطان إلى الجبل!",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m05_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هل أنت خائف؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m05_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "قليلًا… لكن صديقنا ينتظر.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m06",
+      "stage": 7,
+      "segment": 6,
+      "title": "أعشاش الغيم",
+      "story_purpose": "المنارة الثانية تمنح لولو موضعًا لمد قوسها",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "المنارة الثانية أضاءت.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m06_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "انظري! ألوان لولو بين الغيوم!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m07",
+      "stage": 7,
+      "segment": 7,
+      "title": "قوس لولو",
+      "story_purpose": "ألوان لولو تعيد جسرًا قطعته العاصفة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m07_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "اختاري اللون الذي يلمع على الصخرة.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الجسر ينمو!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m07_l03",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "سنصل إليك من الطرف الآخر.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m08",
+      "stage": 7,
+      "segment": 8,
+      "title": "ممر الضباب",
+      "story_purpose": "المصباح يكشف حواف طريق ضبابي كان غائبًا",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m08_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الحواف تظهر بنور المصباح.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m08_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "والثعلب سيقفز ثم يستريح. انتظريه.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m09",
+      "stage": 7,
+      "segment": 9,
+      "title": "قطار فوق السحاب",
+      "story_purpose": "المنارة الثالثة تجمع مساعدات الأصدقاء عند القمة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m09_l01",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "أفسحوا الطريق لقطار الإنقاذ!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m09_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "المنارة الثالثة تعمل!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m09_l03",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "كلنا هنا. اذهبي إلى نيلو.",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m10",
+      "stage": 7,
+      "segment": 10,
+      "title": "اندفاعة العاصفة",
+      "story_purpose": "العاصفة تخطف الصورة فتطاردها دِيم",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m10_l01",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "من أين لك هذه الزهرة؟",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m10_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "جدتي أعطتني إياها!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m10_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "الصورة! الريح خطفتها!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m10_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "لن أتركها تضيع!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m11",
+      "stage": 7,
+      "segment": 11,
+      "title": "قلب العاصفة",
+      "story_purpose": "تُبدد عقد الريح ويُتاح الوصول إلى نيلو والصورة",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m11_l01",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "أنا خائف يا دِيم.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "وأنا أيضًا. سنعبر معًا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m11_l03",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "لا أستطيع إيقاف الريح!",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m11_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأبعد الغبار حتى أصل إليك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s07_m12",
+      "stage": 7,
+      "segment": 12,
+      "title": "الزهرة والوعد",
+      "story_purpose": "صدق الزهرة يعيد ثمرة النور وطريق الهبوط",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s07_m12_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذه جدتي في الصورة. ما زالت تذكرك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m12_l02",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "ظننتها نسيتني.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m12_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الباب أغلق. لقد رأيتها تبحث عنك.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m12_l04",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "هل… أستطيع رؤيتها؟",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m12_l05",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "تعال معي. سنسألها معًا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s07_m12_l06",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "انظروا! الظلال صارت فراشات!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m01",
+      "stage": 8,
+      "segment": 1,
+      "title": "شجرة الحياة",
+      "story_purpose": "اكتمال الثمار يعيد انتظام شجرة الوادي",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m01_l01",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "الخمسة عادوا!",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m01_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "ساعدني يا نيلو في وضع الثمار.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m01_l03",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "كنت أخاف أن ينطفئ الضوء.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m01_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "انظر كيف يصل الآن إلى الجميع.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m02",
+      "stage": 8,
+      "segment": 2,
+      "title": "شارع الزينة",
+      "story_purpose": "الزينة تقود إلى آلة المهرجان التي تفتح طريق العودة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m02_l01",
+          "speaker": "طفلة الأرنب",
+          "display_name": "طفلة الأرنب",
+          "text": "المهرجان عاد! هل تساعديننا في الزينة؟",
+          "voice_direction": "مرحة وواثقة حين تشرح طرق القرية.",
+          "actor_id": "actor_07",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m02_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "أريد العودة إلى جدتي.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m02_l03",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "نثبت جسر الفوانيس أولًا، ثم يصل بكما إلى السور.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m03",
+      "stage": 8,
+      "segment": 3,
+      "title": "سوق الهدايا",
+      "story_purpose": "الشريط الأول يصل جزءًا من زينة القنطرة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m03_l01",
+          "speaker": "الخباز",
+          "display_name": "الخباز",
+          "text": "هذا أول شريط، وفراولة لك.",
+          "voice_direction": "ودود ومطمئن، يضحك مع ورّوق.",
+          "actor_id": "actor_06",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m03_l02",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وفراولة للرفيق؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m03_l03",
+          "speaker": "الخباز",
+          "display_name": "الخباز",
+          "text": "أنت أكلت اثنتين بالفعل!",
+          "voice_direction": "ودود ومطمئن، يضحك مع ورّوق.",
+          "actor_id": "actor_06",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m04",
+      "stage": 8,
+      "segment": 4,
+      "title": "حديقة الشرائط",
+      "story_purpose": "نيلو يساعد في بلوغ شرائط كانت مرتفعة",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m04_l01",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "يمكنني حملك إلى الشرفة.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m04_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سنجد الشريط من الأعلى.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m04_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وأنا من الأسفل… قرب الطعام.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m05",
+      "stage": 8,
+      "segment": 5,
+      "title": "مسرح الأصدقاء",
+      "story_purpose": "الأصدقاء يردون المساعدة بألعاب وهدايا",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m05_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "رسمت لك مكانًا في المسرح.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m05_l02",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "وأعددت سباقًا صغيرًا!",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m05_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "بعد أن نثبت طريق العودة.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m05_l04",
+          "speaker": "فلفل",
+          "display_name": "فلفل",
+          "text": "سأحتفظ لك بخط البداية.",
+          "voice_direction": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+          "actor_id": "actor_10",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m06",
+      "stage": 8,
+      "segment": 6,
+      "title": "قنطرة الطبول",
+      "story_purpose": "الشريط الثاني يعيد إيقاع الطبول إلى الموكب",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m06_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذا الشريط الثاني.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m06_l02",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "الطبول تسمعه!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m06_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل يمكن أن ترقص الورقة؟ انظروا!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m07",
+      "stage": 8,
+      "segment": 7,
+      "title": "ممر البالونات",
+      "story_purpose": "مصاعد البالونات ترفع دِيم نحو الشريط الأخير",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m07_l01",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "البالون مربوط جيدًا هذه المرة.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m07_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هذه المرة؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m07_l03",
+          "speaker": "مشمش",
+          "display_name": "مشمش",
+          "text": "قصة طويلة. اقفزي عندما يهبط.",
+          "voice_direction": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+          "actor_id": "actor_13",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m08",
+      "stage": 8,
+      "segment": 8,
+      "title": "ساحة المواكب",
+      "story_purpose": "عربة لولو تحمل اللون اللازم لإنارة آلة العرض",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m08_l01",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "هذه عربة ألواننا.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m08_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "كل من ساعدناه صار هنا.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m08_l03",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "لم أر الوادي سعيدًا هكذا منذ زمن.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m09",
+      "stage": 8,
+      "segment": 9,
+      "title": "قمة شجرة الفوانيس",
+      "story_purpose": "الشريط الثالث يجهز الآلة لعرض النور",
+      "delivery": "حوار عند منطقة آمنة داخل المقطع",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m09_l01",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "الشريط الثالث في مكانه.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m09_l02",
+          "speaker": "مشاغب الفوانيس",
+          "display_name": "مشاغب الفوانيس",
+          "text": "جاهز لعرض النور!",
+          "voice_direction": "مقدم عرض احتفالي، حماسي ومطمئن.",
+          "actor_id": "actor_26",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m09_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "هل العرض فيه بسكويت؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m10",
+      "stage": 8,
+      "segment": 10,
+      "title": "موكب الألوان الأخير",
+      "story_purpose": "موكب الختام يجمع ما تعلمته دِيم في الرحلة",
+      "delivery": "الجمل الطويلة قبل بدء الحركة، ثم تنبيهات قصيرة في المطاردة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m10_l01",
+          "speaker": "توتة",
+          "display_name": "توتة",
+          "text": "الفطر أولًا، ثم مصعد السحابة!",
+          "voice_direction": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+          "actor_id": "actor_16",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m10_l02",
+          "speaker": "لولو",
+          "display_name": "لولو",
+          "text": "وسنضيء لك مكان الهبوط.",
+          "voice_direction": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+          "actor_id": "actor_09",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m10_l03",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هيا يا ورّوق، نعرف هذه القفزات!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m11",
+      "stage": 8,
+      "segment": 11,
+      "title": "عرض مشاغب الفوانيس",
+      "story_purpose": "مواجهة احتفالية تشعل الفوانيس وتثبت قنطرة العودة",
+      "delivery": "مشهد افتتاحي أو حوار في منطقة أمان قبل المواجهة",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m11_l01",
+          "speaker": "مشاغب الفوانيس",
+          "display_name": "مشاغب الفوانيس",
+          "text": "نلعب معًا؟ اضيئي فوانيسي واحدة بعد أخرى!",
+          "voice_direction": "مقدم عرض احتفالي، حماسي ومطمئن.",
+          "actor_id": "actor_26",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m11_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "هيا نبدأ!",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m11_l03",
+          "speaker": "مشاغب الفوانيس",
+          "display_name": "مشاغب الفوانيس",
+          "text": "انتبهي للشرائط… والآن قصاصات المهرجان!",
+          "voice_direction": "مقدم عرض احتفالي، حماسي ومطمئن.",
+          "actor_id": "actor_26",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m11_l04",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "كل فانوس يفتح جزءًا من الجسر!",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    },
+    {
+      "id": "s08_m12",
+      "stage": 8,
+      "segment": 12,
+      "title": "تاج الوادي والعودة",
+      "story_purpose": "تاج ومشهد لقاء الجدة ونيلو ونهاية كاملة مع تلميح البيضة",
+      "delivery": "مشهد مكافأة ونهاية عالم",
+      "play_once_per_save": true,
+      "replay_from_album": true,
+      "interrupt_challenge": false,
+      "lines": [
+        {
+          "id": "s08_m12_l01",
+          "speaker": "العم بندق",
+          "display_name": "العم بندق",
+          "text": "هذا تاجك يا دِيم، بطلة الوادي.",
+          "voice_direction": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+          "actor_id": "actor_05",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l02",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "سأعود لزيارتكم.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l03",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "وأنا قادم لتفقد بسكويت جدتك.",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l04",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "جدتي، أحضرت صديقًا للشاي.",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l05",
+          "speaker": "الجدة",
+          "display_name": "الجدة",
+          "text": "نيلو…؟",
+          "voice_direction": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+          "actor_id": "actor_03",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l06",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "هل ما زلت تذكرينني؟",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l07",
+          "speaker": "الجدة",
+          "display_name": "الجدة",
+          "text": "كلما رأيت هذه الزهرة.",
+          "voice_direction": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+          "actor_id": "actor_03",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l08",
+          "speaker": "نيلو",
+          "display_name": "نيلو",
+          "text": "انتظرتك طويلًا.",
+          "voice_direction": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+          "actor_id": "actor_12",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l09",
+          "speaker": "الجدة",
+          "display_name": "الجدة",
+          "text": "وبحثت عنك طويلًا. تعال.",
+          "voice_direction": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+          "actor_id": "actor_03",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l10",
+          "speaker": "ورّوق",
+          "display_name": "ورّوق",
+          "text": "لحظة… لماذا تتحرك الحقيبة؟",
+          "voice_direction": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+          "actor_id": "actor_02",
+          "audio_asset": null
+        },
+        {
+          "id": "s08_m12_l11",
+          "speaker": "دِيم",
+          "display_name": "دِيم",
+          "text": "بيضة؟ من وضعها هنا؟",
+          "voice_direction": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+          "actor_id": "actor_01",
+          "audio_asset": null
+        }
+      ],
+      "checkpoint_playback_policy": "first_time_only; replay_unlocked_in_album"
+    }
+  ],
+  "event_lines": [
+    {
+      "id": "s01_minor1_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "كرة أوراق!",
+      "trigger": "إشارة استعداد جندي البلوط لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_boss_attack1_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "ورقة قادمة!",
+      "trigger": "بدء تنبيه هجمة ورقة مفردة",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_minor2_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "انتظري التدحرج!",
+      "trigger": "إشارة استعداد قنفذ الأغصان لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_boss_attack2_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "جذر أمامك!",
+      "trigger": "بدء تنبيه هجمة جذر زاحف",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_minor3_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "ابتعدي عن اللقاح!",
+      "trigger": "إشارة استعداد فطر اللقاح لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_boss_attack3_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "اقفزي!",
+      "trigger": "بدء تنبيه هجمة موجة أوراق أرضية",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_minor4_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "البذرة فوقك!",
+      "trigger": "إشارة استعداد طائر البذور لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s01_boss_attack4_warning",
+      "stage": 1,
+      "speaker": "ورّوق",
+      "text": "بين الجذور!",
+      "trigger": "بدء تنبيه هجمة أعمدة جذور ثلاثية",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_minor1_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "فقاعة قادمة!",
+      "trigger": "إشارة استعداد سحابة صغيرة لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_boss_attack1_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "فقاعة قادمة!",
+      "trigger": "بدء تنبيه هجمة فقاعة صغيرة",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_minor2_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "أرض زلقة!",
+      "trigger": "إشارة استعداد حلزون النعاس لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_boss_attack2_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "فقاعات أمامك!",
+      "trigger": "بدء تنبيه هجمة ثلاث فقاعات متباعدة",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_minor3_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "انتبهي للاندفاع!",
+      "trigger": "إشارة استعداد خنفساء الساعة لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_boss_attack3_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "وسائد قادمة!",
+      "trigger": "بدء تنبيه هجمة موجة وسائد",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_minor4_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "وسادة قافزة!",
+      "trigger": "إشارة استعداد فأر الوسادة لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s02_boss_attack4_warning",
+      "stage": 2,
+      "speaker": "ورّوق",
+      "text": "إلى الفتحة!",
+      "trigger": "بدء تنبيه هجمة سحابة نوم هابطة",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_minor1_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "قطرة طلاء!",
+      "trigger": "إشارة استعداد يرقة الألوان لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_boss_attack1_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "قطرة طلاء!",
+      "trigger": "بدء تنبيه هجمة قطرة طلاء",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_minor2_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "ابتعدي عن الخنفساء!",
+      "trigger": "إشارة استعداد خنفساء التوت لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_boss_attack2_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "اقفزي فوق الذيل!",
+      "trigger": "بدء تنبيه هجمة مسحة ذيل أرضية",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_minor3_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "انتظري الغصن!",
+      "trigger": "إشارة استعداد زهرة الكرمة لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_boss_attack3_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "كرات قافزة!",
+      "trigger": "بدء تنبيه هجمة ثلاث كرات طلاء قافزة",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_minor4_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "غبار فوقك!",
+      "trigger": "إشارة استعداد خفاش الطلاء لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s03_boss_attack4_warning",
+      "stage": 3,
+      "speaker": "ورّوق",
+      "text": "ابتعدي عن العلامات!",
+      "trigger": "بدء تنبيه هجمة نافورة الألوان",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_minor1_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "رشة ماء!",
+      "trigger": "إشارة استعداد سلطعون الأصداف لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_boss_attack1_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "قطرة ماء!",
+      "trigger": "بدء تنبيه هجمة قطرة ماء",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_minor2_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "قطرة قادمة!",
+      "trigger": "إشارة استعداد سمكة القطرة لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_boss_attack2_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "حلقات أمامك!",
+      "trigger": "بدء تنبيه هجمة حلقات مائية ثلاث",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_minor3_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "حلقة ماء!",
+      "trigger": "إشارة استعداد سلحفاة الموج لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_boss_attack3_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "اقفزي فوق الموجة!",
+      "trigger": "بدء تنبيه هجمة موجة منخفضة",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_minor4_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "فقاعة قادمة!",
+      "trigger": "إشارة استعداد قنديل الفقاعات لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s04_boss_attack4_warning",
+      "stage": 4,
+      "speaker": "ورّوق",
+      "text": "خلف الصخرة!",
+      "trigger": "بدء تنبيه هجمة الموجة العملاقة",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_minor1_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "كرة ثلج!",
+      "trigger": "إشارة استعداد كرة الثلج لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_boss_attack1_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "كرة ثلج!",
+      "trigger": "بدء تنبيه هجمة كرة ثلج صغيرة",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_minor2_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "ورقة قادمة!",
+      "trigger": "إشارة استعداد قنفذ الخريف لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_boss_attack2_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "ابتعدي عن انزلاقه!",
+      "trigger": "بدء تنبيه هجمة انزلاق ملك الصقيع",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_minor3_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "نفخة بتلات!",
+      "trigger": "إشارة استعداد برعم الربيع لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_boss_attack3_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "ابتعدي عن العلامات!",
+      "trigger": "بدء تنبيه هجمة كتل ثلج متساقطة",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_minor4_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "رمل أمامك!",
+      "trigger": "إشارة استعداد سحلية الصيف لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s05_boss_attack4_warning",
+      "stage": 5,
+      "speaker": "ورّوق",
+      "text": "إلى المنصة!",
+      "trigger": "بدء تنبيه هجمة كرة الثلج العملاقة",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_minor1_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "وسادة قافزة!",
+      "trigger": "إشارة استعداد مشاغب الوسادة لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_boss_attack1_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "نجمة قادمة!",
+      "trigger": "بدء تنبيه هجمة نفخة نجوم",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_minor2_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "فقاعة قادمة!",
+      "trigger": "إشارة استعداد دمية الجورب لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_boss_attack2_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "وسائد قادمة!",
+      "trigger": "بدء تنبيه هجمة ثلاث وسائد",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_minor3_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "حلقة خيط!",
+      "trigger": "إشارة استعداد عثّة اللحاف لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_boss_attack3_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "انتبهي للفقاعات!",
+      "trigger": "بدء تنبيه هجمة لولب فقاعات الأحلام",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_minor4_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "نجمة متدحرجة!",
+      "trigger": "إشارة استعداد مشاغب الهلال لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s06_boss_attack4_warning",
+      "stage": 6,
+      "speaker": "ورّوق",
+      "text": "إلى الفتحة!",
+      "trigger": "بدء تنبيه هجمة دوامة الوسائد",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_minor1_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "دوامة قريبة!",
+      "trigger": "إشارة استعداد دوامة الريح لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_boss_attack1_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "نفخة هواء!",
+      "trigger": "بدء تنبيه هجمة نفخة هواء",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_minor2_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "سحابة فوقك!",
+      "trigger": "إشارة استعداد طائر الغيم لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_boss_attack2_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "اقفزي فوق الريح!",
+      "trigger": "بدء تنبيه هجمة موجة رياح منخفضة",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_minor3_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "حصاة متدحرجة!",
+      "trigger": "إشارة استعداد حصاة الطحلب لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_boss_attack3_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "دوامات قادمة!",
+      "trigger": "بدء تنبيه هجمة ثلاث دوامات صغيرة",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_minor4_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "انتظري قفزته!",
+      "trigger": "إشارة استعداد ثعلب الضباب لهجمته الوحيدة",
+      "damage": "٩",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s07_boss_attack4_warning",
+      "stage": 7,
+      "speaker": "ورّوق",
+      "text": "إلى الضوء!",
+      "trigger": "بدء تنبيه هجمة إعصار الجناحين",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_minor1_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "قصاصات قادمة!",
+      "trigger": "إشارة استعداد الفانوس الصغير لهجمته الوحيدة",
+      "damage": "٥",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_boss_attack1_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "قصاصات قادمة!",
+      "trigger": "بدء تنبيه هجمة قصاصات مفردة",
+      "damage": 5,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_minor2_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "انتظري الشريط!",
+      "trigger": "إشارة استعداد مشاغب الشرائط لهجمته الوحيدة",
+      "damage": "٧",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_boss_attack2_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "انتبهي للشريط!",
+      "trigger": "بدء تنبيه هجمة مسحة الشرائط",
+      "damage": 10,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_minor3_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "اقفزي فوق الصوت!",
+      "trigger": "إشارة استعداد عازف الطبل لهجمته الوحيدة",
+      "damage": "٨",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_boss_attack3_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "اقفزي فوق الصوت!",
+      "trigger": "بدء تنبيه هجمة حلقات صوتية",
+      "damage": 15,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_minor4_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "نفخة هواء!",
+      "trigger": "إشارة استعداد البالون المشاغب لهجمته الوحيدة",
+      "damage": "٦",
+      "repeat": "أول ظهور للهجمة، ثم عند تكرار التعثر فقط",
+      "priority": "تنبيه",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "s08_boss_attack4_warning",
+      "stage": 8,
+      "speaker": "ورّوق",
+      "text": "إلى المكان المضيء!",
+      "trigger": "بدء تنبيه هجمة قفزة مهرجان القصاصات",
+      "damage": 25,
+      "repeat": "عند كل هجمة، مع أولوية للقوية ومنع تراكب الصوت",
+      "priority": "تنبيه قتال",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_01",
+      "speaker": "دِيم",
+      "text": "استعدت بعض قوتي!",
+      "trigger": "أول جمع للمقوّي فراولة القلب",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_02",
+      "speaker": "دِيم",
+      "text": "عدت بكامل قوتي!",
+      "trigger": "أول جمع للمقوّي الخوخة الذهبية",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_03",
+      "speaker": "دِيم",
+      "text": "فقاعة تحميني!",
+      "trigger": "أول جمع للمقوّي درع الزهرة",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_04",
+      "speaker": "دِيم",
+      "text": "نوري أقوى الآن!",
+      "trigger": "أول جمع للمقوّي فانوس اليراعة",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_05",
+      "speaker": "دِيم",
+      "text": "قدماي خفيفتان!",
+      "trigger": "أول جمع للمقوّي ريشة النسيم",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_06",
+      "speaker": "دِيم",
+      "text": "قفزة أخرى في الهواء!",
+      "trigger": "أول جمع للمقوّي جناحا الزهرة",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_07",
+      "speaker": "دِيم",
+      "text": "النجوم تأتي إليّ!",
+      "trigger": "أول جمع للمقوّي مغناطيس النجوم",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_08",
+      "speaker": "دِيم",
+      "text": "قلبي يتسع للمغامرة!",
+      "trigger": "أول جمع للمقوّي تميمة اللوتس",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_09",
+      "speaker": "دِيم",
+      "text": "نوري يعود أسرع!",
+      "trigger": "أول جمع للمقوّي قارورة الندى",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_10",
+      "speaker": "دِيم",
+      "text": "البلّوطة تخفف الضربات!",
+      "trigger": "أول جمع للمقوّي بلّوطة الحماية",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_11",
+      "speaker": "دِيم",
+      "text": "قوة جديدة في زهرتي!",
+      "trigger": "أول جمع للمقوّي زهرة القوة",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "pickup_12",
+      "speaker": "دِيم",
+      "text": "كل شيء يتحرك ببطء!",
+      "trigger": "أول جمع للمقوّي ساعة الغيم",
+      "repeat": "المرة الأولى فقط، وتظهر الأيقونة عند تكراره",
+      "priority": "مكافأة",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "general_jump_tip",
+      "speaker": "ورّوق",
+      "text": "اقفزي مرة أخرى في الهواء!",
+      "trigger": "أول قفزة مزدوجة مطلوبة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_light_tip",
+      "speaker": "ورّوق",
+      "text": "اقتربي واضغطي زرّ النور.",
+      "trigger": "قبل أول لقاء قتالي",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_safe_leaf",
+      "speaker": "ورّوق",
+      "text": "المظلّة ستبطئ نزولنا!",
+      "trigger": "أول هبوط يحتاج المظلة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_health_low",
+      "speaker": "ورّوق",
+      "text": "هناك فراولة قرب الفانوس.",
+      "trigger": "الحياة أقل من ٣٠ وظهور علاج في المسار",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_health_low_nosupply",
+      "speaker": "ورّوق",
+      "text": "لنرتح عند الفانوس القادم.",
+      "trigger": "الحياة أقل من ٣٠ ولا علاج مرئي",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_retry",
+      "speaker": "دِيم",
+      "text": "سأحاول مرة أخرى.",
+      "trigger": "العودة من نقطة الحفظ",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "general_fall",
+      "speaker": "ورّوق",
+      "text": "تمسكي بالسحابة!",
+      "trigger": "الإنقاذ من فجوة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_checkpoint",
+      "speaker": "ورّوق",
+      "text": "وصلنا إلى فانوس آمن!",
+      "trigger": "تفعيل فانوس جديد",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_secret",
+      "speaker": "دِيم",
+      "text": "ممر صغير! ماذا يوجد هناك؟",
+      "trigger": "أول رؤية لمدخل سرّي",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_01",
+      "audio_asset": null
+    },
+    {
+      "id": "general_step_back",
+      "speaker": "ورّوق",
+      "text": "لننتظر حتى تمر الهجمة.",
+      "trigger": "تعثر متكرر أمام هجمة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_boss_recovery",
+      "speaker": "ورّوق",
+      "text": "الآن! نورك يا دِيم!",
+      "trigger": "بداية نافذة رد في أول دورة للرئيس",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_finish",
+      "speaker": "ورّوق",
+      "text": "نجحنا! يا لها من مغامرة!",
+      "trigger": "إتمام مرحلة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_idle",
+      "speaker": "ورّوق",
+      "text": "سأنتظرك هنا.",
+      "trigger": "توقف طويل في منطقة آمنة",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "تعليق اختياري",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_idle_biscuit",
+      "speaker": "ورّوق",
+      "text": "هل بقيت قطعة بسكويت؟",
+      "trigger": "وقفة اختيارية طويلة خارج القتال",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "تعليق اختياري",
+      "actor_id": "actor_02",
+      "audio_asset": null
+    },
+    {
+      "id": "general_hug",
+      "speaker": "الجدة",
+      "text": "مكانك هنا، قربنا.",
+      "trigger": "وقفة الاحتضان في النهاية",
+      "repeat": "حسب الحدث، مع منع التكرار المتقارب",
+      "priority": "إرشاد",
+      "actor_id": "actor_03",
+      "audio_asset": null
+    }
+  ],
+  "rules": {
+    "reading": "لا تتطلب متابعة المهمة قراءة، ويُتاح السماع وإعادة السماع.",
+    "playback": "لا تتزامن أصوات الشخصيات. تحل تنبيهات الخطر محل التعليقات الاختيارية.",
+    "cutscenes": "توقف حركة دِيم والمخاطر خلال الحوارات القصصية في مناطق الأمان. زر متابعة وزر تخطي وإعادة سماع.",
+    "combat": "لا تتوقف الهجمة بانتظار اكتمال التنبيه الصوتي. العلامة المرئية والمؤثر الصوتي هما الإشارة الأساسية، وتبقى الجملة قصيرة.",
+    "cooldowns": "فاصل عام ٤ ثوان بين التعليقات الاختيارية، و٢٠ ثانية على الأقل قبل إعادة النص نفسه. تنبيه الإصابة المنخفضة مرة واحدة حتى ارتفاع الحياة ثم انخفاضها من جديد.",
+    "retry": "لا يعاد الحوار القصصي المكتمل عند الإخفاق. يعرض ملخص المهمة وتلميح الحركة عند الحاجة.",
+    "long_scene": "مشاهد الحلم والاحتضان مجزأة إلى لقطات قصيرة، وتنتظر كل لقطة متابعة الطفلة.",
+    "replay": "تُفتح الحوارات في دفتر الذكريات عند سماعها. لا تفتح المشاهد القادمة لتجنب كشف اللغز.",
+    "voice": "أداء تمثيلي طبيعي، بموسيقى منخفضة أثناء الحوار. لا تُقرأ أسماء المتحدثين أو أرقام الضرر.",
+    "save": "تسجل علامة إتمام الحوار بعد آخر جملة، وتظل إعادة السماع متاحة."
+  }
+}

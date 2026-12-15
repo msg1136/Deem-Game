@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "profileId": "local_default",
+  "preferences": {
+    "voiceVolume": 1,
+    "musicVolume": 0.3,
+    "sfxVolume": 0.7,
+    "reducedMotion": false,
+    "hints": true
+  },
+  "progress": {
+    "unlockedStageIds": [
+      "s01"
+    ],
+    "completedStageIds": [],
+    "rewardIds": [],
+    "uniqueUpgradeInstanceIds": [],
+    "fruitIds": [],
+    "replayedSceneIds": [],
+    "heardSceneIds": [],
+    "jewelIds": [],
+    "secretIds": []
+  },
+  "checkpoint": {
+    "stageId": "s01",
+    "segmentId": "s01_m01",
+    "checkpointId": "s01_m01_lantern",
+    "spawnId": "main_entry",
+    "storyTokenIds": [],
+    "resolvedEnemyInstanceIds": [],
+    "collectedStageItemIds": [],
+    "healthAtCheckpoint": 100
+  },
+  "permanentStats": {
+    "maxHealth": 100,
+    "lightDamage": 10
+  },
+  "temporaryEffects": [],
+  "meta": {
+    "exampleOnly": true,
+    "notes": "تُشتق حدود القوة من العناصر الفريدة أثناء التحقق من التحميل."
+  }
+}

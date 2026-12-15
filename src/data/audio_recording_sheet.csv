@@ -1,0 +1,469 @@
+﻿id,kind,actor_id,scene_id,text_ar,status,suggested_path
+s01_m01_l01,dialogue,actor_03,s01_m01,هذه الزهرة هدية من صديق قديم.,not_recorded,assets/production/audio/voice/s01_m01_l01.ogg
+s01_m01_l02,dialogue,actor_01,s01_m01,هل كان صديقك طائرًا؟,not_recorded,assets/production/audio/voice/s01_m01_l02.ogg
+s01_m01_l03,dialogue,actor_03,s01_m01,كان سيغضب لو سمعك!,not_recorded,assets/production/audio/voice/s01_m01_l03.ogg
+s01_m01_l04,dialogue,actor_02,s01_m01,آآتشو! أنتِ تدغدغينني!,not_recorded,assets/production/audio/voice/s01_m01_l04.ogg
+s01_m01_l05,dialogue,actor_01,s01_m01,ورقة تتكلم؟!,not_recorded,assets/production/audio/voice/s01_m01_l05.ogg
+s01_m01_l06,dialogue,actor_02,s01_m01,وأعرف القفز أيضًا! آه… أين هبطت؟,not_recorded,assets/production/audio/voice/s01_m01_l06.ogg
+s01_m01_l07,dialogue,actor_01,s01_m01,داخل حقيبتي!,not_recorded,assets/production/audio/voice/s01_m01_l07.ogg
+s01_m01_l08,dialogue,actor_02,s01_m01,مكان جميل. هل فيه بسكويت؟,not_recorded,assets/production/audio/voice/s01_m01_l08.ogg
+s01_m02_l01,dialogue,actor_02,s01_m02,العاصفة بعثرت بذور الشجرة هنا.,not_recorded,assets/production/audio/voice/s01_m02_l01.ogg
+s01_m02_l02,dialogue,actor_01,s01_m02,لنعِدها إلى مكانها.,not_recorded,assets/production/audio/voice/s01_m02_l02.ogg
+s01_m02_l03,dialogue,actor_02,s01_m02,انتبهي، هذا الصغير يرمي الأوراق!,not_recorded,assets/production/audio/voice/s01_m02_l03.ogg
+s01_m03_l01,dialogue,actor_01,s01_m03,الطاحونة لا تتحرك.,not_recorded,assets/production/audio/voice/s01_m03_l01.ogg
+s01_m03_l02,dialogue,actor_02,s01_m03,جربي هذا الزر الكبير.,not_recorded,assets/production/audio/voice/s01_m03_l02.ogg
+s01_m03_l03,dialogue,actor_01,s01_m03,ها هي البذرة الأولى!,not_recorded,assets/production/audio/voice/s01_m03_l03.ogg
+s01_m04_l01,dialogue,actor_02,s01_m04,سأقفز قبلك لأريكِ الطريق!,not_recorded,assets/production/audio/voice/s01_m04_l01.ogg
+s01_m04_l02,dialogue,actor_01,s01_m04,لكن الطريق من هنا!,not_recorded,assets/production/audio/voice/s01_m04_l02.ogg
+s01_m04_l03,dialogue,actor_02,s01_m04,أعرف! كنت أختبره فقط.,not_recorded,assets/production/audio/voice/s01_m04_l03.ogg
+s01_m05_l01,dialogue,actor_01,s01_m05,هذا الفطر يشبه الوسادة.,not_recorded,assets/production/audio/voice/s01_m05_l01.ogg
+s01_m05_l02,dialogue,actor_02,s01_m05,لكنه يقفز أعلى منها!,not_recorded,assets/production/audio/voice/s01_m05_l02.ogg
+s01_m05_l03,dialogue,actor_01,s01_m05,واااو! مرة أخرى!,not_recorded,assets/production/audio/voice/s01_m05_l03.ogg
+s01_m06_l01,dialogue,actor_01,s01_m06,الجذور عطشى. الماء لا يصل إليها.,not_recorded,assets/production/audio/voice/s01_m06_l01.ogg
+s01_m06_l02,dialogue,actor_02,s01_m06,هذه العجلة تفتح الساقية.,not_recorded,assets/production/audio/voice/s01_m06_l02.ogg
+s01_m06_l03,dialogue,actor_01,s01_m06,الماء عاد! والبذرة الثانية هنا.,not_recorded,assets/production/audio/voice/s01_m06_l03.ogg
+s01_m07_l01,dialogue,actor_02,s01_m07,انظري إلى الضوء بين الأغصان.,not_recorded,assets/production/audio/voice/s01_m07_l01.ogg
+s01_m07_l02,dialogue,actor_01,s01_m07,يمكننا الصعود من داخل الجذع.,not_recorded,assets/production/audio/voice/s01_m07_l02.ogg
+s01_m07_l03,dialogue,actor_02,s01_m07,سأحرس الحقيبة من هنا.,not_recorded,assets/production/audio/voice/s01_m07_l03.ogg
+s01_m08_l01,dialogue,actor_01,s01_m08,الرافعة مرتفعة جدًا.,not_recorded,assets/production/audio/voice/s01_m08_l01.ogg
+s01_m08_l02,dialogue,actor_02,s01_m08,وهذا الصندوق ينتظر من يدفعه!,not_recorded,assets/production/audio/voice/s01_m08_l02.ogg
+s01_m08_l03,dialogue,actor_01,s01_m08,الآن أستطيع الوصول.,not_recorded,assets/production/audio/voice/s01_m08_l03.ogg
+s01_m09_l01,dialogue,actor_01,s01_m09,وجدنا البذرة الثالثة!,not_recorded,assets/production/audio/voice/s01_m09_l01.ogg
+s01_m09_l02,dialogue,actor_02,s01_m09,الشجرة تتحرك… هيا نعد إليها.,not_recorded,assets/production/audio/voice/s01_m09_l02.ogg
+s01_m10_l01,dialogue,actor_02,s01_m10,الجذور خلفنا!,not_recorded,assets/production/audio/voice/s01_m10_l01.ogg
+s01_m10_l02,dialogue,actor_01,s01_m10,اقفز إلى حقيبتي!,not_recorded,assets/production/audio/voice/s01_m10_l02.ogg
+s01_m10_l03,dialogue,actor_02,s01_m10,وصلت قبل أن تنهي الجملة!,not_recorded,assets/production/audio/voice/s01_m10_l03.ogg
+s01_m11_l01,dialogue,actor_04,s01_m11,ارجعا! الطريق مغلق.,not_recorded,assets/production/audio/voice/s01_m11_l01.ogg
+s01_m11_l02,dialogue,actor_01,s01_m11,أعدنا بذورك وماءك.,not_recorded,assets/production/audio/voice/s01_m11_l02.ogg
+s01_m11_l03,dialogue,actor_02,s01_m11,الغبار على صدره يلمع!,not_recorded,assets/production/audio/voice/s01_m11_l03.ogg
+s01_m11_l04,dialogue,actor_01,s01_m11,سأضيئه بزهرتي.,not_recorded,assets/production/audio/voice/s01_m11_l04.ogg
+s01_m12_l01,dialogue,actor_04,s01_m12,هذه الزهرة… أعرف من كان يحملها.,not_recorded,assets/production/audio/voice/s01_m12_l01.ogg
+s01_m12_l02,dialogue,actor_01,s01_m12,جدتي أعطتني إياها.,not_recorded,assets/production/audio/voice/s01_m12_l02.ogg
+s01_m12_l03,dialogue,actor_04,s01_m12,خذي مظلّتي. ستحملك إلى الوادي.,not_recorded,assets/production/audio/voice/s01_m12_l03.ogg
+s01_m12_l04,dialogue,actor_02,s01_m12,أسمع جرسًا! هذا طريق بيتي!,not_recorded,assets/production/audio/voice/s01_m12_l04.ogg
+s02_m01_l01,dialogue,actor_05,s02_m01,ورّوق! أين كنت؟,not_recorded,assets/production/audio/voice/s02_m01_l01.ogg
+s02_m01_l02,dialogue,actor_02,s02_m01,أبحث عن المساعدة. وهذه دِيم!,not_recorded,assets/production/audio/voice/s02_m01_l02.ogg
+s02_m01_l03,dialogue,actor_01,s02_m01,لماذا ينام الجميع؟,not_recorded,assets/production/audio/voice/s02_m01_l03.ogg
+s02_m01_l04,dialogue,actor_05,s02_m01,أجراسنا سكتت، والغيمة لا تتركنا نصحو.,not_recorded,assets/production/audio/voice/s02_m01_l04.ogg
+s02_m02_l01,dialogue,actor_06,s02_m02,سلالي عالقة، والخبز سيبرد!,not_recorded,assets/production/audio/voice/s02_m02_l01.ogg
+s02_m02_l02,dialogue,actor_01,s02_m02,سأرفعها لك.,not_recorded,assets/production/audio/voice/s02_m02_l02.ogg
+s02_m02_l03,dialogue,actor_02,s02_m02,سأساعد في تذوق الخبز.,not_recorded,assets/production/audio/voice/s02_m02_l03.ogg
+s02_m02_l04,dialogue,actor_06,s02_m02,الجرس الأول فوق مدخنتي.,not_recorded,assets/production/audio/voice/s02_m02_l04.ogg
+s02_m03_l01,dialogue,actor_01,s02_m03,هذا هو! هل أقرعه؟,not_recorded,assets/production/audio/voice/s02_m03_l01.ogg
+s02_m03_l02,dialogue,actor_05,s02_m03,بلطف، يا دِيم!,not_recorded,assets/production/audio/voice/s02_m03_l02.ogg
+s02_m03_l03,dialogue,actor_02,s02_m03,استيقظت نافذة! أقصد… من خلفها.,not_recorded,assets/production/audio/voice/s02_m03_l03.ogg
+s02_m04_l01,dialogue,actor_07,s02_m04,حبال الغسيل تصل إلى البرج.,not_recorded,assets/production/audio/voice/s02_m04_l01.ogg
+s02_m04_l02,dialogue,actor_01,s02_m04,هل تتحملني؟,not_recorded,assets/production/audio/voice/s02_m04_l02.ogg
+s02_m04_l03,dialogue,actor_07,s02_m04,نقفز عليها كل صباح.,not_recorded,assets/production/audio/voice/s02_m04_l03.ogg
+s02_m04_l04,dialogue,actor_02,s02_m04,سأحاول ألا أرتدي الملاءة.,not_recorded,assets/production/audio/voice/s02_m04_l04.ogg
+s02_m05_l01,dialogue,actor_01,s02_m05,الترس يدور بسرعة.,not_recorded,assets/production/audio/voice/s02_m05_l01.ogg
+s02_m05_l02,dialogue,actor_05,s02_m05,هذا المقبض يوقفه قليلًا.,not_recorded,assets/production/audio/voice/s02_m05_l02.ogg
+s02_m05_l03,dialogue,actor_02,s02_m05,ننتظر… ثم نعبر!,not_recorded,assets/production/audio/voice/s02_m05_l03.ogg
+s02_m06_l01,dialogue,actor_01,s02_m06,الجرس الثاني عاد!,not_recorded,assets/production/audio/voice/s02_m06_l01.ogg
+s02_m06_l02,dialogue,actor_02,s02_m06,ما ذلك الظل فوق الغيمة؟,not_recorded,assets/production/audio/voice/s02_m06_l02.ogg
+s02_m06_l03,dialogue,actor_01,s02_m06,سقط شيء أزرق. سأحتفظ به.,not_recorded,assets/production/audio/voice/s02_m06_l03.ogg
+s02_m07_l01,dialogue,actor_07,s02_m07,وسادتي في طريق البيت!,not_recorded,assets/production/audio/voice/s02_m07_l01.ogg
+s02_m07_l02,dialogue,actor_01,s02_m07,تعالي، سأساعدك على العبور.,not_recorded,assets/production/audio/voice/s02_m07_l02.ogg
+s02_m07_l03,dialogue,actor_07,s02_m07,باب منزلنا يفتح على الشرفة التالية.,not_recorded,assets/production/audio/voice/s02_m07_l03.ogg
+s02_m08_l01,dialogue,actor_02,s02_m08,الفوانيس ترسم الطريق.,not_recorded,assets/production/audio/voice/s02_m08_l01.ogg
+s02_m08_l02,dialogue,actor_01,s02_m08,سأفتح مظلّتي عند الهواء.,not_recorded,assets/production/audio/voice/s02_m08_l02.ogg
+s02_m08_l03,dialogue,actor_02,s02_m08,أنا أيضًا أريد مظلّة بحجم ورقة!,not_recorded,assets/production/audio/voice/s02_m08_l03.ogg
+s02_m09_l01,dialogue,actor_01,s02_m09,هذا الجرس الثالث.,not_recorded,assets/production/audio/voice/s02_m09_l01.ogg
+s02_m09_l02,dialogue,actor_05,s02_m09,جيد! عودي إلى الساحة.,not_recorded,assets/production/audio/voice/s02_m09_l02.ogg
+s02_m09_l03,dialogue,actor_02,s02_m09,أظن أن الغيمة سمعتنا.,not_recorded,assets/production/audio/voice/s02_m09_l03.ogg
+s02_m10_l01,dialogue,actor_01,s02_m10,الوسائد تتساقط!,not_recorded,assets/production/audio/voice/s02_m10_l01.ogg
+s02_m10_l02,dialogue,actor_02,s02_m10,مكان الهبوط يلمع. ابتعدي عنه!,not_recorded,assets/production/audio/voice/s02_m10_l02.ogg
+s02_m11_l01,dialogue,actor_08,s02_m11,من يقرع أجراسي؟ أريد النوم!,not_recorded,assets/production/audio/voice/s02_m11_l01.ogg
+s02_m11_l02,dialogue,actor_01,s02_m11,وأهل القرية يريدون الصباح.,not_recorded,assets/production/audio/voice/s02_m11_l02.ogg
+s02_m11_l03,dialogue,actor_08,s02_m11,فقاعة أخيرة… ثم أنام.,not_recorded,assets/production/audio/voice/s02_m11_l03.ogg
+s02_m11_l04,dialogue,actor_02,s02_m11,النور يبعد الغبار عنها!,not_recorded,assets/production/audio/voice/s02_m11_l04.ogg
+s02_m12_l01,dialogue,actor_08,s02_m12,ما أروع هذا النسيم!,not_recorded,assets/production/audio/voice/s02_m12_l01.ogg
+s02_m12_l02,dialogue,actor_05,s02_m12,خذي هذا الجرس يا دِيم.,not_recorded,assets/production/audio/voice/s02_m12_l02.ogg
+s02_m12_l03,dialogue,actor_01,s02_m12,هل تعرف هذه الريشة؟,not_recorded,assets/production/audio/voice/s02_m12_l03.ogg
+s02_m12_l04,dialogue,actor_05,s02_m12,أعرف صاحبها… كان صديقًا عزيزًا.,not_recorded,assets/production/audio/voice/s02_m12_l04.ogg
+s02_m12_l05,dialogue,actor_09,s02_m12,أمسكوا الأصفر! إنه يهرب!,not_recorded,assets/production/audio/voice/s02_m12_l05.ogg
+s03_m01_l01,dialogue,actor_09,s03_m01,ابتعدي! الأصفر يعطس!,not_recorded,assets/production/audio/voice/s03_m01_l01.ogg
+s03_m01_l02,dialogue,actor_02,s03_m01,آآه! هل أصبحت موزة؟,not_recorded,assets/production/audio/voice/s03_m01_l02.ogg
+s03_m01_l03,dialogue,actor_01,s03_m01,أصبحت أصفر تمامًا!,not_recorded,assets/production/audio/voice/s03_m01_l03.ogg
+s03_m01_l04,dialogue,actor_09,s03_m01,الحرباء خبأت ألواننا. ساعداني على استعادتها.,not_recorded,assets/production/audio/voice/s03_m01_l04.ogg
+s03_m02_l01,dialogue,actor_09,s03_m02,هذه فرشاتي. لوني الورقة أمامك.,not_recorded,assets/production/audio/voice/s03_m02_l01.ogg
+s03_m02_l02,dialogue,actor_01,s03_m02,صارت منصة!,not_recorded,assets/production/audio/voice/s03_m02_l02.ogg
+s03_m02_l03,dialogue,actor_02,s03_m02,هل ترسمين لي شطيرة أيضًا؟,not_recorded,assets/production/audio/voice/s03_m02_l03.ogg
+s03_m03_l01,dialogue,actor_01,s03_m03,الأزهار مغلقة.,not_recorded,assets/production/audio/voice/s03_m03_l01.ogg
+s03_m03_l02,dialogue,actor_09,s03_m03,افتحي الماء، وستستيقظ.,not_recorded,assets/production/audio/voice/s03_m03_l02.ogg
+s03_m03_l03,dialogue,actor_01,s03_m03,ظهر الأصفر في قلب الزهرة!,not_recorded,assets/production/audio/voice/s03_m03_l03.ogg
+s03_m04_l01,dialogue,actor_02,s03_m04,هذه الثمرة تمشي!,not_recorded,assets/production/audio/voice/s03_m04_l01.ogg
+s03_m04_l02,dialogue,actor_01,s03_m04,إنها خنفساء تحمل التوت.,not_recorded,assets/production/audio/voice/s03_m04_l02.ogg
+s03_m04_l03,dialogue,actor_09,s03_m04,انتظري حتى تنتهي اندفاعتها.,not_recorded,assets/production/audio/voice/s03_m04_l03.ogg
+s03_m05_l01,dialogue,actor_01,s03_m05,ينتهي الطريق هنا.,not_recorded,assets/production/audio/voice/s03_m05_l01.ogg
+s03_m05_l02,dialogue,actor_09,s03_m05,ارسمي بين النقطتين اللامعتين.,not_recorded,assets/production/audio/voice/s03_m05_l02.ogg
+s03_m05_l03,dialogue,actor_02,s03_m05,جسر بألوان قوس قزح! أعجبني.,not_recorded,assets/production/audio/voice/s03_m05_l03.ogg
+s03_m06_l01,dialogue,actor_09,s03_m06,الكرمة ستتمدد عندما يعود اللون.,not_recorded,assets/production/audio/voice/s03_m06_l01.ogg
+s03_m06_l02,dialogue,actor_01,s03_m06,ها هو اللون الثاني!,not_recorded,assets/production/audio/voice/s03_m06_l02.ogg
+s03_m06_l03,dialogue,actor_02,s03_m06,أمسكي الفرع بعد أن يمرّ.,not_recorded,assets/production/audio/voice/s03_m06_l03.ogg
+s03_m07_l01,dialogue,actor_10,s03_m07,هل تبحثان عن أعلى شجرة؟,not_recorded,assets/production/audio/voice/s03_m07_l01.ogg
+s03_m07_l02,dialogue,actor_01,s03_m07,نعم!,not_recorded,assets/production/audio/voice/s03_m07_l02.ogg
+s03_m07_l03,dialogue,actor_10,s03_m07,اتبعا الفطر. أنا سأختصر الطريق.,not_recorded,assets/production/audio/voice/s03_m07_l03.ogg
+s03_m08_l01,dialogue,actor_02,s03_m08,الألوان تطير فوق رأسي!,not_recorded,assets/production/audio/voice/s03_m08_l01.ogg
+s03_m08_l02,dialogue,actor_09,s03_m08,هذا خفاش الطلاء. انتظري مرور غباره.,not_recorded,assets/production/audio/voice/s03_m08_l02.ogg
+s03_m09_l01,dialogue,actor_01,s03_m09,البنفسجي لا يظهر.,not_recorded,assets/production/audio/voice/s03_m09_l01.ogg
+s03_m09_l02,dialogue,actor_09,s03_m09,إنه يحب الموسيقى.,not_recorded,assets/production/audio/voice/s03_m09_l02.ogg
+s03_m09_l03,dialogue,actor_02,s03_m09,اضغطي الرموز كما تضيء.,not_recorded,assets/production/audio/voice/s03_m09_l03.ogg
+s03_m10_l01,dialogue,actor_01,s03_m10,الطلاء خلفنا!,not_recorded,assets/production/audio/voice/s03_m10_l01.ogg
+s03_m10_l02,dialogue,actor_10,s03_m10,اركبا ظهري، بسرعة!,not_recorded,assets/production/audio/voice/s03_m10_l02.ogg
+s03_m10_l03,dialogue,actor_01,s03_m10,هل تعرف الطريق؟,not_recorded,assets/production/audio/voice/s03_m10_l03.ogg
+s03_m10_l04,dialogue,actor_10,s03_m10,سأعرفه بعد المنعطف!,not_recorded,assets/production/audio/voice/s03_m10_l04.ogg
+s03_m11_l01,dialogue,actor_11,s03_m11,هذه ألواني! لن أتركها تبهت.,not_recorded,assets/production/audio/voice/s03_m11_l01.ogg
+s03_m11_l02,dialogue,actor_01,s03_m11,نحتاجها كي تزهر الغابة.,not_recorded,assets/production/audio/voice/s03_m11_l02.ogg
+s03_m11_l03,dialogue,actor_09,s03_m11,انظري إلى الغبار حول عباءته.,not_recorded,assets/production/audio/voice/s03_m11_l03.ogg
+s03_m11_l04,dialogue,actor_11,s03_m11,ابتعدوا عن النافورة!,not_recorded,assets/production/audio/voice/s03_m11_l04.ogg
+s03_m12_l01,dialogue,actor_11,s03_m12,كل هذه الألوان… كنت أخفيها؟,not_recorded,assets/production/audio/voice/s03_m12_l01.ogg
+s03_m12_l02,dialogue,actor_01,s03_m12,لمن هذه الرسمة؟,not_recorded,assets/production/audio/voice/s03_m12_l02.ogg
+s03_m12_l03,dialogue,actor_11,s03_m12,مخلوق أزرق وصديقته الصغيرة. كانا يزورانني.,not_recorded,assets/production/audio/voice/s03_m12_l03.ogg
+s03_m12_l04,dialogue,actor_12,s03_m12,أعيدي الثمار… قبل أن يتغير كل شيء.,not_recorded,assets/production/audio/voice/s03_m12_l04.ogg
+s03_m12_l05,dialogue,actor_02,s03_m12,جاء الصوت من جهة النهر!,not_recorded,assets/production/audio/voice/s03_m12_l05.ogg
+s04_m01_l01,dialogue,actor_13,s04_m01,أهلًا على متن أعظم سفينة!,not_recorded,assets/production/audio/voice/s04_m01_l01.ogg
+s04_m01_l02,dialogue,actor_01,s04_m01,لكنها مقلوبة.,not_recorded,assets/production/audio/voice/s04_m01_l02.ogg
+s04_m01_l03,dialogue,actor_13,s04_m01,أفحص بطنها. فحص مهم جدًا.,not_recorded,assets/production/audio/voice/s04_m01_l03.ogg
+s04_m01_l04,dialogue,actor_02,s04_m01,وهل ترتجف السفن أيضًا؟,not_recorded,assets/production/audio/voice/s04_m01_l04.ogg
+s04_m02_l01,dialogue,actor_13,s04_m02,اقفزي إلى الصخرة أولًا.,not_recorded,assets/production/audio/voice/s04_m02_l01.ogg
+s04_m02_l02,dialogue,actor_01,s04_m02,ثم إلى الورقة الكبيرة؟,not_recorded,assets/production/audio/voice/s04_m02_l02.ogg
+s04_m02_l03,dialogue,actor_13,s04_m02,أجل. وأنا… سأبقى قرب القارب.,not_recorded,assets/production/audio/voice/s04_m02_l03.ogg
+s04_m03_l01,dialogue,actor_01,s04_m03,لا أسمع الشلال.,not_recorded,assets/production/audio/voice/s04_m03_l01.ogg
+s04_m03_l02,dialogue,actor_02,s04_m03,حتى بطني صامت!,not_recorded,assets/production/audio/voice/s04_m03_l02.ogg
+s04_m03_l03,dialogue,actor_13,s04_m03,الأصداف تحفظ نغمات النهر. هذه أول علامة.,not_recorded,assets/production/audio/voice/s04_m03_l03.ogg
+s04_m04_l01,dialogue,actor_13,s04_m04,القارب يعرف طريقه.,not_recorded,assets/production/audio/voice/s04_m04_l01.ogg
+s04_m04_l02,dialogue,actor_01,s04_m04,والجذع لا يتركه يمر!,not_recorded,assets/production/audio/voice/s04_m04_l02.ogg
+s04_m04_l03,dialogue,actor_02,s04_m04,نقفز فوقه عندما يقترب.,not_recorded,assets/production/audio/voice/s04_m04_l03.ogg
+s04_m05_l01,dialogue,actor_02,s04_m05,هذه الصدفة تلمع.,not_recorded,assets/production/audio/voice/s04_m05_l01.ogg
+s04_m05_l02,dialogue,actor_01,s04_m05,لكن الحلقة المائية أمامها.,not_recorded,assets/production/audio/voice/s04_m05_l02.ogg
+s04_m05_l03,dialogue,actor_13,s04_m05,انتظري مرور الحلقة، ثم اقفزي.,not_recorded,assets/production/audio/voice/s04_m05_l03.ogg
+s04_m06_l01,dialogue,actor_01,s04_m06,العلامة الثانية هنا!,not_recorded,assets/production/audio/voice/s04_m06_l01.ogg
+s04_m06_l02,dialogue,actor_02,s04_m06,سمعت ماءً! وأخيرًا سمعت بطني.,not_recorded,assets/production/audio/voice/s04_m06_l02.ogg
+s04_m06_l03,dialogue,actor_13,s04_m06,المصعد المائي بدأ يتحرك.,not_recorded,assets/production/audio/voice/s04_m06_l03.ogg
+s04_m07_l01,dialogue,actor_01,s04_m07,أي الفقاعات تحملنا؟,not_recorded,assets/production/audio/voice/s04_m07_l01.ogg
+s04_m07_l02,dialogue,actor_13,s04_m07,التي بداخلها زهرة.,not_recorded,assets/production/audio/voice/s04_m07_l02.ogg
+s04_m07_l03,dialogue,actor_02,s04_m07,والقنديل يرسل الفقاعة الأخرى. انتبهي!,not_recorded,assets/production/audio/voice/s04_m07_l03.ogg
+s04_m08_l01,dialogue,actor_01,s04_m08,الحوت الصغير عالق!,not_recorded,assets/production/audio/voice/s04_m08_l01.ogg
+s04_m08_l02,dialogue,actor_02,s04_m08,ثلاث عقد مضيئة حوله.,not_recorded,assets/production/audio/voice/s04_m08_l02.ogg
+s04_m08_l03,dialogue,actor_01,s04_m08,سأفتحها واحدة واحدة.,not_recorded,assets/production/audio/voice/s04_m08_l03.ogg
+s04_m09_l01,dialogue,actor_01,s04_m09,اكتمل اللحن.,not_recorded,assets/production/audio/voice/s04_m09_l01.ogg
+s04_m09_l02,dialogue,actor_13,s04_m09,اضغطي الأصداف بالترتيب اللامع.,not_recorded,assets/production/audio/voice/s04_m09_l02.ogg
+s04_m09_l03,dialogue,actor_02,s04_m09,أمه ستسمعه هذه المرة!,not_recorded,assets/production/audio/voice/s04_m09_l03.ogg
+s04_m10_l01,dialogue,actor_01,s04_m10,هل تسمح لنا بالركوب؟,not_recorded,assets/production/audio/voice/s04_m10_l01.ogg
+s04_m10_l02,dialogue,actor_13,s04_m10,إنه يومئ برأسه!,not_recorded,assets/production/audio/voice/s04_m10_l02.ogg
+s04_m10_l03,dialogue,actor_02,s04_m10,ظهره أوسع من غرفتي!,not_recorded,assets/production/audio/voice/s04_m10_l03.ogg
+s04_m11_l01,dialogue,actor_14,s04_m11,النغمات تدور في رأسي!,not_recorded,assets/production/audio/voice/s04_m11_l01.ogg
+s04_m11_l02,dialogue,actor_01,s04_m11,سنساعدك على الهدوء.,not_recorded,assets/production/audio/voice/s04_m11_l02.ogg
+s04_m11_l03,dialogue,actor_13,s04_m11,الصخرة تحمينا من الموجة الكبيرة!,not_recorded,assets/production/audio/voice/s04_m11_l03.ogg
+s04_m12_l01,dialogue,actor_15,s04_m12,شكرًا لأنك أعدت صوت صغيري.,not_recorded,assets/production/audio/voice/s04_m12_l01.ogg
+s04_m12_l02,dialogue,actor_01,s04_m12,هل تعرفين صاحب هذه الريشة؟,not_recorded,assets/production/audio/voice/s04_m12_l02.ogg
+s04_m12_l03,dialogue,actor_15,s04_m12,نيلو. لم أسمع غناءه منذ رحيل صديقته.,not_recorded,assets/production/audio/voice/s04_m12_l03.ogg
+s04_m12_l04,dialogue,actor_02,s04_m12,اسمعوا! القطار يطلب المساعدة.,not_recorded,assets/production/audio/voice/s04_m12_l04.ogg
+s05_m01_l01,dialogue,actor_16,s05_m01,أهلًا! هل تحبان السفر؟,not_recorded,assets/production/audio/voice/s05_m01_l01.ogg
+s05_m01_l02,dialogue,actor_02,s05_m01,هل هذه العربة تثلج؟,not_recorded,assets/production/audio/voice/s05_m01_l02.ogg
+s05_m01_l03,dialogue,actor_16,s05_m01,نعم. على البطيخ للأسف!,not_recorded,assets/production/audio/voice/s05_m01_l03.ogg
+s05_m01_l04,dialogue,actor_01,s05_m01,سنساعدك على وصل العربات.,not_recorded,assets/production/audio/voice/s05_m01_l04.ogg
+s05_m02_l01,dialogue,actor_16,s05_m02,المسي رمز الربيع.,not_recorded,assets/production/audio/voice/s05_m02_l01.ogg
+s05_m02_l02,dialogue,actor_01,s05_m02,الأزهار تفتح لنا الطريق!,not_recorded,assets/production/audio/voice/s05_m02_l02.ogg
+s05_m02_l03,dialogue,actor_02,s05_m02,يا ليت البطيخ يفتح نفسه أيضًا.,not_recorded,assets/production/audio/voice/s05_m02_l03.ogg
+s05_m03_l01,dialogue,actor_01,s05_m03,هذه الوصلة الأولى.,not_recorded,assets/production/audio/voice/s05_m03_l01.ogg
+s05_m03_l02,dialogue,actor_16,s05_m03,اسحبي المقبض حتى تضيء الزهرة.,not_recorded,assets/production/audio/voice/s05_m03_l02.ogg
+s05_m03_l03,dialogue,actor_02,s05_m03,العربة توقفت عن الابتعاد!,not_recorded,assets/production/audio/voice/s05_m03_l03.ogg
+s05_m04_l01,dialogue,actor_02,s05_m04,شمس وثلج في الرحلة نفسها!,not_recorded,assets/production/audio/voice/s05_m04_l01.ogg
+s05_m04_l02,dialogue,actor_01,s05_m04,سأعبر فوق المظلات.,not_recorded,assets/production/audio/voice/s05_m04_l02.ogg
+s05_m04_l03,dialogue,actor_16,s05_m04,وانتبهي إلى ركلة الرمل.,not_recorded,assets/production/audio/voice/s05_m04_l03.ogg
+s05_m05_l01,dialogue,actor_01,s05_m05,الغصن أقصر من الفجوة.,not_recorded,assets/production/audio/voice/s05_m05_l01.ogg
+s05_m05_l02,dialogue,actor_16,s05_m05,بدّلي الفصل على اللوحة.,not_recorded,assets/production/audio/voice/s05_m05_l02.ogg
+s05_m05_l03,dialogue,actor_02,s05_m05,الآن صار جسرًا!,not_recorded,assets/production/audio/voice/s05_m05_l03.ogg
+s05_m06_l01,dialogue,actor_01,s05_m06,الوَصلة الثانية ثبتت.,not_recorded,assets/production/audio/voice/s05_m06_l01.ogg
+s05_m06_l02,dialogue,actor_16,s05_m06,بقيت عربة واحدة!,not_recorded,assets/production/audio/voice/s05_m06_l02.ogg
+s05_m06_l03,dialogue,actor_02,s05_m06,سأحرس الأوراق كي لا تهرب.,not_recorded,assets/production/audio/voice/s05_m06_l03.ogg
+s05_m07_l01,dialogue,actor_01,s05_m07,الأرض زلقة!,not_recorded,assets/production/audio/voice/s05_m07_l01.ogg
+s05_m07_l02,dialogue,actor_16,s05_m07,الألواح الخشبية توقف الانزلاق.,not_recorded,assets/production/audio/voice/s05_m07_l02.ogg
+s05_m07_l03,dialogue,actor_02,s05_m07,والكرة القادمة لا تتوقف وحدها!,not_recorded,assets/production/audio/voice/s05_m07_l03.ogg
+s05_m08_l01,dialogue,actor_01,s05_m08,البخار يحجب المقبض.,not_recorded,assets/production/audio/voice/s05_m08_l01.ogg
+s05_m08_l02,dialogue,actor_16,s05_m08,أغلقي الصمام أولًا.,not_recorded,assets/production/audio/voice/s05_m08_l02.ogg
+s05_m08_l03,dialogue,actor_02,s05_m08,ثم نستعمل المصعد، صحيح؟,not_recorded,assets/production/audio/voice/s05_m08_l03.ogg
+s05_m09_l01,dialogue,actor_16,s05_m09,أي فصل يأتي بعد الربيع؟,not_recorded,assets/production/audio/voice/s05_m09_l01.ogg
+s05_m09_l02,dialogue,actor_01,s05_m09,الصيف. ثم الخريف والشتاء!,not_recorded,assets/production/audio/voice/s05_m09_l02.ogg
+s05_m09_l03,dialogue,actor_16,s05_m09,والآن الوصلة الثالثة جاهزة.,not_recorded,assets/production/audio/voice/s05_m09_l03.ogg
+s05_m10_l01,dialogue,actor_02,s05_m10,أمسكت هذه الصورة قبل سقوطها!,not_recorded,assets/production/audio/voice/s05_m10_l01.ogg
+s05_m10_l02,dialogue,actor_01,s05_m10,الطفلة… إنها جدتي!,not_recorded,assets/production/audio/voice/s05_m10_l02.ogg
+s05_m10_l03,dialogue,actor_02,s05_m10,ومعها صاحب الريشة.,not_recorded,assets/production/audio/voice/s05_m10_l03.ogg
+s05_m10_l04,dialogue,actor_16,s05_m10,تمسكا! القنطرة أمامنا!,not_recorded,assets/production/audio/voice/s05_m10_l04.ogg
+s05_m11_l01,dialogue,actor_17,s05_m11,لن يأخذ أحد الشتاء!,not_recorded,assets/production/audio/voice/s05_m11_l01.ogg
+s05_m11_l02,dialogue,actor_01,s05_m11,الفصول تحتاج إلى دورها أيضًا.,not_recorded,assets/production/audio/voice/s05_m11_l02.ogg
+s05_m11_l03,dialogue,actor_16,s05_m11,تحت تاجه ثمرة الفصول.,not_recorded,assets/production/audio/voice/s05_m11_l03.ogg
+s05_m11_l04,dialogue,actor_02,s05_m11,استعدي، تلك كرة كبيرة!,not_recorded,assets/production/audio/voice/s05_m11_l04.ogg
+s05_m12_l01,dialogue,actor_17,s05_m12,أشعر بدفء لطيف.,not_recorded,assets/production/audio/voice/s05_m12_l01.ogg
+s05_m12_l02,dialogue,actor_01,s05_m12,أريد معرفة ما حدث لجدتي ونيلو.,not_recorded,assets/production/audio/voice/s05_m12_l02.ogg
+s05_m12_l03,dialogue,actor_16,s05_m12,الصورة تحمل حلمًا قديمًا.,not_recorded,assets/production/audio/voice/s05_m12_l03.ogg
+s05_m12_l04,dialogue,actor_01,s05_m12,هل تأخذنا إليه؟,not_recorded,assets/production/audio/voice/s05_m12_l04.ogg
+s05_m12_l05,dialogue,actor_16,s05_m12,اعزفي نغمة الصدفة، وسأجد السكة.,not_recorded,assets/production/audio/voice/s05_m12_l05.ogg
+s06_m01_l01,dialogue,actor_18,s06_m01,أهلًا بكم في مدينة… ززز.,not_recorded,assets/production/audio/voice/s06_m01_l01.ogg
+s06_m01_l02,dialogue,actor_02,s06_m01,هل وصلنا إلى وقت النوم؟,not_recorded,assets/production/audio/voice/s06_m01_l02.ogg
+s06_m01_l03,dialogue,actor_01,s06_m01,لدينا صورة نبحث عن قصتها.,not_recorded,assets/production/audio/voice/s06_m01_l03.ogg
+s06_m01_l04,dialogue,actor_18,s06_m01,هذا الباب أعرفه! نحتاج شظاياه الثلاث.,not_recorded,assets/production/audio/voice/s06_m01_l04.ogg
+s06_m02_l01,dialogue,actor_19,s06_m02,صار منزلي كبيرًا جدًا!,not_recorded,assets/production/audio/voice/s06_m02_l01.ogg
+s06_m02_l02,dialogue,actor_01,s06_m02,سأصل إلى رف دميتك.,not_recorded,assets/production/audio/voice/s06_m02_l02.ogg
+s06_m02_l03,dialogue,actor_02,s06_m02,كوب الشاي هنا أكبر من بيت!,not_recorded,assets/production/audio/voice/s06_m02_l03.ogg
+s06_m03_l01,dialogue,actor_19,s06_m03,وجدت هذه الشظية قرب دميتي.,not_recorded,assets/production/audio/voice/s06_m03_l01.ogg
+s06_m03_l02,dialogue,actor_01,s06_m03,أرى طفلة تضحك.,not_recorded,assets/production/audio/voice/s06_m03_l02.ogg
+s06_m03_l03,dialogue,actor_18,s06_m03,احتفظي بها. إنها جزء من الباب.,not_recorded,assets/production/audio/voice/s06_m03_l03.ogg
+s06_m04_l01,dialogue,actor_20,s06_m04,أرفرف، لكنني لا أطير.,not_recorded,assets/production/audio/voice/s06_m04_l01.ogg
+s06_m04_l02,dialogue,actor_01,s06_m04,لنجرّب هذه الفقاعة معًا.,not_recorded,assets/production/audio/voice/s06_m04_l02.ogg
+s06_m04_l03,dialogue,actor_02,s06_m04,أنا أطير أحيانًا. غالبًا بلا اختيار!,not_recorded,assets/production/audio/voice/s06_m04_l03.ogg
+s06_m05_l01,dialogue,actor_01,s06_m05,الجسر لا يصل إلى الحلم التالي.,not_recorded,assets/production/audio/voice/s06_m05_l01.ogg
+s06_m05_l02,dialogue,actor_18,s06_m05,ضعي النجمتين قرب بعضهما.,not_recorded,assets/production/audio/voice/s06_m05_l02.ogg
+s06_m05_l03,dialogue,actor_02,s06_m05,سأنظر بعين واحدة كي لا أنام.,not_recorded,assets/production/audio/voice/s06_m05_l03.ogg
+s06_m06_l01,dialogue,actor_21,s06_m06,الفقاعة ستفرقع!,not_recorded,assets/production/audio/voice/s06_m06_l01.ogg
+s06_m06_l02,dialogue,actor_01,s06_m06,سألمسها معك. واحد… اثنان…,not_recorded,assets/production/audio/voice/s06_m06_l02.ogg
+s06_m06_l03,dialogue,actor_21,s06_m06,هاها! دغدغت أنفي!,not_recorded,assets/production/audio/voice/s06_m06_l03.ogg
+s06_m06_l04,dialogue,actor_01,s06_m06,وظهرت الشظية الثانية.,not_recorded,assets/production/audio/voice/s06_m06_l04.ogg
+s06_m07_l01,dialogue,actor_22,s06_m07,أخاف أن أضيء وحدي.,not_recorded,assets/production/audio/voice/s06_m07_l01.ogg
+s06_m07_l02,dialogue,actor_01,s06_m07,سنضيء المصابيح معك.,not_recorded,assets/production/audio/voice/s06_m07_l02.ogg
+s06_m07_l03,dialogue,actor_02,s06_m07,وأنا سألمع بالضحك!,not_recorded,assets/production/audio/voice/s06_m07_l03.ogg
+s06_m08_l01,dialogue,actor_01,s06_m08,هذا الغلاف يشبه صورتنا.,not_recorded,assets/production/audio/voice/s06_m08_l01.ogg
+s06_m08_l02,dialogue,actor_18,s06_m08,افتحيه. الكتب هنا تصنع طرقًا.,not_recorded,assets/production/audio/voice/s06_m08_l02.ogg
+s06_m08_l03,dialogue,actor_02,s06_m08,إلا كتب الطبخ. تصنع الجوع!,not_recorded,assets/production/audio/voice/s06_m08_l03.ogg
+s06_m09_l01,dialogue,actor_18,s06_m09,هذه الشظية الثالثة.,not_recorded,assets/production/audio/voice/s06_m09_l01.ogg
+s06_m09_l02,dialogue,actor_01,s06_m09,اكتملت الزهرة على الباب!,not_recorded,assets/production/audio/voice/s06_m09_l02.ogg
+s06_m09_l03,dialogue,actor_02,s06_m09,هل سنرى جدتك صغيرة؟,not_recorded,assets/production/audio/voice/s06_m09_l03.ogg
+s06_m10_l01,dialogue,actor_23,s06_m10,سأعود غدًا يا نيلو!,not_recorded,assets/production/audio/voice/s06_m10_l01.ogg
+s06_m10_l02,dialogue,actor_24,s06_m10,سأنتظرك عند السور.,not_recorded,assets/production/audio/voice/s06_m10_l02.ogg
+s06_m10_l03,dialogue,actor_01,s06_m10,الباب أغلق… جدتي تحاول فتحه!,not_recorded,assets/production/audio/voice/s06_m10_l03.ogg
+s06_m10_l04,dialogue,actor_02,s06_m10,ونيلو لم يرها من الجانب الآخر.,not_recorded,assets/production/audio/voice/s06_m10_l04.ogg
+s06_m11_l01,dialogue,actor_25,s06_m11,لا أستطيع ترك هذه الصور!,not_recorded,assets/production/audio/voice/s06_m11_l01.ogg
+s06_m11_l02,dialogue,actor_01,s06_m11,دعنا نعيدها إلى أصحابها.,not_recorded,assets/production/audio/voice/s06_m11_l02.ogg
+s06_m11_l03,dialogue,actor_18,s06_m11,الثمرة بين جناحيه. النور يزيل غبارها.,not_recorded,assets/production/audio/voice/s06_m11_l03.ogg
+s06_m12_l01,dialogue,actor_01,s06_m12,جدتي لم تنسه. حاولت العودة!,not_recorded,assets/production/audio/voice/s06_m12_l01.ogg
+s06_m12_l02,dialogue,actor_02,s06_m12,علينا أن نخبره.,not_recorded,assets/production/audio/voice/s06_m12_l02.ogg
+s06_m12_l03,dialogue,actor_18,s06_m12,خذي مصباحي. سيكشف طريق الجبل.,not_recorded,assets/production/audio/voice/s06_m12_l03.ogg
+s06_m12_l04,dialogue,actor_01,s06_m12,أنا قادمة يا نيلو.,not_recorded,assets/production/audio/voice/s06_m12_l04.ogg
+s07_m01_l01,dialogue,actor_02,s07_m01,لم أعد أرى الطريق.,not_recorded,assets/production/audio/voice/s07_m01_l01.ogg
+s07_m01_l02,dialogue,actor_01,s07_m01,المصباح يكشف علامات على الصخور.,not_recorded,assets/production/audio/voice/s07_m01_l02.ogg
+s07_m01_l03,dialogue,actor_02,s07_m01,هذه منارات الجبل. أصدقاؤنا سيعرفون مكاننا!,not_recorded,assets/production/audio/voice/s07_m01_l03.ogg
+s07_m02_l01,dialogue,actor_01,s07_m02,سأنتظر حتى تتوقف الحصاة.,not_recorded,assets/production/audio/voice/s07_m02_l01.ogg
+s07_m02_l02,dialogue,actor_02,s07_m02,ثم نقفز. خطوة خطوة.,not_recorded,assets/production/audio/voice/s07_m02_l02.ogg
+s07_m03_l01,dialogue,actor_10,s07_m03,هل اشتقتما إلى سرعتي؟,not_recorded,assets/production/audio/voice/s07_m03_l01.ogg
+s07_m03_l02,dialogue,actor_01,s07_m03,أوصلنا إلى تلك المنارة!,not_recorded,assets/production/audio/voice/s07_m03_l02.ogg
+s07_m03_l03,dialogue,actor_10,s07_m03,تمسكا. هذه قفزتي المفضلة.,not_recorded,assets/production/audio/voice/s07_m03_l03.ogg
+s07_m04_l01,dialogue,actor_02,s07_m04,الهواء يصعد من هنا.,not_recorded,assets/production/audio/voice/s07_m04_l01.ogg
+s07_m04_l02,dialogue,actor_01,s07_m04,سأفتح المظلّة.,not_recorded,assets/production/audio/voice/s07_m04_l02.ogg
+s07_m04_l03,dialogue,actor_02,s07_m04,وأنا سأتمسك بخصلة شعرك!,not_recorded,assets/production/audio/voice/s07_m04_l03.ogg
+s07_m05_l01,dialogue,actor_13,s07_m05,وصل القبطان إلى الجبل!,not_recorded,assets/production/audio/voice/s07_m05_l01.ogg
+s07_m05_l02,dialogue,actor_01,s07_m05,هل أنت خائف؟,not_recorded,assets/production/audio/voice/s07_m05_l02.ogg
+s07_m05_l03,dialogue,actor_13,s07_m05,قليلًا… لكن صديقنا ينتظر.,not_recorded,assets/production/audio/voice/s07_m05_l03.ogg
+s07_m06_l01,dialogue,actor_01,s07_m06,المنارة الثانية أضاءت.,not_recorded,assets/production/audio/voice/s07_m06_l01.ogg
+s07_m06_l02,dialogue,actor_02,s07_m06,انظري! ألوان لولو بين الغيوم!,not_recorded,assets/production/audio/voice/s07_m06_l02.ogg
+s07_m07_l01,dialogue,actor_09,s07_m07,اختاري اللون الذي يلمع على الصخرة.,not_recorded,assets/production/audio/voice/s07_m07_l01.ogg
+s07_m07_l02,dialogue,actor_01,s07_m07,الجسر ينمو!,not_recorded,assets/production/audio/voice/s07_m07_l02.ogg
+s07_m07_l03,dialogue,actor_09,s07_m07,سنصل إليك من الطرف الآخر.,not_recorded,assets/production/audio/voice/s07_m07_l03.ogg
+s07_m08_l01,dialogue,actor_01,s07_m08,الحواف تظهر بنور المصباح.,not_recorded,assets/production/audio/voice/s07_m08_l01.ogg
+s07_m08_l02,dialogue,actor_02,s07_m08,والثعلب سيقفز ثم يستريح. انتظريه.,not_recorded,assets/production/audio/voice/s07_m08_l02.ogg
+s07_m09_l01,dialogue,actor_16,s07_m09,أفسحوا الطريق لقطار الإنقاذ!,not_recorded,assets/production/audio/voice/s07_m09_l01.ogg
+s07_m09_l02,dialogue,actor_01,s07_m09,المنارة الثالثة تعمل!,not_recorded,assets/production/audio/voice/s07_m09_l02.ogg
+s07_m09_l03,dialogue,actor_10,s07_m09,كلنا هنا. اذهبي إلى نيلو.,not_recorded,assets/production/audio/voice/s07_m09_l03.ogg
+s07_m10_l01,dialogue,actor_12,s07_m10,من أين لك هذه الزهرة؟,not_recorded,assets/production/audio/voice/s07_m10_l01.ogg
+s07_m10_l02,dialogue,actor_01,s07_m10,جدتي أعطتني إياها!,not_recorded,assets/production/audio/voice/s07_m10_l02.ogg
+s07_m10_l03,dialogue,actor_02,s07_m10,الصورة! الريح خطفتها!,not_recorded,assets/production/audio/voice/s07_m10_l03.ogg
+s07_m10_l04,dialogue,actor_01,s07_m10,لن أتركها تضيع!,not_recorded,assets/production/audio/voice/s07_m10_l04.ogg
+s07_m11_l01,dialogue,actor_02,s07_m11,أنا خائف يا دِيم.,not_recorded,assets/production/audio/voice/s07_m11_l01.ogg
+s07_m11_l02,dialogue,actor_01,s07_m11,وأنا أيضًا. سنعبر معًا.,not_recorded,assets/production/audio/voice/s07_m11_l02.ogg
+s07_m11_l03,dialogue,actor_12,s07_m11,لا أستطيع إيقاف الريح!,not_recorded,assets/production/audio/voice/s07_m11_l03.ogg
+s07_m11_l04,dialogue,actor_01,s07_m11,سأبعد الغبار حتى أصل إليك.,not_recorded,assets/production/audio/voice/s07_m11_l04.ogg
+s07_m12_l01,dialogue,actor_01,s07_m12,هذه جدتي في الصورة. ما زالت تذكرك.,not_recorded,assets/production/audio/voice/s07_m12_l01.ogg
+s07_m12_l02,dialogue,actor_12,s07_m12,ظننتها نسيتني.,not_recorded,assets/production/audio/voice/s07_m12_l02.ogg
+s07_m12_l03,dialogue,actor_01,s07_m12,الباب أغلق. لقد رأيتها تبحث عنك.,not_recorded,assets/production/audio/voice/s07_m12_l03.ogg
+s07_m12_l04,dialogue,actor_12,s07_m12,هل… أستطيع رؤيتها؟,not_recorded,assets/production/audio/voice/s07_m12_l04.ogg
+s07_m12_l05,dialogue,actor_01,s07_m12,تعال معي. سنسألها معًا.,not_recorded,assets/production/audio/voice/s07_m12_l05.ogg
+s07_m12_l06,dialogue,actor_02,s07_m12,انظروا! الظلال صارت فراشات!,not_recorded,assets/production/audio/voice/s07_m12_l06.ogg
+s08_m01_l01,dialogue,actor_05,s08_m01,الخمسة عادوا!,not_recorded,assets/production/audio/voice/s08_m01_l01.ogg
+s08_m01_l02,dialogue,actor_01,s08_m01,ساعدني يا نيلو في وضع الثمار.,not_recorded,assets/production/audio/voice/s08_m01_l02.ogg
+s08_m01_l03,dialogue,actor_12,s08_m01,كنت أخاف أن ينطفئ الضوء.,not_recorded,assets/production/audio/voice/s08_m01_l03.ogg
+s08_m01_l04,dialogue,actor_01,s08_m01,انظر كيف يصل الآن إلى الجميع.,not_recorded,assets/production/audio/voice/s08_m01_l04.ogg
+s08_m02_l01,dialogue,actor_07,s08_m02,المهرجان عاد! هل تساعديننا في الزينة؟,not_recorded,assets/production/audio/voice/s08_m02_l01.ogg
+s08_m02_l02,dialogue,actor_01,s08_m02,أريد العودة إلى جدتي.,not_recorded,assets/production/audio/voice/s08_m02_l02.ogg
+s08_m02_l03,dialogue,actor_05,s08_m02,نثبت جسر الفوانيس أولًا، ثم يصل بكما إلى السور.,not_recorded,assets/production/audio/voice/s08_m02_l03.ogg
+s08_m03_l01,dialogue,actor_06,s08_m03,هذا أول شريط، وفراولة لك.,not_recorded,assets/production/audio/voice/s08_m03_l01.ogg
+s08_m03_l02,dialogue,actor_02,s08_m03,وفراولة للرفيق؟,not_recorded,assets/production/audio/voice/s08_m03_l02.ogg
+s08_m03_l03,dialogue,actor_06,s08_m03,أنت أكلت اثنتين بالفعل!,not_recorded,assets/production/audio/voice/s08_m03_l03.ogg
+s08_m04_l01,dialogue,actor_12,s08_m04,يمكنني حملك إلى الشرفة.,not_recorded,assets/production/audio/voice/s08_m04_l01.ogg
+s08_m04_l02,dialogue,actor_01,s08_m04,سنجد الشريط من الأعلى.,not_recorded,assets/production/audio/voice/s08_m04_l02.ogg
+s08_m04_l03,dialogue,actor_02,s08_m04,وأنا من الأسفل… قرب الطعام.,not_recorded,assets/production/audio/voice/s08_m04_l03.ogg
+s08_m05_l01,dialogue,actor_09,s08_m05,رسمت لك مكانًا في المسرح.,not_recorded,assets/production/audio/voice/s08_m05_l01.ogg
+s08_m05_l02,dialogue,actor_10,s08_m05,وأعددت سباقًا صغيرًا!,not_recorded,assets/production/audio/voice/s08_m05_l02.ogg
+s08_m05_l03,dialogue,actor_01,s08_m05,بعد أن نثبت طريق العودة.,not_recorded,assets/production/audio/voice/s08_m05_l03.ogg
+s08_m05_l04,dialogue,actor_10,s08_m05,سأحتفظ لك بخط البداية.,not_recorded,assets/production/audio/voice/s08_m05_l04.ogg
+s08_m06_l01,dialogue,actor_01,s08_m06,هذا الشريط الثاني.,not_recorded,assets/production/audio/voice/s08_m06_l01.ogg
+s08_m06_l02,dialogue,actor_16,s08_m06,الطبول تسمعه!,not_recorded,assets/production/audio/voice/s08_m06_l02.ogg
+s08_m06_l03,dialogue,actor_02,s08_m06,هل يمكن أن ترقص الورقة؟ انظروا!,not_recorded,assets/production/audio/voice/s08_m06_l03.ogg
+s08_m07_l01,dialogue,actor_13,s08_m07,البالون مربوط جيدًا هذه المرة.,not_recorded,assets/production/audio/voice/s08_m07_l01.ogg
+s08_m07_l02,dialogue,actor_01,s08_m07,هذه المرة؟,not_recorded,assets/production/audio/voice/s08_m07_l02.ogg
+s08_m07_l03,dialogue,actor_13,s08_m07,قصة طويلة. اقفزي عندما يهبط.,not_recorded,assets/production/audio/voice/s08_m07_l03.ogg
+s08_m08_l01,dialogue,actor_09,s08_m08,هذه عربة ألواننا.,not_recorded,assets/production/audio/voice/s08_m08_l01.ogg
+s08_m08_l02,dialogue,actor_01,s08_m08,كل من ساعدناه صار هنا.,not_recorded,assets/production/audio/voice/s08_m08_l02.ogg
+s08_m08_l03,dialogue,actor_12,s08_m08,لم أر الوادي سعيدًا هكذا منذ زمن.,not_recorded,assets/production/audio/voice/s08_m08_l03.ogg
+s08_m09_l01,dialogue,actor_01,s08_m09,الشريط الثالث في مكانه.,not_recorded,assets/production/audio/voice/s08_m09_l01.ogg
+s08_m09_l02,dialogue,actor_26,s08_m09,جاهز لعرض النور!,not_recorded,assets/production/audio/voice/s08_m09_l02.ogg
+s08_m09_l03,dialogue,actor_02,s08_m09,هل العرض فيه بسكويت؟,not_recorded,assets/production/audio/voice/s08_m09_l03.ogg
+s08_m10_l01,dialogue,actor_16,s08_m10,الفطر أولًا، ثم مصعد السحابة!,not_recorded,assets/production/audio/voice/s08_m10_l01.ogg
+s08_m10_l02,dialogue,actor_09,s08_m10,وسنضيء لك مكان الهبوط.,not_recorded,assets/production/audio/voice/s08_m10_l02.ogg
+s08_m10_l03,dialogue,actor_01,s08_m10,هيا يا ورّوق، نعرف هذه القفزات!,not_recorded,assets/production/audio/voice/s08_m10_l03.ogg
+s08_m11_l01,dialogue,actor_26,s08_m11,نلعب معًا؟ اضيئي فوانيسي واحدة بعد أخرى!,not_recorded,assets/production/audio/voice/s08_m11_l01.ogg
+s08_m11_l02,dialogue,actor_01,s08_m11,هيا نبدأ!,not_recorded,assets/production/audio/voice/s08_m11_l02.ogg
+s08_m11_l03,dialogue,actor_26,s08_m11,انتبهي للشرائط… والآن قصاصات المهرجان!,not_recorded,assets/production/audio/voice/s08_m11_l03.ogg
+s08_m11_l04,dialogue,actor_02,s08_m11,كل فانوس يفتح جزءًا من الجسر!,not_recorded,assets/production/audio/voice/s08_m11_l04.ogg
+s08_m12_l01,dialogue,actor_05,s08_m12,هذا تاجك يا دِيم، بطلة الوادي.,not_recorded,assets/production/audio/voice/s08_m12_l01.ogg
+s08_m12_l02,dialogue,actor_01,s08_m12,سأعود لزيارتكم.,not_recorded,assets/production/audio/voice/s08_m12_l02.ogg
+s08_m12_l03,dialogue,actor_02,s08_m12,وأنا قادم لتفقد بسكويت جدتك.,not_recorded,assets/production/audio/voice/s08_m12_l03.ogg
+s08_m12_l04,dialogue,actor_01,s08_m12,جدتي، أحضرت صديقًا للشاي.,not_recorded,assets/production/audio/voice/s08_m12_l04.ogg
+s08_m12_l05,dialogue,actor_03,s08_m12,نيلو…؟,not_recorded,assets/production/audio/voice/s08_m12_l05.ogg
+s08_m12_l06,dialogue,actor_12,s08_m12,هل ما زلت تذكرينني؟,not_recorded,assets/production/audio/voice/s08_m12_l06.ogg
+s08_m12_l07,dialogue,actor_03,s08_m12,كلما رأيت هذه الزهرة.,not_recorded,assets/production/audio/voice/s08_m12_l07.ogg
+s08_m12_l08,dialogue,actor_12,s08_m12,انتظرتك طويلًا.,not_recorded,assets/production/audio/voice/s08_m12_l08.ogg
+s08_m12_l09,dialogue,actor_03,s08_m12,وبحثت عنك طويلًا. تعال.,not_recorded,assets/production/audio/voice/s08_m12_l09.ogg
+s08_m12_l10,dialogue,actor_02,s08_m12,لحظة… لماذا تتحرك الحقيبة؟,not_recorded,assets/production/audio/voice/s08_m12_l10.ogg
+s08_m12_l11,dialogue,actor_01,s08_m12,بيضة؟ من وضعها هنا؟,not_recorded,assets/production/audio/voice/s08_m12_l11.ogg
+s01_minor1_warning,event_voice,actor_02,,كرة أوراق!,not_recorded,assets/production/audio/voice/s01_minor1_warning.ogg
+s01_boss_attack1_warning,event_voice,actor_02,,ورقة قادمة!,not_recorded,assets/production/audio/voice/s01_boss_attack1_warning.ogg
+s01_minor2_warning,event_voice,actor_02,,انتظري التدحرج!,not_recorded,assets/production/audio/voice/s01_minor2_warning.ogg
+s01_boss_attack2_warning,event_voice,actor_02,,جذر أمامك!,not_recorded,assets/production/audio/voice/s01_boss_attack2_warning.ogg
+s01_minor3_warning,event_voice,actor_02,,ابتعدي عن اللقاح!,not_recorded,assets/production/audio/voice/s01_minor3_warning.ogg
+s01_boss_attack3_warning,event_voice,actor_02,,اقفزي!,not_recorded,assets/production/audio/voice/s01_boss_attack3_warning.ogg
+s01_minor4_warning,event_voice,actor_02,,البذرة فوقك!,not_recorded,assets/production/audio/voice/s01_minor4_warning.ogg
+s01_boss_attack4_warning,event_voice,actor_02,,بين الجذور!,not_recorded,assets/production/audio/voice/s01_boss_attack4_warning.ogg
+s02_minor1_warning,event_voice,actor_02,,فقاعة قادمة!,not_recorded,assets/production/audio/voice/s02_minor1_warning.ogg
+s02_boss_attack1_warning,event_voice,actor_02,,فقاعة قادمة!,not_recorded,assets/production/audio/voice/s02_boss_attack1_warning.ogg
+s02_minor2_warning,event_voice,actor_02,,أرض زلقة!,not_recorded,assets/production/audio/voice/s02_minor2_warning.ogg
+s02_boss_attack2_warning,event_voice,actor_02,,فقاعات أمامك!,not_recorded,assets/production/audio/voice/s02_boss_attack2_warning.ogg
+s02_minor3_warning,event_voice,actor_02,,انتبهي للاندفاع!,not_recorded,assets/production/audio/voice/s02_minor3_warning.ogg
+s02_boss_attack3_warning,event_voice,actor_02,,وسائد قادمة!,not_recorded,assets/production/audio/voice/s02_boss_attack3_warning.ogg
+s02_minor4_warning,event_voice,actor_02,,وسادة قافزة!,not_recorded,assets/production/audio/voice/s02_minor4_warning.ogg
+s02_boss_attack4_warning,event_voice,actor_02,,إلى الفتحة!,not_recorded,assets/production/audio/voice/s02_boss_attack4_warning.ogg
+s03_minor1_warning,event_voice,actor_02,,قطرة طلاء!,not_recorded,assets/production/audio/voice/s03_minor1_warning.ogg
+s03_boss_attack1_warning,event_voice,actor_02,,قطرة طلاء!,not_recorded,assets/production/audio/voice/s03_boss_attack1_warning.ogg
+s03_minor2_warning,event_voice,actor_02,,ابتعدي عن الخنفساء!,not_recorded,assets/production/audio/voice/s03_minor2_warning.ogg
+s03_boss_attack2_warning,event_voice,actor_02,,اقفزي فوق الذيل!,not_recorded,assets/production/audio/voice/s03_boss_attack2_warning.ogg
+s03_minor3_warning,event_voice,actor_02,,انتظري الغصن!,not_recorded,assets/production/audio/voice/s03_minor3_warning.ogg
+s03_boss_attack3_warning,event_voice,actor_02,,كرات قافزة!,not_recorded,assets/production/audio/voice/s03_boss_attack3_warning.ogg
+s03_minor4_warning,event_voice,actor_02,,غبار فوقك!,not_recorded,assets/production/audio/voice/s03_minor4_warning.ogg
+s03_boss_attack4_warning,event_voice,actor_02,,ابتعدي عن العلامات!,not_recorded,assets/production/audio/voice/s03_boss_attack4_warning.ogg
+s04_minor1_warning,event_voice,actor_02,,رشة ماء!,not_recorded,assets/production/audio/voice/s04_minor1_warning.ogg
+s04_boss_attack1_warning,event_voice,actor_02,,قطرة ماء!,not_recorded,assets/production/audio/voice/s04_boss_attack1_warning.ogg
+s04_minor2_warning,event_voice,actor_02,,قطرة قادمة!,not_recorded,assets/production/audio/voice/s04_minor2_warning.ogg
+s04_boss_attack2_warning,event_voice,actor_02,,حلقات أمامك!,not_recorded,assets/production/audio/voice/s04_boss_attack2_warning.ogg
+s04_minor3_warning,event_voice,actor_02,,حلقة ماء!,not_recorded,assets/production/audio/voice/s04_minor3_warning.ogg
+s04_boss_attack3_warning,event_voice,actor_02,,اقفزي فوق الموجة!,not_recorded,assets/production/audio/voice/s04_boss_attack3_warning.ogg
+s04_minor4_warning,event_voice,actor_02,,فقاعة قادمة!,not_recorded,assets/production/audio/voice/s04_minor4_warning.ogg
+s04_boss_attack4_warning,event_voice,actor_02,,خلف الصخرة!,not_recorded,assets/production/audio/voice/s04_boss_attack4_warning.ogg
+s05_minor1_warning,event_voice,actor_02,,كرة ثلج!,not_recorded,assets/production/audio/voice/s05_minor1_warning.ogg
+s05_boss_attack1_warning,event_voice,actor_02,,كرة ثلج!,not_recorded,assets/production/audio/voice/s05_boss_attack1_warning.ogg
+s05_minor2_warning,event_voice,actor_02,,ورقة قادمة!,not_recorded,assets/production/audio/voice/s05_minor2_warning.ogg
+s05_boss_attack2_warning,event_voice,actor_02,,ابتعدي عن انزلاقه!,not_recorded,assets/production/audio/voice/s05_boss_attack2_warning.ogg
+s05_minor3_warning,event_voice,actor_02,,نفخة بتلات!,not_recorded,assets/production/audio/voice/s05_minor3_warning.ogg
+s05_boss_attack3_warning,event_voice,actor_02,,ابتعدي عن العلامات!,not_recorded,assets/production/audio/voice/s05_boss_attack3_warning.ogg
+s05_minor4_warning,event_voice,actor_02,,رمل أمامك!,not_recorded,assets/production/audio/voice/s05_minor4_warning.ogg
+s05_boss_attack4_warning,event_voice,actor_02,,إلى المنصة!,not_recorded,assets/production/audio/voice/s05_boss_attack4_warning.ogg
+s06_minor1_warning,event_voice,actor_02,,وسادة قافزة!,not_recorded,assets/production/audio/voice/s06_minor1_warning.ogg
+s06_boss_attack1_warning,event_voice,actor_02,,نجمة قادمة!,not_recorded,assets/production/audio/voice/s06_boss_attack1_warning.ogg
+s06_minor2_warning,event_voice,actor_02,,فقاعة قادمة!,not_recorded,assets/production/audio/voice/s06_minor2_warning.ogg
+s06_boss_attack2_warning,event_voice,actor_02,,وسائد قادمة!,not_recorded,assets/production/audio/voice/s06_boss_attack2_warning.ogg
+s06_minor3_warning,event_voice,actor_02,,حلقة خيط!,not_recorded,assets/production/audio/voice/s06_minor3_warning.ogg
+s06_boss_attack3_warning,event_voice,actor_02,,انتبهي للفقاعات!,not_recorded,assets/production/audio/voice/s06_boss_attack3_warning.ogg
+s06_minor4_warning,event_voice,actor_02,,نجمة متدحرجة!,not_recorded,assets/production/audio/voice/s06_minor4_warning.ogg
+s06_boss_attack4_warning,event_voice,actor_02,,إلى الفتحة!,not_recorded,assets/production/audio/voice/s06_boss_attack4_warning.ogg
+s07_minor1_warning,event_voice,actor_02,,دوامة قريبة!,not_recorded,assets/production/audio/voice/s07_minor1_warning.ogg
+s07_boss_attack1_warning,event_voice,actor_02,,نفخة هواء!,not_recorded,assets/production/audio/voice/s07_boss_attack1_warning.ogg
+s07_minor2_warning,event_voice,actor_02,,سحابة فوقك!,not_recorded,assets/production/audio/voice/s07_minor2_warning.ogg
+s07_boss_attack2_warning,event_voice,actor_02,,اقفزي فوق الريح!,not_recorded,assets/production/audio/voice/s07_boss_attack2_warning.ogg
+s07_minor3_warning,event_voice,actor_02,,حصاة متدحرجة!,not_recorded,assets/production/audio/voice/s07_minor3_warning.ogg
+s07_boss_attack3_warning,event_voice,actor_02,,دوامات قادمة!,not_recorded,assets/production/audio/voice/s07_boss_attack3_warning.ogg
+s07_minor4_warning,event_voice,actor_02,,انتظري قفزته!,not_recorded,assets/production/audio/voice/s07_minor4_warning.ogg
+s07_boss_attack4_warning,event_voice,actor_02,,إلى الضوء!,not_recorded,assets/production/audio/voice/s07_boss_attack4_warning.ogg
+s08_minor1_warning,event_voice,actor_02,,قصاصات قادمة!,not_recorded,assets/production/audio/voice/s08_minor1_warning.ogg
+s08_boss_attack1_warning,event_voice,actor_02,,قصاصات قادمة!,not_recorded,assets/production/audio/voice/s08_boss_attack1_warning.ogg
+s08_minor2_warning,event_voice,actor_02,,انتظري الشريط!,not_recorded,assets/production/audio/voice/s08_minor2_warning.ogg
+s08_boss_attack2_warning,event_voice,actor_02,,انتبهي للشريط!,not_recorded,assets/production/audio/voice/s08_boss_attack2_warning.ogg
+s08_minor3_warning,event_voice,actor_02,,اقفزي فوق الصوت!,not_recorded,assets/production/audio/voice/s08_minor3_warning.ogg
+s08_boss_attack3_warning,event_voice,actor_02,,اقفزي فوق الصوت!,not_recorded,assets/production/audio/voice/s08_boss_attack3_warning.ogg
+s08_minor4_warning,event_voice,actor_02,,نفخة هواء!,not_recorded,assets/production/audio/voice/s08_minor4_warning.ogg
+s08_boss_attack4_warning,event_voice,actor_02,,إلى المكان المضيء!,not_recorded,assets/production/audio/voice/s08_boss_attack4_warning.ogg
+pickup_01,event_voice,actor_01,,استعدت بعض قوتي!,not_recorded,assets/production/audio/voice/pickup_01.ogg
+pickup_02,event_voice,actor_01,,عدت بكامل قوتي!,not_recorded,assets/production/audio/voice/pickup_02.ogg
+pickup_03,event_voice,actor_01,,فقاعة تحميني!,not_recorded,assets/production/audio/voice/pickup_03.ogg
+pickup_04,event_voice,actor_01,,نوري أقوى الآن!,not_recorded,assets/production/audio/voice/pickup_04.ogg
+pickup_05,event_voice,actor_01,,قدماي خفيفتان!,not_recorded,assets/production/audio/voice/pickup_05.ogg
+pickup_06,event_voice,actor_01,,قفزة أخرى في الهواء!,not_recorded,assets/production/audio/voice/pickup_06.ogg
+pickup_07,event_voice,actor_01,,النجوم تأتي إليّ!,not_recorded,assets/production/audio/voice/pickup_07.ogg
+pickup_08,event_voice,actor_01,,قلبي يتسع للمغامرة!,not_recorded,assets/production/audio/voice/pickup_08.ogg
+pickup_09,event_voice,actor_01,,نوري يعود أسرع!,not_recorded,assets/production/audio/voice/pickup_09.ogg
+pickup_10,event_voice,actor_01,,البلّوطة تخفف الضربات!,not_recorded,assets/production/audio/voice/pickup_10.ogg
+pickup_11,event_voice,actor_01,,قوة جديدة في زهرتي!,not_recorded,assets/production/audio/voice/pickup_11.ogg
+pickup_12,event_voice,actor_01,,كل شيء يتحرك ببطء!,not_recorded,assets/production/audio/voice/pickup_12.ogg
+general_jump_tip,event_voice,actor_02,,اقفزي مرة أخرى في الهواء!,not_recorded,assets/production/audio/voice/general_jump_tip.ogg
+general_light_tip,event_voice,actor_02,,اقتربي واضغطي زرّ النور.,not_recorded,assets/production/audio/voice/general_light_tip.ogg
+general_safe_leaf,event_voice,actor_02,,المظلّة ستبطئ نزولنا!,not_recorded,assets/production/audio/voice/general_safe_leaf.ogg
+general_health_low,event_voice,actor_02,,هناك فراولة قرب الفانوس.,not_recorded,assets/production/audio/voice/general_health_low.ogg
+general_health_low_nosupply,event_voice,actor_02,,لنرتح عند الفانوس القادم.,not_recorded,assets/production/audio/voice/general_health_low_nosupply.ogg
+general_retry,event_voice,actor_01,,سأحاول مرة أخرى.,not_recorded,assets/production/audio/voice/general_retry.ogg
+general_fall,event_voice,actor_02,,تمسكي بالسحابة!,not_recorded,assets/production/audio/voice/general_fall.ogg
+general_checkpoint,event_voice,actor_02,,وصلنا إلى فانوس آمن!,not_recorded,assets/production/audio/voice/general_checkpoint.ogg
+general_secret,event_voice,actor_01,,ممر صغير! ماذا يوجد هناك؟,not_recorded,assets/production/audio/voice/general_secret.ogg
+general_step_back,event_voice,actor_02,,لننتظر حتى تمر الهجمة.,not_recorded,assets/production/audio/voice/general_step_back.ogg
+general_boss_recovery,event_voice,actor_02,,الآن! نورك يا دِيم!,not_recorded,assets/production/audio/voice/general_boss_recovery.ogg
+general_finish,event_voice,actor_02,,نجحنا! يا لها من مغامرة!,not_recorded,assets/production/audio/voice/general_finish.ogg
+general_idle,event_voice,actor_02,,سأنتظرك هنا.,not_recorded,assets/production/audio/voice/general_idle.ogg
+general_idle_biscuit,event_voice,actor_02,,هل بقيت قطعة بسكويت؟,not_recorded,assets/production/audio/voice/general_idle_biscuit.ogg
+general_hug,event_voice,actor_03,,مكانك هنا، قربنا.,not_recorded,assets/production/audio/voice/general_hug.ogg
+s01_world_music,world_music,,,,not_composed,assets/production/audio/music/s01_world_music.ogg
+s01_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s01_boss_music.ogg
+s02_world_music,world_music,,,,not_composed,assets/production/audio/music/s02_world_music.ogg
+s02_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s02_boss_music.ogg
+s03_world_music,world_music,,,,not_composed,assets/production/audio/music/s03_world_music.ogg
+s03_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s03_boss_music.ogg
+s04_world_music,world_music,,,,not_composed,assets/production/audio/music/s04_world_music.ogg
+s04_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s04_boss_music.ogg
+s05_world_music,world_music,,,,not_composed,assets/production/audio/music/s05_world_music.ogg
+s05_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s05_boss_music.ogg
+s06_world_music,world_music,,,,not_composed,assets/production/audio/music/s06_world_music.ogg
+s06_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s06_boss_music.ogg
+s07_world_music,world_music,,,,not_composed,assets/production/audio/music/s07_world_music.ogg
+s07_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s07_boss_music.ogg
+s08_world_music,world_music,,,,not_composed,assets/production/audio/music/s08_world_music.ogg
+s08_boss_music,boss_music,,,,not_composed,assets/production/audio/music/s08_boss_music.ogg
+menu_theme,music,,,,not_composed,
+finale_theme,music,,,,not_composed,
+sfx_jump,sfx,,,,not_created,assets/production/audio/sfx/jump.ogg
+sfx_double_jump,sfx,,,,not_created,assets/production/audio/sfx/double_jump.ogg
+sfx_land_wood,sfx,,,,not_created,assets/production/audio/sfx/land_wood.ogg
+sfx_land_stone,sfx,,,,not_created,assets/production/audio/sfx/land_stone.ogg
+sfx_land_snow,sfx,,,,not_created,assets/production/audio/sfx/land_snow.ogg
+sfx_land_cushion,sfx,,,,not_created,assets/production/audio/sfx/land_cushion.ogg
+sfx_light_attack,sfx,,,,not_created,assets/production/audio/sfx/light_attack.ogg
+sfx_light_hit,sfx,,,,not_created,assets/production/audio/sfx/light_hit.ogg
+sfx_player_hurt,sfx,,,,not_created,assets/production/audio/sfx/player_hurt.ogg
+sfx_shield_break,sfx,,,,not_created,assets/production/audio/sfx/shield_break.ogg
+sfx_heal,sfx,,,,not_created,assets/production/audio/sfx/heal.ogg
+sfx_pickup_coin,sfx,,,,not_created,assets/production/audio/sfx/pickup_coin.ogg
+sfx_pickup_gem,sfx,,,,not_created,assets/production/audio/sfx/pickup_gem.ogg
+sfx_pickup_story,sfx,,,,not_created,assets/production/audio/sfx/pickup_story.ogg
+sfx_powerup,sfx,,,,not_created,assets/production/audio/sfx/powerup.ogg
+sfx_checkpoint,sfx,,,,not_created,assets/production/audio/sfx/checkpoint.ogg
+sfx_door_open,sfx,,,,not_created,assets/production/audio/sfx/door_open.ogg
+sfx_gate_unlock,sfx,,,,not_created,assets/production/audio/sfx/gate_unlock.ogg
+sfx_mushroom_bounce,sfx,,,,not_created,assets/production/audio/sfx/mushroom_bounce.ogg
+sfx_glide,sfx,,,,not_created,assets/production/audio/sfx/glide.ogg
+sfx_water_rescue,sfx,,,,not_created,assets/production/audio/sfx/water_rescue.ogg
+sfx_boss_warn_simple,sfx,,,,not_created,assets/production/audio/sfx/boss_warn_simple.ogg
+sfx_boss_warn_medium,sfx,,,,not_created,assets/production/audio/sfx/boss_warn_medium.ogg
+sfx_boss_warn_strong,sfx,,,,not_created,assets/production/audio/sfx/boss_warn_strong.ogg
+sfx_boss_clear,sfx,,,,not_created,assets/production/audio/sfx/boss_clear.ogg
+sfx_stage_clear,sfx,,,,not_created,assets/production/audio/sfx/stage_clear.ogg
+sfx_menu_click,sfx,,,,not_created,assets/production/audio/sfx/menu_click.ogg
+sfx_menu_back,sfx,,,,not_created,assets/production/audio/sfx/menu_back.ogg
+sfx_bell,sfx,,,,not_created,assets/production/audio/sfx/bell.ogg
+sfx_shell_note,sfx,,,,not_created,assets/production/audio/sfx/shell_note.ogg
+sfx_train_whistle,sfx,,,,not_created,assets/production/audio/sfx/train_whistle.ogg
+sfx_nilo_wingbeat,sfx,,,,not_created,assets/production/audio/sfx/nilo_wingbeat.ogg

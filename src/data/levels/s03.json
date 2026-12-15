@@ -1,0 +1,248 @@
+{
+  "id": "s03",
+  "ordinal": 3,
+  "name_ar": "الألوان الهاربة",
+  "region_ar": "غابة الألوان",
+  "target_main_minutes": [
+    25,
+    30
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "إعادة ألوان لوحة لولو واسترداد ثمرة الألوان.",
+  "main_mechanic_ar": "تلوين منصّات وتغيير الطريق وركوب فلفل",
+  "entry_from": "s02",
+  "exit_to": "s04",
+  "boss_id": "s03_boss",
+  "minor_enemy_ids": [
+    "s03_minor1",
+    "s03_minor2",
+    "s03_minor3",
+    "s03_minor4"
+  ],
+  "reward_id": "s03_reward",
+  "required_story_tokens": [
+    "s03_token1",
+    "s03_token2",
+    "s03_token3"
+  ],
+  "segments": [
+    {
+      "id": "s03_m01",
+      "ordinal": 1,
+      "title_ar": "عتبة الغابة الرمادية",
+      "layout_description_ar": "أشجار فضية وممر أفقي هادئ يتكشف فيه أثر لون أصفر هارب.",
+      "gameplay_description_ar": "تلتقي دِيم بلولو وتتسلم فرشاة مؤقتة مقيدة بمواضع الرسم في هذه المرحلة.",
+      "story_beat_ar": "لولو تشرح اختباء الألوان والطريق الناقص",
+      "dialogue_scene_id": "s03_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m02",
+      "ordinal": 2,
+      "title_ar": "حديقة اليرقات",
+      "layout_description_ar": "منصّات أوراق كبيرة وجذور منخفضة، تتدرج إلى فجوة صغيرة.",
+      "gameplay_description_ar": "يرقة الألوان تبصق قطرة واحدة. أول ورقة ترسمها دِيم تصبح منصة ثابتة، ثم تجرب العبور.",
+      "story_beat_ar": "فرشاة مستعارة تكشف أول منصة رمادية",
+      "dialogue_scene_id": "s03_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s03_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m03",
+      "ordinal": 3,
+      "title_ar": "بركة الأصفر",
+      "layout_description_ar": "ثلاث زهرات مغلقة على ارتفاعات متدرجة، ومفتاح لملء ساقية.",
+      "gameplay_description_ar": "تفتح دِيم الزهرات بتوصيل الماء، فتظهر أول بقعة لون مطلوبة. فانوس حفظ.",
+      "story_beat_ar": "عودة الأصفر تفتح زهرات البركة",
+      "dialogue_scene_id": "s03_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s03_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m04",
+      "ordinal": 4,
+      "title_ar": "ثمار التوت",
+      "layout_description_ar": "مسار أعلى فوق أغصان ومسار أسفل بين جذوع تتدحرج بقربها خنفساء التوت.",
+      "gameplay_description_ar": "تختار دِيم تجاوز الخنفساء من الأعلى أو مواجهتها بالنور. فرع سري يحمل زهرة قوة.",
+      "story_beat_ar": "ثمار التوت تحمل اللون الذي تجمعه الحرباء",
+      "dialogue_scene_id": "s03_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s03_minor2"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m05",
+      "ordinal": 5,
+      "title_ar": "محطة لولو",
+      "layout_description_ar": "ساحة رسامة صغيرة آمنة، يتوسطها قالب قوس مرسوم بخط منقط.",
+      "gameplay_description_ar": "تصل دِيم بين نقطتين بلمسة فتظهر قنطرة ملونة، مع إعادة فورية للرسم إذا أخطأت. فانوس حفظ.",
+      "story_beat_ar": "لولو تعلم دِيم رسم قنطرة تصل أجزاء المسار",
+      "dialogue_scene_id": "s03_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m06",
+      "ordinal": 6,
+      "title_ar": "أرجوحات الكرمة",
+      "layout_description_ar": "حبال كرمة قصيرة تتحرك تلقائيًا، مع منصّات عريضة عند الطرفين.",
+      "gameplay_description_ar": "زهرة الكرمة تلوح بغصن واحد. تقفز دِيم بعد انتهاء التلويحة وتسترد اللون الثاني.",
+      "story_beat_ar": "عودة لون ثان تجعل الكروم تتمدد",
+      "dialogue_scene_id": "s03_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s03_minor3"
+      ],
+      "story_token_id": "s03_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m07",
+      "ordinal": 7,
+      "title_ar": "مملكة الفطر",
+      "layout_description_ar": "برج مفتوح من الفطر القافز، تُرى قمته من بداية المقطع.",
+      "gameplay_description_ar": "تصعد دِيم عبر مستويات متدرجة وتجد فانوسًا في منتصفه. جناحا الزهرة يقودان إلى جيب سري اختياري.",
+      "story_beat_ar": "الفطر الملون ينمو ويكشف طريق أعلى الأشجار",
+      "dialogue_scene_id": "s03_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m08",
+      "ordinal": 8,
+      "title_ar": "نفق الأجنحة",
+      "layout_description_ar": "نفق عريض فيه منصّات واضحة تتوهج حوافها عندما تمر دِيم.",
+      "gameplay_description_ar": "خفاش الطلاء ينثر غبارًا في مسار ثابت، ثم يترك فتحة مرور واسعة. مصباح ثابت يوضح مسار الطيران.",
+      "story_beat_ar": "أثر الغبار في النفق يدل إلى المرسم",
+      "dialogue_scene_id": "s03_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s03_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m09",
+      "ordinal": 9,
+      "title_ar": "شجرة البنفسجي",
+      "layout_description_ar": "ألواح موسيقية بثلاثة رموز فوق جذور الشجرة.",
+      "gameplay_description_ar": "تعيد دِيم لحنًا قصيرًا معروضًا بالصور، فتظهر بقعة اللون الثالثة. فانوس حفظ قبل المقطع السريع.",
+      "story_beat_ar": "اللحن يستدعي البنفسجي فتكتمل لوحة الطريق",
+      "dialogue_scene_id": "s03_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s03_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m10",
+      "ordinal": 10,
+      "title_ar": "ركضة فلفل",
+      "layout_description_ar": "رحلة قصيرة على ظهر فلفل، تتخللها ثلاث قفزات واضحة وسجادة أزهار عند كل هبوط.",
+      "gameplay_description_ar": "فلفل يركض تلقائيًا بسرعة معتدلة، ودِيم تتحكم بالقفز. تباطؤ قصير قبل كل عقبة ثم توقف آمن عند النهاية.",
+      "story_beat_ar": "باب المرسم يطلق سيل طلاء ويستدعي ركضة فلفل",
+      "dialogue_scene_id": "s03_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m11",
+      "ordinal": 11,
+      "title_ar": "منصة سارق الألوان",
+      "layout_description_ar": "ساحة دائرية مصورة من الجانب، بها جذعان مرتفعان وثلاث مناطق أرضية.",
+      "gameplay_description_ar": "فانوس ودرع قبل الدخول. تستغل دِيم فراغات الطلاء، وتعتلي الجذوع لتتجنب مسحة الذيل وتخرج من مواضع نافورة الألوان.",
+      "story_beat_ar": "الحرباء تحرس الثمرة خوفًا على آخر ألوانها",
+      "dialogue_scene_id": "s03_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s03_m12",
+      "ordinal": 12,
+      "title_ar": "إزهار الغابة",
+      "layout_description_ar": "تعود الألوان تدريجيًا إلى الأشجار، وتفتح لولو فرعًا أخيرًا سهلًا.",
+      "gameplay_description_ar": "تحصل دِيم على ثمرة الألوان وفرشاة لولو الدائمة التي توسع مدى النور، ثم ترسم أول جسر على طريق النهر.",
+      "story_beat_ar": "الثمرة تظهر علامات المرسى، والظل يعترض بصوت متردد",
+      "dialogue_scene_id": "s03_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s03_secret1",
+      "branch_segment": 4,
+      "description_ar": "جوف ثمرة التوت في المقطع ٤ يحوي زهرة قوة دائمة فريدة.",
+      "optional": true
+    },
+    {
+      "id": "s03_secret2",
+      "branch_segment": 7,
+      "description_ar": "قمة الفطر في المقطع ٧ فيها صورة للغابة قبل فقد الألوان.",
+      "optional": true
+    },
+    {
+      "id": "s03_secret3",
+      "branch_segment": 9,
+      "description_ar": "نفق جذور مختصر يعود من المقطع ٩ إلى محطة لولو بعد إنهاء المرحلة.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "المطاردة التي لوّنت الأشجار",
+    "text": "خرج اللون الأصفر من باب الغابة راكضًا على قدمين صغيرتين. حاول ورّوق اعتراضه، فعطست القطرة في وجهه وأصبح أصفر من رأسه حتى ساقيه.\nقالت لولو وهي تحاول إخفاء ضحكتها إن ثمرة الألوان وقعت في مرسم الحرباء. وقد أحاطته بغبار العاصفة، فأخذ يخشى بهتان العالم ويخبئ كل لون يجده داخل عباءته.\nأعارت دِيم فرشاة ترسم بها جسورًا في مواضع اللوحة القديمة. وكلما أعادت لونًا إلى اللوحة، عاد جزء من الطريق إلى الظهور. هكذا صار الوصول إلى الشجرة البنفسجية ممكنًا عبر الكروم والفطر والنفق.\nوجدت دِيم على جدار المرسم رسمة قديمة لمخلوق أزرق يحمل زهرة صغيرة. كان شخص ما قد رسم نجمة ذهبية فوق جبهته.\nوقبل أن تتأملها، انشق الجدار عن باب. اندفعت منه الحرباء، وخلفها سيل من الطلاء! قفزت دِيم فوق ظهر فلفل الذي ظهر في اللحظة المناسبة.\n«تمسكي جيدًا! أنا أعرف الطريق!»\n«أين الطريق؟»\n«سأعرفه بعد المنعطف!»\nانتهت الركضة عند منصة المرسم، حيث قذفت الحرباء قطرات ملونة وأقواسًا من الطلاء. ساعدت دِيم ولولو على تفكيك الغبار من حولها، ثم أعادتا الألوان المسروقة إلى اللوحة.\nسلمتهما الحرباء الثمرة، وأشارت إلى الرسمة «كان يأتي إلى هنا مع طفلة. اسمها… نسيت اسمها».\nعند مغادرة الغابة، مرّ الظل الأزرق فوق النهر. حملت الريح صوته إلى دِيم.\n«أعيديها… قبل أن يتغير كل شيء».\n",
+    "question": "هل يحاول الظل حماية شيء؟ ومن الطفلة المرسومة معه؟",
+    "bridge": "عودة الألوان تكشف علامات زرقاء على طريق المرسم، تقود إلى مرسى مشمش في النهر."
+  },
+  "art_color": "#467f65"
+}

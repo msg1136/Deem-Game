@@ -1,0 +1,37 @@
+[
+  {
+    "id": "fruit_colors",
+    "name_ar": "الألوان",
+    "earned_stage": "s03",
+    "storage": "satchel_light_pockets",
+    "placed_stage": "s08"
+  },
+  {
+    "id": "fruit_sound",
+    "name_ar": "الأصوات",
+    "earned_stage": "s04",
+    "storage": "satchel_light_pockets",
+    "placed_stage": "s08"
+  },
+  {
+    "id": "fruit_seasons",
+    "name_ar": "الفصول",
+    "earned_stage": "s05",
+    "storage": "satchel_light_pockets",
+    "placed_stage": "s08"
+  },
+  {
+    "id": "fruit_dreams",
+    "name_ar": "الأحلام",
+    "earned_stage": "s06",
+    "storage": "satchel_light_pockets",
+    "placed_stage": "s08"
+  },
+  {
+    "id": "fruit_light",
+    "name_ar": "النور",
+    "earned_stage": "s07",
+    "storage": "satchel_light_pockets",
+    "placed_stage": "s08"
+  }
+]

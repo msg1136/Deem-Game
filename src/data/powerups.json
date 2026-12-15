@@ -1,0 +1,197 @@
+[
+  {
+    "id": "powerup_01",
+    "name_ar": "فراولة القلب",
+    "description_ar": "تستعيد ٢٠ نقطة حياة فورًا.",
+    "effect": {
+      "kind": "heal",
+      "health": 20,
+      "duration_seconds": 0
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 1,
+      "column": 1
+    }
+  },
+  {
+    "id": "powerup_02",
+    "name_ar": "الخوخة الذهبية",
+    "description_ar": "تملأ عداد الحياة فورًا. نادرة وتظهر قبل المواجهات الصعبة.",
+    "effect": {
+      "kind": "full_heal",
+      "duration_seconds": 0
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 1,
+      "column": 2
+    }
+  },
+  {
+    "id": "powerup_03",
+    "name_ar": "درع الزهرة",
+    "description_ar": "يمتص الضربة التالية كاملة ويختفي بعد ٢٠ ثانية إن لم يُستخدم.",
+    "effect": {
+      "kind": "shield",
+      "hits_absorbed": 1,
+      "duration_seconds": 20
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 1,
+      "column": 3
+    }
+  },
+  {
+    "id": "powerup_04",
+    "name_ar": "فانوس اليراعة",
+    "description_ar": "يزيد ضرر نور دِيم من ١٠ إلى ١٥ مدة ٢٠ ثانية.",
+    "effect": {
+      "kind": "attack_temporary",
+      "minimum_attack_damage": 15,
+      "duration_seconds": 20
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 1,
+      "column": 4
+    }
+  },
+  {
+    "id": "powerup_05",
+    "name_ar": "ريشة النسيم",
+    "description_ar": "يزيد سرعة الحركة ٢٠٪ مدة ١٥ ثانية.",
+    "effect": {
+      "kind": "move_speed",
+      "multiplier": 1.2,
+      "duration_seconds": 15
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 2,
+      "column": 1
+    }
+  },
+  {
+    "id": "powerup_06",
+    "name_ar": "جناحا الزهرة",
+    "description_ar": "يضيف قفزة هوائية إضافية مدة ٢٠ ثانية.",
+    "effect": {
+      "kind": "extra_air_jump",
+      "additional_jumps": 1,
+      "duration_seconds": 20,
+      "maximum_total_jumps": 4
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 2,
+      "column": 2
+    }
+  },
+  {
+    "id": "powerup_07",
+    "name_ar": "مغناطيس النجوم",
+    "description_ar": "يجذب المقتنيات من مسافة ١٥٠ وحدة لعب مدة ٢٠ ثانية.",
+    "effect": {
+      "kind": "magnet",
+      "radius": 150,
+      "duration_seconds": 20
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 2,
+      "column": 3
+    }
+  },
+  {
+    "id": "powerup_08",
+    "name_ar": "تميمة اللوتس",
+    "description_ar": "زيادة دائمة قدرها ٥ لنهاية عداد الحياة، بحد أقصى ١٢٠. أربعة مواقع فريدة لا يمكن تكرار جمعها.",
+    "effect": {
+      "kind": "max_health_permanent",
+      "increase": 5,
+      "maximum": 120,
+      "unique_world_instances": 4
+    },
+    "stack_policy": "unique_instance_permanent",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 2,
+      "column": 4
+    }
+  },
+  {
+    "id": "powerup_09",
+    "name_ar": "قارورة الندى",
+    "description_ar": "تخفض انتظار النور من ٠٫٨٥ إلى ٠٫٥ ثانية مدة ٢٠ ثانية.",
+    "effect": {
+      "kind": "attack_cooldown",
+      "cooldown_seconds": 0.5,
+      "duration_seconds": 20
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 3,
+      "column": 1
+    }
+  },
+  {
+    "id": "powerup_10",
+    "name_ar": "بلّوطة الحماية",
+    "description_ar": "تخفض ضرر كل ضربة ٤٠٪ مدة ٢٠ ثانية، مع التقريب إلى أعلى.",
+    "effect": {
+      "kind": "damage_reduction",
+      "damage_multiplier": 0.6,
+      "rounding": "ceil",
+      "duration_seconds": 20
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 3,
+      "column": 2
+    }
+  },
+  {
+    "id": "powerup_11",
+    "name_ar": "زهرة القوة",
+    "description_ar": "ترقية دائمة لنور دِيم بمقدار ٢، بحد أقصى ١٦. ثلاثة مواقع فريدة. لا تتراكم مع الفانوس، يُستخدم الأكبر.",
+    "effect": {
+      "kind": "attack_permanent",
+      "increase": 2,
+      "maximum": 16,
+      "unique_world_instances": 3
+    },
+    "stack_policy": "unique_instance_permanent",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 3,
+      "column": 3
+    }
+  },
+  {
+    "id": "powerup_12",
+    "name_ar": "ساعة الغيم",
+    "description_ar": "تبطئ حركة الخصوم ومقذوفاتهم ٣٠٪ مدة ٨ ثوان. لا تغير ضررهم.",
+    "effect": {
+      "kind": "enemy_time_scale",
+      "time_scale": 0.7,
+      "duration_seconds": 8
+    },
+    "stack_policy": "refresh_duration_no_multiplication",
+    "art": {
+      "asset_id": "powerups-twelve",
+      "row": 3,
+      "column": 4
+    }
+  }
+]

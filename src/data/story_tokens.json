@@ -1,0 +1,218 @@
+[
+  {
+    "id": "s01_token1",
+    "name_ar": "بذرة الفجر الأولى",
+    "stage_id": "s01",
+    "segment_id": "s01_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s01_token2",
+    "name_ar": "بذرة الفجر الثانية",
+    "stage_id": "s01",
+    "segment_id": "s01_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s01_token3",
+    "name_ar": "بذرة الفجر الثالثة",
+    "stage_id": "s01",
+    "segment_id": "s01_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s02_token1",
+    "name_ar": "جرس الشرفة",
+    "stage_id": "s02",
+    "segment_id": "s02_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s02_token2",
+    "name_ar": "جرس البرج",
+    "stage_id": "s02",
+    "segment_id": "s02_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s02_token3",
+    "name_ar": "جرس الشجرة",
+    "stage_id": "s02",
+    "segment_id": "s02_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s03_token1",
+    "name_ar": "الأصفر",
+    "stage_id": "s03",
+    "segment_id": "s03_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s03_token2",
+    "name_ar": "لون الكرمة",
+    "stage_id": "s03",
+    "segment_id": "s03_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s03_token3",
+    "name_ar": "البنفسجي",
+    "stage_id": "s03",
+    "segment_id": "s03_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s04_token1",
+    "name_ar": "علامة النداء الأولى",
+    "stage_id": "s04",
+    "segment_id": "s04_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s04_token2",
+    "name_ar": "علامة النداء الثانية",
+    "stage_id": "s04",
+    "segment_id": "s04_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s04_token3",
+    "name_ar": "علامة النداء الثالثة",
+    "stage_id": "s04",
+    "segment_id": "s04_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s05_token1",
+    "name_ar": "وصلة الربيع",
+    "stage_id": "s05",
+    "segment_id": "s05_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s05_token2",
+    "name_ar": "وصلة الوسط",
+    "stage_id": "s05",
+    "segment_id": "s05_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s05_token3",
+    "name_ar": "وصلة القاطرة",
+    "stage_id": "s05",
+    "segment_id": "s05_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s06_token1",
+    "name_ar": "شظية الضحك",
+    "stage_id": "s06",
+    "segment_id": "s06_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s06_token2",
+    "name_ar": "شظية الباب",
+    "stage_id": "s06",
+    "segment_id": "s06_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s06_token3",
+    "name_ar": "شظية الوعد",
+    "stage_id": "s06",
+    "segment_id": "s06_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s07_token1",
+    "name_ar": "منارة فلفل",
+    "stage_id": "s07",
+    "segment_id": "s07_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s07_token2",
+    "name_ar": "منارة القوس",
+    "stage_id": "s07",
+    "segment_id": "s07_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s07_token3",
+    "name_ar": "منارة القمة",
+    "stage_id": "s07",
+    "segment_id": "s07_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s08_token1",
+    "name_ar": "شريط السوق",
+    "stage_id": "s08",
+    "segment_id": "s08_m03",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s08_token2",
+    "name_ar": "شريط الطبول",
+    "stage_id": "s08",
+    "segment_id": "s08_m06",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  },
+  {
+    "id": "s08_token3",
+    "name_ar": "شريط الشجرة",
+    "stage_id": "s08",
+    "segment_id": "s08_m09",
+    "mandatory": true,
+    "world_persistence": "unique",
+    "art_asset_id": "story-props-kit"
+  }
+]

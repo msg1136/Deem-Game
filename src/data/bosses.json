@@ -1,0 +1,834 @@
+[
+  {
+    "id": "s01_boss",
+    "stage_id": "s01",
+    "name_ar": "حارس الجذور",
+    "health": 60,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s01_boss_attack1",
+        "name_ar": "ورقة مفردة",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s01_boss_attack2",
+        "name_ar": "جذر زاحف",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "ground_wave",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s01_boss_attack3",
+        "name_ar": "موجة أوراق أرضية",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "ground_ring",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s01_boss_attack4",
+        "name_ar": "أعمدة جذور ثلاثية",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "pillars",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s01-s04",
+      "row": 1,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s02_boss",
+    "stage_id": "s02",
+    "name_ar": "غيمة النعاس",
+    "health": 70,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s02_boss_attack1",
+        "name_ar": "فقاعة صغيرة",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s02_boss_attack2",
+        "name_ar": "ثلاث فقاعات متباعدة",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "fan_three",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s02_boss_attack3",
+        "name_ar": "موجة وسائد",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "bouncing_three",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s02_boss_attack4",
+        "name_ar": "سحابة نوم هابطة",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "zone_burst",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s01-s04",
+      "row": 2,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s03_boss",
+    "stage_id": "s03",
+    "name_ar": "سارق الألوان",
+    "health": 80,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s03_boss_attack1",
+        "name_ar": "قطرة طلاء",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s03_boss_attack2",
+        "name_ar": "مسحة ذيل أرضية",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "ground_sweep",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s03_boss_attack3",
+        "name_ar": "ثلاث كرات طلاء قافزة",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "bouncing_three",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s03_boss_attack4",
+        "name_ar": "نافورة الألوان",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "rain_zones",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s01-s04",
+      "row": 3,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s04_boss",
+    "stage_id": "s04",
+    "name_ar": "دوّامة النهر",
+    "health": 90,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s04_boss_attack1",
+        "name_ar": "قطرة ماء",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s04_boss_attack2",
+        "name_ar": "حلقات مائية ثلاث",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "rings_three",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s04_boss_attack3",
+        "name_ar": "موجة منخفضة",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "ground_wave",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s04_boss_attack4",
+        "name_ar": "الموجة العملاقة",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "wall_wave",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s01-s04",
+      "row": 4,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s05_boss",
+    "stage_id": "s05",
+    "name_ar": "ملك الصقيع",
+    "health": 100,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s05_boss_attack1",
+        "name_ar": "كرة ثلج صغيرة",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s05_boss_attack2",
+        "name_ar": "انزلاق ملك الصقيع",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "dash",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s05_boss_attack3",
+        "name_ar": "كتل ثلج متساقطة",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "rain_zones",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s05_boss_attack4",
+        "name_ar": "كرة الثلج العملاقة",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "rolling_boulder",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s05-s08",
+      "row": 1,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s06_boss",
+    "stage_id": "s06",
+    "name_ar": "آكل الأحلام",
+    "health": 110,
+    "damage_label_ar": "قوة الغبار",
+    "attacks": [
+      {
+        "id": "s06_boss_attack1",
+        "name_ar": "نفخة نجوم",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s06_boss_attack2",
+        "name_ar": "ثلاث وسائد",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "bouncing_three",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s06_boss_attack3",
+        "name_ar": "لولب فقاعات الأحلام",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "spiral",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s06_boss_attack4",
+        "name_ar": "دوامة الوسائد",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "zone_burst",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s05-s08",
+      "row": 2,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد الغبار وعودة الحارس إلى طبيعته"
+  },
+  {
+    "id": "s07_boss",
+    "stage_id": "s07",
+    "name_ar": "عاصفة نيلو",
+    "health": 120,
+    "damage_label_ar": "قوة العاصفة",
+    "attacks": [
+      {
+        "id": "s07_boss_attack1",
+        "name_ar": "نفخة هواء",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s07_boss_attack2",
+        "name_ar": "موجة رياح منخفضة",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "ground_wave",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s07_boss_attack3",
+        "name_ar": "ثلاث دوامات صغيرة",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "spiral",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s07_boss_attack4",
+        "name_ar": "إعصار الجناحين",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "wind_zones",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s05-s08",
+      "row": 3,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "تبديد عاصفة نيلو ثم حوار الزهرة"
+  },
+  {
+    "id": "s08_boss",
+    "stage_id": "s08",
+    "name_ar": "مشاغب الفوانيس",
+    "health": 130,
+    "damage_label_ar": "طاقة العرض",
+    "attacks": [
+      {
+        "id": "s08_boss_attack1",
+        "name_ar": "قصاصات مفردة",
+        "class": "simple",
+        "damage": 5,
+        "pattern": "single",
+        "telegraph_seconds": 0.8,
+        "active_seconds": 1.0,
+        "recovery_seconds": 1.0,
+        "projectile_speed": 170,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 1
+      },
+      {
+        "id": "s08_boss_attack2",
+        "name_ar": "مسحة الشرائط",
+        "class": "medium_a",
+        "damage": 10,
+        "pattern": "ground_sweep",
+        "telegraph_seconds": 1.2,
+        "active_seconds": 1.4,
+        "recovery_seconds": 1.5,
+        "projectile_speed": 185,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 2
+      },
+      {
+        "id": "s08_boss_attack3",
+        "name_ar": "حلقات صوتية",
+        "class": "medium_b",
+        "damage": 15,
+        "pattern": "rings_three",
+        "telegraph_seconds": 1.5,
+        "active_seconds": 1.8,
+        "recovery_seconds": 2.0,
+        "projectile_speed": 200,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": null,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 3
+      },
+      {
+        "id": "s08_boss_attack4",
+        "name_ar": "قفزة مهرجان القصاصات",
+        "class": "strong",
+        "damage": 25,
+        "pattern": "rain_zones",
+        "telegraph_seconds": 2.5,
+        "active_seconds": 2.0,
+        "recovery_seconds": 3.0,
+        "projectile_speed": 160,
+        "hit_once_per_attack_instance": true,
+        "minimum_strong_interval": 12,
+        "lock_target_at_telegraph_start": true,
+        "art_column": 4
+      }
+    ],
+    "contact_damage": 0,
+    "hurt_invulnerability_seconds": 0.8,
+    "arena": {
+      "main_width": 1600,
+      "minimum_safe_lane_width": 200,
+      "small_enemy_spawns": false,
+      "show_entry_checkpoint": true,
+      "intro_skip_allowed": true
+    },
+    "attack_order": [
+      "simple",
+      "medium_a",
+      "simple",
+      "medium_b",
+      "strong"
+    ],
+    "opening_order": [
+      "simple",
+      "simple",
+      "medium_a"
+    ],
+    "strong_requires_all_other_attacks_shown": true,
+    "strong_consecutive_allowed": false,
+    "art": {
+      "asset_id": "boss-attacks-s05-s08",
+      "row": 4,
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "concept_only"
+    },
+    "narrative_resolution": "عرض احتفالي يثبت جسر العودة"
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "id": "s02",
+  "ordinal": 2,
+  "name_ar": "القرية التي نسيت الصباح",
+  "region_ar": "قرية الندى وأسطح المنازل",
+  "target_main_minutes": [
+    22,
+    28
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "إعادة أجراس القرية الثلاثة وفتح طريق الغابة.",
+  "main_mechanic_ar": "مسارات الأسطح والمنصّات المتأرجحة ومظلّة الأوراق",
+  "entry_from": "s01",
+  "exit_to": "s03",
+  "boss_id": "s02_boss",
+  "minor_enemy_ids": [
+    "s02_minor1",
+    "s02_minor2",
+    "s02_minor3",
+    "s02_minor4"
+  ],
+  "reward_id": "s02_reward",
+  "required_story_tokens": [
+    "s02_token1",
+    "s02_token2",
+    "s02_token3"
+  ],
+  "segments": [
+    {
+      "id": "s02_m01",
+      "ordinal": 1,
+      "title_ar": "ساحة النعاس",
+      "layout_description_ar": "منازل الشجرة حول ساحة منخفضة، وسكان نائمون يتيحون تفاعلات قصيرة.",
+      "gameplay_description_ar": "يسلم العم بندق دِيم خريطة مصورة للأجراس الثلاثة. يمكن مداعبة أرنب صغير قبل الانطلاق.",
+      "story_beat_ar": "العم بندق يحدد مشكلة الأجراس والغابة النائمة",
+      "dialogue_scene_id": "s02_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m02",
+      "ordinal": 2,
+      "title_ar": "مخبز السلال",
+      "layout_description_ar": "منصّات من ألواح خشبية ومصعد سلال يتحرك ببطء قرب المخبز.",
+      "gameplay_description_ar": "سحابة النعاس تطلق فقاعة واحدة. تقفز دِيم بين السلال وتحمل كيس الدقيق إلى الخباز مقابل فراولة.",
+      "story_beat_ar": "مساعدة الخباز تمنح الطريق إلى أول جرس",
+      "dialogue_scene_id": "s02_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s02_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m03",
+      "ordinal": 3,
+      "title_ar": "مدخنة الخباز",
+      "layout_description_ar": "صعود عبر رفوف خارجية ثم قفزة قصيرة إلى سطح دافئ.",
+      "gameplay_description_ar": "تجد دِيم الجرس الأول. أول حلزون يترك أثرًا زلقًا قصيرًا مع مساحة جافة كافية للتوقف، وفانوس حفظ.",
+      "story_beat_ar": "رنين الجرس الأول يحرك بعض نوافذ القرية",
+      "dialogue_scene_id": "s02_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s02_minor2"
+      ],
+      "story_token_id": "s02_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m04",
+      "ordinal": 4,
+      "title_ar": "شارع الغسيل",
+      "layout_description_ar": "حبال عليها قطع غسيل كبيرة تمثل منصّات متأرجحة، وأرصفة آمنة أسفلها.",
+      "gameplay_description_ar": "تنتظر دِيم وصول الملاءة الأقرب ثم تقفز. يمكن فتح شرفة اختيارية فيها مغناطيس النجوم.",
+      "story_beat_ar": "الغسيل طريق سكان القرية القديم بين الأسطح",
+      "dialogue_scene_id": "s02_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m05",
+      "ordinal": 5,
+      "title_ar": "حديقة الساعات",
+      "layout_description_ar": "جسر من تروس كبيرة بطيئة، وتختار دِيم توقيت المرور عند استقامة الألواح.",
+      "gameplay_description_ar": "خنفساء الساعة تعرض اندفاعتها في رواق فارغ أولًا. بعدها يوجد فانوس حفظ ومقعد استراحة.",
+      "story_beat_ar": "إصلاح الترس يسمح برفع الجرس التالي",
+      "dialogue_scene_id": "s02_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s02_minor3"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m06",
+      "ordinal": 6,
+      "title_ar": "برج الجرس الغربي",
+      "layout_description_ar": "طابقان بمنصّات متبادلة، ومفتاح كبير يوقف ترسًا عند مكان مناسب.",
+      "gameplay_description_ar": "تصل دِيم إلى الجرس الثاني ثم تفتح مزلاقًا يعيدها إلى وسط القرية دون إعادة التسلق.",
+      "story_beat_ar": "عودة الجرس الثاني تكشف ظلًا فوق الغيمة",
+      "dialogue_scene_id": "s02_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": "s02_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m07",
+      "ordinal": 7,
+      "title_ar": "سوق الوسائد",
+      "layout_description_ar": "مناضد سوق، ووسائد تقذف دِيم قليلًا، وممر جانبي يمر داخل منزل.",
+      "gameplay_description_ar": "فأر الوسادة ينفذ وثبة واضحة. تساعد دِيم طفلة أرنب على الوصول إلى منزلها، ثم تجد فانوس حفظ.",
+      "story_beat_ar": "مساعدة الأرنب تفتح المرور عبر منزله",
+      "dialogue_scene_id": "s02_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s02_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m08",
+      "ordinal": 8,
+      "title_ar": "ممر الفوانيس",
+      "layout_description_ar": "قفزات بين فوانيس كبيرة ثابتة، يعقبها انزلاق مظلي على تيار هواء خفيف.",
+      "gameplay_description_ar": "تجمع دِيم شرائط مضيئة اختيارية. تُعرض وجهة الهبوط قبل القفزة، وتوجد شبكة أوراق آمنة في الأسفل.",
+      "story_beat_ar": "نور الفوانيس يرسم مسار الصعود إلى الجرس الأخير",
+      "dialogue_scene_id": "s02_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m09",
+      "ordinal": 9,
+      "title_ar": "شرفة الشجرة العليا",
+      "layout_description_ar": "مسار يصعد حول تاج الشجرة ببطء، مع فرع سري ظاهر في الخلف.",
+      "gameplay_description_ar": "تحصل دِيم على الجرس الثالث. فانوس حفظ، وقارورة ندى اختيارية فوق فرع جانبي.",
+      "story_beat_ar": "الجرس الثالث يهتز وتهبط ريشة الظل قرب دِيم",
+      "dialogue_scene_id": "s02_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s02_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m10",
+      "ordinal": 10,
+      "title_ar": "مطر الوسائد",
+      "layout_description_ar": "تهبط وسائد كبيرة إلى الأسطح بترتيب واضح، فتقفز دِيم من سقف لآخر.",
+      "gameplay_description_ar": "ثلاث مجموعات قفز تتخللها أرض ثابتة. ينتهي المقطع بقنطرة هادئة تطل على ساحة الرئيس.",
+      "story_beat_ar": "أول رنين مجتمع يوقظ وسائد الغيمة فتتساقط",
+      "dialogue_scene_id": "s02_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m11",
+      "ordinal": 11,
+      "title_ar": "مواجهة غيمة النعاس",
+      "layout_description_ar": "أرض واسعة بدرجتين جانبيتين ووسط مكشوف، وفانوس ومقوّيات عند المدخل.",
+      "gameplay_description_ar": "تقرع دِيم الأجراس. تتجنب الفقاعات وتقفز فوق الوسائد، ثم تقف في الفجوة المعلنة أسفل سحابة النوم القوية.",
+      "story_beat_ar": "الغيمة تحاول إسكات الصوت حتى تُبدد عقدة الغبار",
+      "dialogue_scene_id": "s02_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s02_m12",
+      "ordinal": 12,
+      "title_ar": "صباح صغير",
+      "layout_description_ar": "تفتح الغيمة ممرًا من الضوء نحو الغابة ويستيقظ سكان الساحة.",
+      "gameplay_description_ar": "تحصل دِيم على جرس الندى الذي يوسّع مدى التقاط المقتنيات. تجربة قصيرة تجمع فيها زهرات على طرفي جسر.",
+      "story_beat_ar": "جرس دِيم يفتح الغابة التي يخرج منها اللون الأصفر",
+      "dialogue_scene_id": "s02_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s02_secret1",
+      "branch_segment": 4,
+      "description_ar": "شرفة الغسيل في المقطع ٤، تتيح نزولًا مباشرًا إلى حديقة الساعات.",
+      "optional": true
+    },
+    {
+      "id": "s02_secret2",
+      "branch_segment": 7,
+      "description_ar": "منزل عائلة الأرانب في المقطع ٧ يمنح ملصق صداقة.",
+      "optional": true
+    },
+    {
+      "id": "s02_secret3",
+      "branch_segment": 9,
+      "description_ar": "الفرع العالي في المقطع ٩ يحتوي جزء تميمة حياة ومزلاق عودة.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "سارق الأجراس",
+    "text": "هبطت دِيم أمام أرنب ينام داخل سلة خبز، وبجواره لافتة مقلوبة. كانت القرية مضاءة بلون الغروب، لكن أهلها يتثاءبون كأنهم استيقظوا مرات كثيرة.\nظهر العم بندق مرتديًا نظارته فوق قبعة النوم. رحّب بدِيم، ثم سأل ورّوق أين كان.\n«أبحث عن المساعدة».\n«وجدتها إذن».\nشرح أن عاصفة الجبل نزعت الثمار الخمس من شجرة الوادي. اختل النور والألوان والأنغام، وعلقت غيمة النعاس فوق أجراس القرية. ومنذ أن سكتت الأجراس، غطت طبقة من النوم الطريق إلى الغابة.\nصعدت دِيم إلى الأسطح لتعيد الأجراس الثلاثة. دلّها الخباز على الأول بعدما ساعدته في رفع سلاله، وأرشدتها طفلة أرنب إلى طريق الغسيل، فيما أصر ورّوق على تفتيش كل كعكة بحثًا عن الجرس الثاني.\nعند الجرس الأخير، تحرك ظل مجنّح فوق القرية. هبّت ريح باردة وسقطت ريشة زرقاء قرب قدم دِيم. تراجع الظل عندما رآها تلتقطها، ثم اختفى خلف الغيمة.\nدوّت الأجراس. استفاقت الغيمة مرتبكة، وراحت تنفخ فقاعات نوم ضخمة لتسكت الصوت. عبرت دِيم بين الفقاعات وبددت الغبار الذي خنق الغيمة بنورها.\nانحسرت طبقة النوم وظهر باب الغابة. ناولها العم بندق جرسًا صغيرًا، ولاحظ الريشة في حقيبتها.\nلمسها برفق، ثم همس «كنت أتمنى أن أراها في يوم أسعد».\nومن الغابة اندفعت فراشة تصرخ «أمسكوا الأصفر!».\n",
+    "question": "لمن تعود الريشة؟ ولماذا يعرفها العم بندق؟",
+    "bridge": "أول ضربة لجرس دِيم تزيح آخر غبار النوم عن باب الغابة، حيث تستغيث لولو."
+  },
+  "art_color": "#a2663c"
+}

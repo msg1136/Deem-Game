@@ -1,0 +1,184 @@
+[
+  {
+    "id": "actor_01",
+    "name_ar": "دِيم",
+    "voice_direction_ar": "صوت طفلة فضولية وواضحة، تتردد أحيانًا ثم تتشجع. تضحك بعفوية.",
+    "role": "player",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_02",
+    "name_ar": "ورّوق",
+    "voice_direction_ar": "سريع وخفيف ومشاكس، مع وقفات صغيرة للمفاجأة. يهدأ في المشاهد العاطفية.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_03",
+    "name_ar": "الجدة",
+    "voice_direction_ar": "دافئ وهادئ، مع ابتسامة مسموعة في البداية وتأثر رقيق عند اللقاء.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_04",
+    "name_ar": "حارس الجذور",
+    "voice_direction_ar": "عميق وبطيء، مع تعب وارتباك في البداية، دون صراخ مرعب.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_05",
+    "name_ar": "العم بندق",
+    "voice_direction_ar": "حنون كثير التثاؤب، ويتوقف قليلًا عند ذكر الريشة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_06",
+    "name_ar": "الخباز",
+    "voice_direction_ar": "ودود ومطمئن، يضحك مع ورّوق.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_07",
+    "name_ar": "طفلة الأرنب",
+    "voice_direction_ar": "مرحة وواثقة حين تشرح طرق القرية.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_08",
+    "name_ar": "غيمة النعاس",
+    "voice_direction_ar": "ناعسة، جملها تتخللها تثاؤبات خفيفة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_09",
+    "name_ar": "لولو",
+    "voice_direction_ar": "رشيق ولامع، يتسارع قليلًا أثناء مطاردة الألوان.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_10",
+    "name_ar": "فلفل",
+    "voice_direction_ar": "واثق ومتباهٍ بطريقة مضحكة، يبذل جهدًا مسموعًا عند القفز.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_11",
+    "name_ar": "سارق الألوان",
+    "voice_direction_ar": "قلق على ألوانه، ويتحول إلى الدهشة والامتنان بعد المواجهة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_12",
+    "name_ar": "نيلو",
+    "voice_direction_ar": "خافت ومتردد أولًا، واضح التأثر عند سماع خبر الجدة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_13",
+    "name_ar": "مشمش",
+    "voice_direction_ar": "نبرة بحار واثق مع ارتجافة صغيرة عند الاقتراب من الماء.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_14",
+    "name_ar": "دوّامة النهر",
+    "voice_direction_ar": "إيقاع متأرجح مرتبك، ثم هادئ عند انحسار الماء.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_15",
+    "name_ar": "أم الحوت",
+    "voice_direction_ar": "رقيق ورنان وبطيء، مع مساحة بين الكلمات.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_16",
+    "name_ar": "توتة",
+    "voice_direction_ar": "نشيط وسريع قليلًا، تعليماتها قصيرة ومفصولة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_17",
+    "name_ar": "ملك الصقيع",
+    "voice_direction_ar": "جهوري ودود في أساسه، يحتج كأنه طفل يحمي لعبته.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_18",
+    "name_ar": "نعاسة",
+    "voice_direction_ar": "ناعسة باستمرار، تصبح يقظة عندما ترى الصورة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_19",
+    "name_ar": "الفأر",
+    "voice_direction_ar": "صغير وسريع الكلام، يبتهج بعد المساعدة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_20",
+    "name_ar": "البطريق",
+    "voice_direction_ar": "متردد لكن متحمس للمحاولة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_21",
+    "name_ar": "التنين الصغير",
+    "voice_direction_ar": "خجول، ثم ضحكة قصيرة عند لمس الفقاعة.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_22",
+    "name_ar": "النجمة الصغيرة",
+    "voice_direction_ar": "خافت لكنه مسموع، يزداد ثقة بعد إضاءة المصابيح.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_23",
+    "name_ar": "الجدة الصغيرة",
+    "voice_direction_ar": "صوت طفلة دافئة، يربط أداؤها بنبرة الجدة الحالية.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_24",
+    "name_ar": "نيلو الصغير",
+    "voice_direction_ar": "مرح وخفيف في الذكرى، دون الحزن الذي في الحاضر.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_25",
+    "name_ar": "آكل الأحلام",
+    "voice_direction_ar": "حالم ومشتت، يتعامل مع الصور كأنها أشياء تتطاير منه.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  },
+  {
+    "id": "actor_26",
+    "name_ar": "مشاغب الفوانيس",
+    "voice_direction_ar": "مقدم عرض احتفالي، حماسي ومطمئن.",
+    "role": "character",
+    "recording_status": "not_recorded"
+  }
+]

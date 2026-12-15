@@ -1,0 +1,42 @@
+[
+  {
+    "id": "s01",
+    "path": "data/levels/s01.json",
+    "name_ar": "الورقة التي ضحكت"
+  },
+  {
+    "id": "s02",
+    "path": "data/levels/s02.json",
+    "name_ar": "القرية التي نسيت الصباح"
+  },
+  {
+    "id": "s03",
+    "path": "data/levels/s03.json",
+    "name_ar": "الألوان الهاربة"
+  },
+  {
+    "id": "s04",
+    "path": "data/levels/s04.json",
+    "name_ar": "النهر الذي يصعد إلى السماء"
+  },
+  {
+    "id": "s05",
+    "path": "data/levels/s05.json",
+    "name_ar": "رحلة الفصول الأربعة"
+  },
+  {
+    "id": "s06",
+    "path": "data/levels/s06.json",
+    "name_ar": "مدينة الأحلام النائمة"
+  },
+  {
+    "id": "s07",
+    "path": "data/levels/s07.json",
+    "name_ar": "قلب العاصفة"
+  },
+  {
+    "id": "s08",
+    "path": "data/levels/s08.json",
+    "name_ar": "مهرجان عودة الحياة"
+  }
+]

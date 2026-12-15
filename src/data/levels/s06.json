@@ -1,0 +1,248 @@
+{
+  "id": "s06",
+  "ordinal": 6,
+  "name_ar": "مدينة الأحلام النائمة",
+  "region_ar": "جزر الوسائد والأبواب الحالمة",
+  "target_main_minutes": [
+    26,
+    33
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "جمع شظايا الحلم وفهم قصة نيلو واسترداد ثمرة الأحلام.",
+  "main_mechanic_ar": "منصّات نابضة وجاذبية أخف وأبواب تغير بيئة اللعب",
+  "entry_from": "s05",
+  "exit_to": "s07",
+  "boss_id": "s06_boss",
+  "minor_enemy_ids": [
+    "s06_minor1",
+    "s06_minor2",
+    "s06_minor3",
+    "s06_minor4"
+  ],
+  "reward_id": "s06_reward",
+  "required_story_tokens": [
+    "s06_token1",
+    "s06_token2",
+    "s06_token3"
+  ],
+  "segments": [
+    {
+      "id": "s06_m01",
+      "ordinal": 1,
+      "title_ar": "بوابة الوسائد",
+      "layout_description_ar": "رواق ليلي مضاء يطفو على سحاب، ومصابيح نجوم تبيّن الحواف.",
+      "gameplay_description_ar": "تلتقي دِيم بنعاسة. أول ثلاث قفزات توضح الجاذبية الأخف دون تغيير أزرار التحكم.",
+      "story_beat_ar": "نعاسة تتعرف على الباب المصور خلف الجدة",
+      "dialogue_scene_id": "s06_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m02",
+      "ordinal": 2,
+      "title_ar": "حلم الفأر العملاق",
+      "layout_description_ar": "منزل مصغر بأكواب ضخمة وكتب تستخدم كدرج، وطبقتان واضحتان للمنصّات.",
+      "gameplay_description_ar": "مشاغب الوسادة يقفز وفق دورة ثابتة. تصعد دِيم إلى رف وتعيد للفأر دمية كبيرة.",
+      "story_beat_ar": "مساعدة الفأر تكشف أين سقط جزء الباب",
+      "dialogue_scene_id": "s06_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s06_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m03",
+      "ordinal": 3,
+      "title_ar": "باب الشجاعة",
+      "layout_description_ar": "منصّات تتحرك عندما يلمس الفأر مفتاحه بعد المساعدة.",
+      "gameplay_description_ar": "تجمع دِيم شظية الحلم الأولى، ثم تعود إلى ممر الأبواب في نقطة أقرب إلى الأعلى. فانوس حفظ.",
+      "story_beat_ar": "شظية أولى تعيد مشهد ضحك الطفلة ونيلو",
+      "dialogue_scene_id": "s06_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s06_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m04",
+      "ordinal": 4,
+      "title_ar": "حلم البطريق الطائر",
+      "layout_description_ar": "جزر ثلجية صغيرة فوق سحاب، وفقاعات هواء تصعد دوريًا.",
+      "gameplay_description_ar": "دمية الجورب تنفخ فقاعة بطيئة. تصعد دِيم على فقاعة صديقة مختلفة الشكل كي تساعد البطريق على التحليق.",
+      "story_beat_ar": "ثقة البطريق تقود إلى مسار الحلم التالي",
+      "dialogue_scene_id": "s06_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s06_minor2"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m05",
+      "ordinal": 5,
+      "title_ar": "شرفة نعاسة",
+      "layout_description_ar": "ساحة آمنة تجمع بوابتي الحلم المنتهي والحلم القادم، مع نافذة تطل على الغيوم.",
+      "gameplay_description_ar": "ترتب دِيم نجمتين لتشغيل جسر وسائد ثابت. فانوس حفظ ومعرض صغير للرسوم المكتشفة.",
+      "story_beat_ar": "الجسر يربط بين ذكريات كانت معزولة",
+      "dialogue_scene_id": "s06_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m06",
+      "ordinal": 6,
+      "title_ar": "حلم التنين والفقاعات",
+      "layout_description_ar": "برك فقاعات شفافة، ومنصّات كبيرة يرتفع بعضها مع نفخ التنين.",
+      "gameplay_description_ar": "عثّة اللحاف تقذف حلقة خيط واحدة. تساعد دِيم التنين على لمس فقاعة، وتحصل على الشظية الثانية.",
+      "story_beat_ar": "مساعدة التنين تمنح شظية ثانية تبيّن بابًا انغلق",
+      "dialogue_scene_id": "s06_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s06_minor3"
+      ],
+      "story_token_id": "s06_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m07",
+      "ordinal": 7,
+      "title_ar": "حلم النجمة الخجولة",
+      "layout_description_ar": "قفزات على أهلة مضاءة، وظلال خفيفة لا تخفي حدود المسار.",
+      "gameplay_description_ar": "مشاغب الهلال يدحرج نجمة صغيرة. تضيء دِيم ثلاثة مصابيح ثابتة وتصل إلى فانوس الحفظ.",
+      "story_beat_ar": "نور النجمة يرشد إلى مكتبة الشظية الأخيرة",
+      "dialogue_scene_id": "s06_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s06_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m08",
+      "ordinal": 8,
+      "title_ar": "مكتبة الأحلام",
+      "layout_description_ar": "كتب مفتوحة تتحول إلى جسور ورفوف واسعة تمثل طريق صعود متدرج.",
+      "gameplay_description_ar": "اختيار غلاف واحد يغير ترتيب ثلاثة رفوف فقط. تظل العودة إلى البداية متاحة في كل حالة.",
+      "story_beat_ar": "تطابق صورة الكتاب مع الصورة الأصلية يدل إلى الباب",
+      "dialogue_scene_id": "s06_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m09",
+      "ordinal": 9,
+      "title_ar": "الباب الأزرق",
+      "layout_description_ar": "الزهرة على الباب تضيء عند اقتراب دِيم، مع منصّة آمنة ومقعد.",
+      "gameplay_description_ar": "تستعيد الشظية الثالثة وتشاهد حوارًا قصيرًا عن الجدة ونيلو يمكن إعادته أو تخطيه. فانوس حفظ.",
+      "story_beat_ar": "تكتمل الشظايا الثلاث وتنفتح الذاكرة",
+      "dialogue_scene_id": "s06_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s06_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m10",
+      "ordinal": 10,
+      "title_ar": "رحلة ذكرى الجدة",
+      "layout_description_ar": "ممر قصصي تتحرك فيه دِيم فوق صور تتحول إلى منصّات زهور وفروع.",
+      "gameplay_description_ar": "لا توجد خصوم هنا. ثلاث قفزات هادئة بين صور متتالية تنتهي أمام شرفة الرئيس.",
+      "story_beat_ar": "يظهر انتظار نيلو ومحاولة الجدة العثور على الممر",
+      "dialogue_scene_id": "s06_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m11",
+      "ordinal": 11,
+      "title_ar": "شرفة آكل الأحلام",
+      "layout_description_ar": "ميدان وسائد ثابتة تحيط به أربع مصابيح ترسم حدود الفجوة الآمنة.",
+      "gameplay_description_ar": "فانوس ومقوّيات قبل الدخول. تتجنب دِيم الوسائد واللولب ثم تقف في الفراغ الكبير داخل الدوامة، وتطلق النور أثناء انطوائه.",
+      "story_beat_ar": "آكل الأحلام يحجب الثمرة بين صور الحلم المتناثرة",
+      "dialogue_scene_id": "s06_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s06_m12",
+      "ordinal": 12,
+      "title_ar": "نور الذكرى",
+      "layout_description_ar": "تعود الأحلام إلى أصحابها وتفتح نعاسة طريق جبل الغيوم.",
+      "gameplay_description_ar": "تحصل دِيم على ثمرة الأحلام ومصباحها الذي يطيل حصانة الإصابة، وتضيء أول حجارة الطريق التالية.",
+      "story_beat_ar": "مصباح نعاسة يجعل علامات طريق الجبل مرئية",
+      "dialogue_scene_id": "s06_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s06_secret1",
+      "branch_segment": 2,
+      "description_ar": "قمة كتاب في حلم الفأر تمنح صورة مضحكة لورّوق.",
+      "optional": true
+    },
+    {
+      "id": "s06_secret2",
+      "branch_segment": 8,
+      "description_ar": "رف مخفي في المقطع ٨ يحوي زهرة قوة دائمة فريدة.",
+      "optional": true
+    },
+    {
+      "id": "s06_secret3",
+      "branch_segment": 9,
+      "description_ar": "باب جانبي قرب المقطع ٩ يسمح بإعادة حلم البطريق كمسار تحدٍ اختياري.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "اليوم الذي لم يعد",
+    "text": "نامت نعاسة في منتصف جملة الترحيب. انتظرت دِيم لحظة، ثم قرّب ورّوق الجرس من أذنها. فتحت البومة عينًا واحدة.\n«هل وصل الإفطار؟»\nعندما رأت الصورة، اعتدلت فجأة. عرفت النافذة الزرقاء خلف الجدة الصغيرة. كانت بابًا لذاكرة قديمة، لكنه انقسم إلى ثلاث شظايا حين مرت العاصفة بالمدينة.\nأرشدت نعاسة دِيم إلى أصحاب الأحلام التي تحمل الشظايا. ساعدت فأرًا تائهًا في منزله الذي صار عملاقًا، وبطريقًا يحاول الطيران، وتنينًا يخشى فقاعات أنفه. وفي الطريق أضاءت مصابيح نجمة صغيرة كي تتقدم معهم.\nكل حلم أعاد شظية، وكل شظية أعادت جزءًا من الباب.\nوحين انفتح، رأت دِيم جدتها صغيرة تلوّح لنيلو عند السور، وتعده بالعودة غدًا. ثم رأت جذور الممر تجف، والحجارة تغلق الباب. رأت الجدة على الجانب الآخر تطرق وتبحث، ونيلو على هذا الجانب ينتظر.\nاحتفظت الجدة بزهرتها. واحتفظ نيلو بالصورة.\nقبل العاصفة بقليل، بدأت آخر أضواء الصورة تخفت. حمل نيلو الثمار الخمس إلى الجبل، يريد إيقاف الغروب عند آخر لحظة مضيئة في ذكراه. لكن الثمار حين ابتعدت عن الشجرة أطلقت ريحًا لا يستطيع ضبطها.\nاهتز الحلم. خرج آكل الأحلام من حول ثمرة الأحلام، يجمع الشظايا المتطايرة داخل جناحيه ويحجب الطريق من غير أن يعرف.\nبددت دِيم غباره وأعادت إليه هدوءه. حملت الثمرة والمصباح، ونظرت إلى الصورة التي صارت كاملة.\n«سأخبره أن جدّتي حاولت العودة».\n",
+    "question": "هل تستطيع دِيم بلوغ نيلو قبل أن تبتلع العاصفة صورته وذكرى صديقته؟",
+    "bridge": "يكشف مصباح الأحلام علامات خفية رسمها نيلو على الصخور القديمة. تقود العلامات إلى منارات جبل الغيوم."
+  },
+  "art_color": "#79618e"
+}

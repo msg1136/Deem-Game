@@ -1,0 +1,170 @@
+[
+  {
+    "id": "title",
+    "name_ar": "البداية",
+    "actions": [
+      "play_or_continue",
+      "settings"
+    ],
+    "background_asset_id": "main-menu-landscape",
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "world_map",
+    "name_ar": "الخريطة",
+    "actions": [
+      "enter_unlocked_stage",
+      "replay_completed_stage",
+      "home"
+    ],
+    "background_asset_id": "world-map",
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "hud",
+    "name_ar": "اللعب",
+    "actions": [
+      "move_left",
+      "move_right",
+      "jump",
+      "light",
+      "interact",
+      "pause"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": false
+  },
+  {
+    "id": "dialogue",
+    "name_ar": "الحوار",
+    "actions": [
+      "next_line",
+      "repeat_voice",
+      "skip_scene"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "bag",
+    "name_ar": "الحقيبة",
+    "actions": [
+      "inspect_reward",
+      "inspect_powerup",
+      "close"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "album",
+    "name_ar": "الأصدقاء والذكريات",
+    "actions": [
+      "open_unlocked_friend",
+      "replay_unlocked_scene",
+      "close"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "pause",
+    "name_ar": "إيقاف مؤقت",
+    "actions": [
+      "resume",
+      "restart_checkpoint",
+      "settings",
+      "home"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "settings",
+    "name_ar": "الإعدادات",
+    "actions": [
+      "voice_volume",
+      "music_volume",
+      "sfx_volume",
+      "reduced_motion",
+      "hints",
+      "export_save",
+      "import_save",
+      "back"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "reward",
+    "name_ar": "مكافأة المرحلة",
+    "actions": [
+      "inspect_gift",
+      "try_ability",
+      "continue"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  },
+  {
+    "id": "epilogue",
+    "name_ar": "النهاية",
+    "actions": [
+      "free_roam",
+      "replay_stage",
+      "home"
+    ],
+    "background_asset_id": null,
+    "flow_status": "specified_not_implemented",
+    "safe_area": true,
+    "rtl_text": true,
+    "screen_reader_labels": true,
+    "minimum_touch_target_css_px": 56,
+    "pause_world": true
+  }
+]

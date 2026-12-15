@@ -1,0 +1,248 @@
+{
+  "id": "s04",
+  "ordinal": 4,
+  "name_ar": "النهر الذي يصعد إلى السماء",
+  "region_ar": "النهر السماوي وجزيرة الحوت",
+  "target_main_minutes": [
+    25,
+    32
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "إنقاذ الحوت الصغير واسترداد ثمرة الأصوات.",
+  "main_mechanic_ar": "جزر مائية وقارب بمقاطع قفز وركوب الحوت",
+  "entry_from": "s03",
+  "exit_to": "s05",
+  "boss_id": "s04_boss",
+  "minor_enemy_ids": [
+    "s04_minor1",
+    "s04_minor2",
+    "s04_minor3",
+    "s04_minor4"
+  ],
+  "reward_id": "s04_reward",
+  "required_story_tokens": [
+    "s04_token1",
+    "s04_token2",
+    "s04_token3"
+  ],
+  "segments": [
+    {
+      "id": "s04_m01",
+      "ordinal": 1,
+      "title_ar": "مرسى مشمش",
+      "layout_description_ar": "مرسى خشبي، وصناديق منخفضة، وقارب مقلوب يمكن التفاعل معه.",
+      "gameplay_description_ar": "تساعد دِيم مشمش على قلب القارب. تُعرض قاعدة الماء، فالسقوط يعيدها إلى آخر رصيف بحالة آمنة.",
+      "story_beat_ar": "مشمش يملك القارب الذي يستطيع صعود النهر",
+      "dialogue_scene_id": "s04_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m02",
+      "ordinal": 2,
+      "title_ar": "أوراق الزنبق",
+      "layout_description_ar": "ثلاث مجموعات أوراق تطفو أفقيًا، بينها صخور ثابتة.",
+      "gameplay_description_ar": "سلطعون الأصداف يرش الماء أمامه. تتعلم دِيم الانتظار على الصخرة حتى تنتهي الرشقة.",
+      "story_beat_ar": "الأصداف الصامتة تلمح إلى فقدان الأصوات",
+      "dialogue_scene_id": "s04_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s04_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m03",
+      "ordinal": 3,
+      "title_ar": "شلال الأنغام",
+      "layout_description_ar": "قفز صاعد على سلالم صخرية بجانب شلال يصعد بدل الهبوط.",
+      "gameplay_description_ar": "تلمس دِيم صدفتين متعاقبتين فيُفتح ممر الماء. تحصل على علامة اللحن الأولى وفانوس حفظ.",
+      "story_beat_ar": "علامة اللحن الأولى تعيد أول صوت ماء",
+      "dialogue_scene_id": "s04_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s04_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m04",
+      "ordinal": 4,
+      "title_ar": "قارب الغصن",
+      "layout_description_ar": "القارب يتحرك تلقائيًا بين أرصفة صغيرة، مع جذوع معلقة تتطلب القفز.",
+      "gameplay_description_ar": "سمكة القطرة تطلق الماء من مكان ثابت. يمكن الهبوط على رصيف اختياري ثم اللحاق بقارب ينتظر.",
+      "story_beat_ar": "القارب يصل إلى جزيرة لا يمكن بلوغها سيرًا",
+      "dialogue_scene_id": "s04_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s04_minor2"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m05",
+      "ordinal": 5,
+      "title_ar": "كهف الصدف",
+      "layout_description_ar": "منصّات صخرية فوق ماء ضحل، ومناطق مضاءة دون ظلام معتم.",
+      "gameplay_description_ar": "سلحفاة الموج ترسل حلقة ماء، وتتوقف عند عتبة معينة. فانوس حفظ ومنصة علاج عند الخروج.",
+      "story_beat_ar": "صدف الكهف يحفظ جزءًا من اللحن القديم",
+      "dialogue_scene_id": "s04_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s04_minor3"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m06",
+      "ordinal": 6,
+      "title_ar": "سلّم الجزر",
+      "layout_description_ar": "جزر صغيرة ترتفع تدريجيًا بتيار مائي، مع جزيرة سكون بين كل مصعدين.",
+      "gameplay_description_ar": "تستعيد دِيم علامة اللحن الثانية من عش طائر الماء، ويمكن لمس فقاعات مرسومة لتوجيه المصعد.",
+      "story_beat_ar": "العلامة الثانية تحرك مصاعد الماء",
+      "dialogue_scene_id": "s04_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": "s04_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m07",
+      "ordinal": 7,
+      "title_ar": "حديقة القناديل",
+      "layout_description_ar": "قفز على عوامات ثابتة، وفقاعات اختيارية ترفع دِيم إلى الجواهر.",
+      "gameplay_description_ar": "قنديل الفقاعات يرسل فقاعة واحدة بطيئة. فانوس حفظ، ومسار سفلي يجنبها الخصم دون الجواهر.",
+      "story_beat_ar": "الفقاعات تقود إلى جذور جزيرة الحوت",
+      "dialogue_scene_id": "s04_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s04_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m08",
+      "ordinal": 8,
+      "title_ar": "جذور الجزيرة",
+      "layout_description_ar": "تتحرك دِيم داخل شبكة جذور واسعة، وتفتح ثلاثة مشابك مضيئة.",
+      "gameplay_description_ar": "تحرر الحوت الصغير من شباك جذور سحرية غير مؤذية. يقدم الحوت جولة صعود اختيارية إلى مخبأ.",
+      "story_beat_ar": "تحرير الحوت يجعله رفيق الصعود",
+      "dialogue_scene_id": "s04_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m09",
+      "ordinal": 9,
+      "title_ar": "نداء الحوت",
+      "layout_description_ar": "سطح الجزيرة به أصداف كبيرة مرتبة في صف واضح.",
+      "gameplay_description_ar": "تكرر دِيم لحنًا من ثلاثة أصوات وصور، وتحصل على العلامة الثالثة. فانوس حفظ قبل الركوب.",
+      "story_beat_ar": "علامة ثالثة تكمل نداء الأم",
+      "dialogue_scene_id": "s04_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s04_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m10",
+      "ordinal": 10,
+      "title_ar": "السباحة في الغيوم",
+      "layout_description_ar": "ركوب ظهر الحوت عبر ثلاث جزر، مع قفز بين ظهره ومنصّات سحابية ثابتة.",
+      "gameplay_description_ar": "التحكم يظل يمينًا ويسارًا وقفزًا. لا يتحرك الحوت بعيدًا إذا كانت دِيم على جزيرة، وينتظر عودتها.",
+      "story_beat_ar": "الحوت يقود دِيم إلى مسافة تسمع فيها الأم",
+      "dialogue_scene_id": "s04_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m11",
+      "ordinal": 11,
+      "title_ar": "ساحة دوّامة النهر",
+      "layout_description_ar": "شريط صخري عريض مع صخرة آمنة مرتفعة، ورايات تُظهر جهة الموجة.",
+      "gameplay_description_ar": "فانوس ومقوّيات قبل الباب. تتفادى دِيم الحلقات بالقفز وتقف خلف الصخرة عند الموجة الكبرى قبل إرسال النور.",
+      "story_beat_ar": "الدوامة تقطع اللقاء وتحمل ثمرة الأصوات",
+      "dialogue_scene_id": "s04_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s04_m12",
+      "ordinal": 12,
+      "title_ar": "لحن الأم",
+      "layout_description_ar": "تلتقي الأم بصغيرها وتعزف نغمة تعيد الأصوات إلى الوادي.",
+      "gameplay_description_ar": "تحصل دِيم على ثمرة الأصوات وصدفة الغناء التي تسرع تجدد النور، وتجرب فتح صدفة طريق المحطة.",
+      "story_beat_ar": "الأم تسمي نيلو، وصافرة القطار تفتح السؤال التالي",
+      "dialogue_scene_id": "s04_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s04_secret1",
+      "branch_segment": 4,
+      "description_ar": "رصيف القارب في المقطع ٤ يحوي بلّوطة حماية وصندوق تذكارات.",
+      "optional": true
+    },
+    {
+      "id": "s04_secret2",
+      "branch_segment": 7,
+      "description_ar": "الجيب السفلي في المقطع ٧ يمنح مغناطيسًا دون شرط للعبور.",
+      "optional": true
+    },
+    {
+      "id": "s04_secret3",
+      "branch_segment": 8,
+      "description_ar": "الرحلة الاختيارية مع الحوت في المقطع ٨ تقود إلى جزء تميمة حياة.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "أغنية بلا صوت",
+    "text": "كان مشمش واقفًا فوق القارب المقلوب، يشرح لثلاث بطات أنه يفحص بطن سفينته. سألته دِيم لماذا ترتجف ركبتاه.\n«القباطنة يفعلون ذلك للتأكد من سلامة الخشب».\nأخذهم القارب إلى نهر يصعد نحو جزيرة بين الغيوم. لا خرير للماء، ولا زقزقة للطيور. حتى ورّوق فتح فمه ليعترض على صغر سلة الطعام، فلم يخرج منه صوت.\nكانت ثمرة الأصوات قد علقت في قلب دوّامة النهر، فاختلطت الأنغام. وأعلى الجزيرة حوت صغير حاول مناداة أمه حتى سكت صوته، ثم تشابكت حوله جذور الجزيرة العطشى.\nتتبعت دِيم ثلاث علامات لحن مرسومة على الأصداف. ومع كل علامة أعادت نغمة صغيرة، فصار بوسع مشمش تحذيرها من الجذوع العائمة، وصار ورّوق قادرًا على طلب البسكويت مرة أخرى.\nحررت دِيم الحوت، ثم عزفت النداء على أصداف الجزيرة. اهتزت الغيوم وظهرت أمه، لكن الدوّامة ارتفعت بينهما كجدار.\nعبرت دِيم حلقات الماء، واحتمت بالصخرة حين ارتفعت الموجة الكبرى، ثم أرسلت نورها إلى عقدة الغبار في قلب الدوّامة. هدأت المياه، واجتمع الحوتان.\nقدمت الأم ثمرة الأصوات وصدفة تحمل نغمة النداء. وعندما رأت الريشة قالت «نيلو… لم أسمع غناءه منذ رحيل صديقته».\nلمحت دِيم في الريشة اللمعة نفسها التي في رسم المرسم.\nوقبل أن تسأل، أطلق قطار بعيد صافرة طويلة، ثم جاءت صافرة أخرى مذعورة.\n",
+    "question": "من نيلو؟ وأين ذهبت صديقته؟",
+    "bridge": "تعيد ثمرة الأصوات صافرة المحطة إلى العمل. تحمل الحوتة دِيم إلى رصيف قطار توتة المتعطل."
+  },
+  "art_color": "#277f93"
+}

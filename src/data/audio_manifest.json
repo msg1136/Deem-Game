@@ -1,0 +1,4473 @@
+[
+  {
+    "id": "s01_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_03",
+    "text_ar": "هذه الزهرة هدية من صديق قديم.",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل كان صديقك طائرًا؟",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_03",
+    "text_ar": "كان سيغضب لو سمعك!",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "آآتشو! أنتِ تدغدغينني!",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ورقة تتكلم؟!",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l06",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وأعرف القفز أيضًا! آه… أين هبطت؟",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l06.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l07",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "داخل حقيبتي!",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l07.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m01_l08",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "مكان جميل. هل فيه بسكويت؟",
+    "suggested_path": "assets/production/audio/voice/s01_m01_l08.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m01"
+  },
+  {
+    "id": "s01_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "العاصفة بعثرت بذور الشجرة هنا.",
+    "suggested_path": "assets/production/audio/voice/s01_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m02"
+  },
+  {
+    "id": "s01_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لنعِدها إلى مكانها.",
+    "suggested_path": "assets/production/audio/voice/s01_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m02"
+  },
+  {
+    "id": "s01_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "انتبهي، هذا الصغير يرمي الأوراق!",
+    "suggested_path": "assets/production/audio/voice/s01_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m02"
+  },
+  {
+    "id": "s01_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الطاحونة لا تتحرك.",
+    "suggested_path": "assets/production/audio/voice/s01_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m03"
+  },
+  {
+    "id": "s01_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "جربي هذا الزر الكبير.",
+    "suggested_path": "assets/production/audio/voice/s01_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m03"
+  },
+  {
+    "id": "s01_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ها هي البذرة الأولى!",
+    "suggested_path": "assets/production/audio/voice/s01_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m03"
+  },
+  {
+    "id": "s01_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأقفز قبلك لأريكِ الطريق!",
+    "suggested_path": "assets/production/audio/voice/s01_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m04"
+  },
+  {
+    "id": "s01_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لكن الطريق من هنا!",
+    "suggested_path": "assets/production/audio/voice/s01_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m04"
+  },
+  {
+    "id": "s01_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أعرف! كنت أختبره فقط.",
+    "suggested_path": "assets/production/audio/voice/s01_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m04"
+  },
+  {
+    "id": "s01_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذا الفطر يشبه الوسادة.",
+    "suggested_path": "assets/production/audio/voice/s01_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m05"
+  },
+  {
+    "id": "s01_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "لكنه يقفز أعلى منها!",
+    "suggested_path": "assets/production/audio/voice/s01_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m05"
+  },
+  {
+    "id": "s01_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "واااو! مرة أخرى!",
+    "suggested_path": "assets/production/audio/voice/s01_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m05"
+  },
+  {
+    "id": "s01_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الجذور عطشى. الماء لا يصل إليها.",
+    "suggested_path": "assets/production/audio/voice/s01_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m06"
+  },
+  {
+    "id": "s01_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هذه العجلة تفتح الساقية.",
+    "suggested_path": "assets/production/audio/voice/s01_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m06"
+  },
+  {
+    "id": "s01_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الماء عاد! والبذرة الثانية هنا.",
+    "suggested_path": "assets/production/audio/voice/s01_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m06"
+  },
+  {
+    "id": "s01_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "انظري إلى الضوء بين الأغصان.",
+    "suggested_path": "assets/production/audio/voice/s01_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m07"
+  },
+  {
+    "id": "s01_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "يمكننا الصعود من داخل الجذع.",
+    "suggested_path": "assets/production/audio/voice/s01_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m07"
+  },
+  {
+    "id": "s01_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأحرس الحقيبة من هنا.",
+    "suggested_path": "assets/production/audio/voice/s01_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m07"
+  },
+  {
+    "id": "s01_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الرافعة مرتفعة جدًا.",
+    "suggested_path": "assets/production/audio/voice/s01_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m08"
+  },
+  {
+    "id": "s01_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وهذا الصندوق ينتظر من يدفعه!",
+    "suggested_path": "assets/production/audio/voice/s01_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m08"
+  },
+  {
+    "id": "s01_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الآن أستطيع الوصول.",
+    "suggested_path": "assets/production/audio/voice/s01_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m08"
+  },
+  {
+    "id": "s01_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "وجدنا البذرة الثالثة!",
+    "suggested_path": "assets/production/audio/voice/s01_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m09"
+  },
+  {
+    "id": "s01_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الشجرة تتحرك… هيا نعد إليها.",
+    "suggested_path": "assets/production/audio/voice/s01_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m09"
+  },
+  {
+    "id": "s01_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الجذور خلفنا!",
+    "suggested_path": "assets/production/audio/voice/s01_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m10"
+  },
+  {
+    "id": "s01_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "اقفز إلى حقيبتي!",
+    "suggested_path": "assets/production/audio/voice/s01_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m10"
+  },
+  {
+    "id": "s01_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وصلت قبل أن تنهي الجملة!",
+    "suggested_path": "assets/production/audio/voice/s01_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m10"
+  },
+  {
+    "id": "s01_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_04",
+    "text_ar": "ارجعا! الطريق مغلق.",
+    "suggested_path": "assets/production/audio/voice/s01_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m11"
+  },
+  {
+    "id": "s01_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أعدنا بذورك وماءك.",
+    "suggested_path": "assets/production/audio/voice/s01_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m11"
+  },
+  {
+    "id": "s01_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الغبار على صدره يلمع!",
+    "suggested_path": "assets/production/audio/voice/s01_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m11"
+  },
+  {
+    "id": "s01_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأضيئه بزهرتي.",
+    "suggested_path": "assets/production/audio/voice/s01_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m11"
+  },
+  {
+    "id": "s01_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_04",
+    "text_ar": "هذه الزهرة… أعرف من كان يحملها.",
+    "suggested_path": "assets/production/audio/voice/s01_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m12"
+  },
+  {
+    "id": "s01_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "جدتي أعطتني إياها.",
+    "suggested_path": "assets/production/audio/voice/s01_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m12"
+  },
+  {
+    "id": "s01_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_04",
+    "text_ar": "خذي مظلّتي. ستحملك إلى الوادي.",
+    "suggested_path": "assets/production/audio/voice/s01_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m12"
+  },
+  {
+    "id": "s01_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أسمع جرسًا! هذا طريق بيتي!",
+    "suggested_path": "assets/production/audio/voice/s01_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s01_m12"
+  },
+  {
+    "id": "s02_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "ورّوق! أين كنت؟",
+    "suggested_path": "assets/production/audio/voice/s02_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m01"
+  },
+  {
+    "id": "s02_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أبحث عن المساعدة. وهذه دِيم!",
+    "suggested_path": "assets/production/audio/voice/s02_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m01"
+  },
+  {
+    "id": "s02_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لماذا ينام الجميع؟",
+    "suggested_path": "assets/production/audio/voice/s02_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m01"
+  },
+  {
+    "id": "s02_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "أجراسنا سكتت، والغيمة لا تتركنا نصحو.",
+    "suggested_path": "assets/production/audio/voice/s02_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m01"
+  },
+  {
+    "id": "s02_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_06",
+    "text_ar": "سلالي عالقة، والخبز سيبرد!",
+    "suggested_path": "assets/production/audio/voice/s02_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m02"
+  },
+  {
+    "id": "s02_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأرفعها لك.",
+    "suggested_path": "assets/production/audio/voice/s02_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m02"
+  },
+  {
+    "id": "s02_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأساعد في تذوق الخبز.",
+    "suggested_path": "assets/production/audio/voice/s02_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m02"
+  },
+  {
+    "id": "s02_m02_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_06",
+    "text_ar": "الجرس الأول فوق مدخنتي.",
+    "suggested_path": "assets/production/audio/voice/s02_m02_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m02"
+  },
+  {
+    "id": "s02_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذا هو! هل أقرعه؟",
+    "suggested_path": "assets/production/audio/voice/s02_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m03"
+  },
+  {
+    "id": "s02_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "بلطف، يا دِيم!",
+    "suggested_path": "assets/production/audio/voice/s02_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m03"
+  },
+  {
+    "id": "s02_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "استيقظت نافذة! أقصد… من خلفها.",
+    "suggested_path": "assets/production/audio/voice/s02_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m03"
+  },
+  {
+    "id": "s02_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_07",
+    "text_ar": "حبال الغسيل تصل إلى البرج.",
+    "suggested_path": "assets/production/audio/voice/s02_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m04"
+  },
+  {
+    "id": "s02_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تتحملني؟",
+    "suggested_path": "assets/production/audio/voice/s02_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m04"
+  },
+  {
+    "id": "s02_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_07",
+    "text_ar": "نقفز عليها كل صباح.",
+    "suggested_path": "assets/production/audio/voice/s02_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m04"
+  },
+  {
+    "id": "s02_m04_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأحاول ألا أرتدي الملاءة.",
+    "suggested_path": "assets/production/audio/voice/s02_m04_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m04"
+  },
+  {
+    "id": "s02_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الترس يدور بسرعة.",
+    "suggested_path": "assets/production/audio/voice/s02_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m05"
+  },
+  {
+    "id": "s02_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "هذا المقبض يوقفه قليلًا.",
+    "suggested_path": "assets/production/audio/voice/s02_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m05"
+  },
+  {
+    "id": "s02_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ننتظر… ثم نعبر!",
+    "suggested_path": "assets/production/audio/voice/s02_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m05"
+  },
+  {
+    "id": "s02_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الجرس الثاني عاد!",
+    "suggested_path": "assets/production/audio/voice/s02_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m06"
+  },
+  {
+    "id": "s02_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ما ذلك الظل فوق الغيمة؟",
+    "suggested_path": "assets/production/audio/voice/s02_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m06"
+  },
+  {
+    "id": "s02_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سقط شيء أزرق. سأحتفظ به.",
+    "suggested_path": "assets/production/audio/voice/s02_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m06"
+  },
+  {
+    "id": "s02_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_07",
+    "text_ar": "وسادتي في طريق البيت!",
+    "suggested_path": "assets/production/audio/voice/s02_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m07"
+  },
+  {
+    "id": "s02_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "تعالي، سأساعدك على العبور.",
+    "suggested_path": "assets/production/audio/voice/s02_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m07"
+  },
+  {
+    "id": "s02_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_07",
+    "text_ar": "باب منزلنا يفتح على الشرفة التالية.",
+    "suggested_path": "assets/production/audio/voice/s02_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m07"
+  },
+  {
+    "id": "s02_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الفوانيس ترسم الطريق.",
+    "suggested_path": "assets/production/audio/voice/s02_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m08"
+  },
+  {
+    "id": "s02_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأفتح مظلّتي عند الهواء.",
+    "suggested_path": "assets/production/audio/voice/s02_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m08"
+  },
+  {
+    "id": "s02_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أنا أيضًا أريد مظلّة بحجم ورقة!",
+    "suggested_path": "assets/production/audio/voice/s02_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m08"
+  },
+  {
+    "id": "s02_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذا الجرس الثالث.",
+    "suggested_path": "assets/production/audio/voice/s02_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m09"
+  },
+  {
+    "id": "s02_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "جيد! عودي إلى الساحة.",
+    "suggested_path": "assets/production/audio/voice/s02_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m09"
+  },
+  {
+    "id": "s02_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أظن أن الغيمة سمعتنا.",
+    "suggested_path": "assets/production/audio/voice/s02_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m09"
+  },
+  {
+    "id": "s02_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الوسائد تتساقط!",
+    "suggested_path": "assets/production/audio/voice/s02_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m10"
+  },
+  {
+    "id": "s02_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "مكان الهبوط يلمع. ابتعدي عنه!",
+    "suggested_path": "assets/production/audio/voice/s02_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m10"
+  },
+  {
+    "id": "s02_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_08",
+    "text_ar": "من يقرع أجراسي؟ أريد النوم!",
+    "suggested_path": "assets/production/audio/voice/s02_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m11"
+  },
+  {
+    "id": "s02_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "وأهل القرية يريدون الصباح.",
+    "suggested_path": "assets/production/audio/voice/s02_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m11"
+  },
+  {
+    "id": "s02_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_08",
+    "text_ar": "فقاعة أخيرة… ثم أنام.",
+    "suggested_path": "assets/production/audio/voice/s02_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m11"
+  },
+  {
+    "id": "s02_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "النور يبعد الغبار عنها!",
+    "suggested_path": "assets/production/audio/voice/s02_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m11"
+  },
+  {
+    "id": "s02_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_08",
+    "text_ar": "ما أروع هذا النسيم!",
+    "suggested_path": "assets/production/audio/voice/s02_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m12"
+  },
+  {
+    "id": "s02_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "خذي هذا الجرس يا دِيم.",
+    "suggested_path": "assets/production/audio/voice/s02_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m12"
+  },
+  {
+    "id": "s02_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تعرف هذه الريشة؟",
+    "suggested_path": "assets/production/audio/voice/s02_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m12"
+  },
+  {
+    "id": "s02_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "أعرف صاحبها… كان صديقًا عزيزًا.",
+    "suggested_path": "assets/production/audio/voice/s02_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m12"
+  },
+  {
+    "id": "s02_m12_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "أمسكوا الأصفر! إنه يهرب!",
+    "suggested_path": "assets/production/audio/voice/s02_m12_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s02_m12"
+  },
+  {
+    "id": "s03_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "ابتعدي! الأصفر يعطس!",
+    "suggested_path": "assets/production/audio/voice/s03_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m01"
+  },
+  {
+    "id": "s03_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "آآه! هل أصبحت موزة؟",
+    "suggested_path": "assets/production/audio/voice/s03_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m01"
+  },
+  {
+    "id": "s03_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أصبحت أصفر تمامًا!",
+    "suggested_path": "assets/production/audio/voice/s03_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m01"
+  },
+  {
+    "id": "s03_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "الحرباء خبأت ألواننا. ساعداني على استعادتها.",
+    "suggested_path": "assets/production/audio/voice/s03_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m01"
+  },
+  {
+    "id": "s03_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "هذه فرشاتي. لوني الورقة أمامك.",
+    "suggested_path": "assets/production/audio/voice/s03_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m02"
+  },
+  {
+    "id": "s03_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "صارت منصة!",
+    "suggested_path": "assets/production/audio/voice/s03_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m02"
+  },
+  {
+    "id": "s03_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل ترسمين لي شطيرة أيضًا؟",
+    "suggested_path": "assets/production/audio/voice/s03_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m02"
+  },
+  {
+    "id": "s03_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الأزهار مغلقة.",
+    "suggested_path": "assets/production/audio/voice/s03_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m03"
+  },
+  {
+    "id": "s03_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "افتحي الماء، وستستيقظ.",
+    "suggested_path": "assets/production/audio/voice/s03_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m03"
+  },
+  {
+    "id": "s03_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ظهر الأصفر في قلب الزهرة!",
+    "suggested_path": "assets/production/audio/voice/s03_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m03"
+  },
+  {
+    "id": "s03_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هذه الثمرة تمشي!",
+    "suggested_path": "assets/production/audio/voice/s03_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m04"
+  },
+  {
+    "id": "s03_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "إنها خنفساء تحمل التوت.",
+    "suggested_path": "assets/production/audio/voice/s03_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m04"
+  },
+  {
+    "id": "s03_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "انتظري حتى تنتهي اندفاعتها.",
+    "suggested_path": "assets/production/audio/voice/s03_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m04"
+  },
+  {
+    "id": "s03_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ينتهي الطريق هنا.",
+    "suggested_path": "assets/production/audio/voice/s03_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m05"
+  },
+  {
+    "id": "s03_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "ارسمي بين النقطتين اللامعتين.",
+    "suggested_path": "assets/production/audio/voice/s03_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m05"
+  },
+  {
+    "id": "s03_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "جسر بألوان قوس قزح! أعجبني.",
+    "suggested_path": "assets/production/audio/voice/s03_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m05"
+  },
+  {
+    "id": "s03_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "الكرمة ستتمدد عندما يعود اللون.",
+    "suggested_path": "assets/production/audio/voice/s03_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m06"
+  },
+  {
+    "id": "s03_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ها هو اللون الثاني!",
+    "suggested_path": "assets/production/audio/voice/s03_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m06"
+  },
+  {
+    "id": "s03_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أمسكي الفرع بعد أن يمرّ.",
+    "suggested_path": "assets/production/audio/voice/s03_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m06"
+  },
+  {
+    "id": "s03_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "هل تبحثان عن أعلى شجرة؟",
+    "suggested_path": "assets/production/audio/voice/s03_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m07"
+  },
+  {
+    "id": "s03_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "نعم!",
+    "suggested_path": "assets/production/audio/voice/s03_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m07"
+  },
+  {
+    "id": "s03_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "اتبعا الفطر. أنا سأختصر الطريق.",
+    "suggested_path": "assets/production/audio/voice/s03_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m07"
+  },
+  {
+    "id": "s03_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الألوان تطير فوق رأسي!",
+    "suggested_path": "assets/production/audio/voice/s03_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m08"
+  },
+  {
+    "id": "s03_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "هذا خفاش الطلاء. انتظري مرور غباره.",
+    "suggested_path": "assets/production/audio/voice/s03_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m08"
+  },
+  {
+    "id": "s03_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "البنفسجي لا يظهر.",
+    "suggested_path": "assets/production/audio/voice/s03_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m09"
+  },
+  {
+    "id": "s03_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "إنه يحب الموسيقى.",
+    "suggested_path": "assets/production/audio/voice/s03_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m09"
+  },
+  {
+    "id": "s03_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "اضغطي الرموز كما تضيء.",
+    "suggested_path": "assets/production/audio/voice/s03_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m09"
+  },
+  {
+    "id": "s03_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الطلاء خلفنا!",
+    "suggested_path": "assets/production/audio/voice/s03_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m10"
+  },
+  {
+    "id": "s03_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "اركبا ظهري، بسرعة!",
+    "suggested_path": "assets/production/audio/voice/s03_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m10"
+  },
+  {
+    "id": "s03_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تعرف الطريق؟",
+    "suggested_path": "assets/production/audio/voice/s03_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m10"
+  },
+  {
+    "id": "s03_m10_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "سأعرفه بعد المنعطف!",
+    "suggested_path": "assets/production/audio/voice/s03_m10_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m10"
+  },
+  {
+    "id": "s03_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_11",
+    "text_ar": "هذه ألواني! لن أتركها تبهت.",
+    "suggested_path": "assets/production/audio/voice/s03_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m11"
+  },
+  {
+    "id": "s03_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "نحتاجها كي تزهر الغابة.",
+    "suggested_path": "assets/production/audio/voice/s03_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m11"
+  },
+  {
+    "id": "s03_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "انظري إلى الغبار حول عباءته.",
+    "suggested_path": "assets/production/audio/voice/s03_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m11"
+  },
+  {
+    "id": "s03_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_11",
+    "text_ar": "ابتعدوا عن النافورة!",
+    "suggested_path": "assets/production/audio/voice/s03_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m11"
+  },
+  {
+    "id": "s03_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_11",
+    "text_ar": "كل هذه الألوان… كنت أخفيها؟",
+    "suggested_path": "assets/production/audio/voice/s03_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m12"
+  },
+  {
+    "id": "s03_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لمن هذه الرسمة؟",
+    "suggested_path": "assets/production/audio/voice/s03_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m12"
+  },
+  {
+    "id": "s03_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_11",
+    "text_ar": "مخلوق أزرق وصديقته الصغيرة. كانا يزورانني.",
+    "suggested_path": "assets/production/audio/voice/s03_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m12"
+  },
+  {
+    "id": "s03_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "أعيدي الثمار… قبل أن يتغير كل شيء.",
+    "suggested_path": "assets/production/audio/voice/s03_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m12"
+  },
+  {
+    "id": "s03_m12_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "جاء الصوت من جهة النهر!",
+    "suggested_path": "assets/production/audio/voice/s03_m12_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s03_m12"
+  },
+  {
+    "id": "s04_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "أهلًا على متن أعظم سفينة!",
+    "suggested_path": "assets/production/audio/voice/s04_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m01"
+  },
+  {
+    "id": "s04_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لكنها مقلوبة.",
+    "suggested_path": "assets/production/audio/voice/s04_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m01"
+  },
+  {
+    "id": "s04_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "أفحص بطنها. فحص مهم جدًا.",
+    "suggested_path": "assets/production/audio/voice/s04_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m01"
+  },
+  {
+    "id": "s04_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وهل ترتجف السفن أيضًا؟",
+    "suggested_path": "assets/production/audio/voice/s04_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m01"
+  },
+  {
+    "id": "s04_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "اقفزي إلى الصخرة أولًا.",
+    "suggested_path": "assets/production/audio/voice/s04_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m02"
+  },
+  {
+    "id": "s04_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ثم إلى الورقة الكبيرة؟",
+    "suggested_path": "assets/production/audio/voice/s04_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m02"
+  },
+  {
+    "id": "s04_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "أجل. وأنا… سأبقى قرب القارب.",
+    "suggested_path": "assets/production/audio/voice/s04_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m02"
+  },
+  {
+    "id": "s04_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لا أسمع الشلال.",
+    "suggested_path": "assets/production/audio/voice/s04_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m03"
+  },
+  {
+    "id": "s04_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "حتى بطني صامت!",
+    "suggested_path": "assets/production/audio/voice/s04_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m03"
+  },
+  {
+    "id": "s04_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "الأصداف تحفظ نغمات النهر. هذه أول علامة.",
+    "suggested_path": "assets/production/audio/voice/s04_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m03"
+  },
+  {
+    "id": "s04_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "القارب يعرف طريقه.",
+    "suggested_path": "assets/production/audio/voice/s04_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m04"
+  },
+  {
+    "id": "s04_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "والجذع لا يتركه يمر!",
+    "suggested_path": "assets/production/audio/voice/s04_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m04"
+  },
+  {
+    "id": "s04_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "نقفز فوقه عندما يقترب.",
+    "suggested_path": "assets/production/audio/voice/s04_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m04"
+  },
+  {
+    "id": "s04_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هذه الصدفة تلمع.",
+    "suggested_path": "assets/production/audio/voice/s04_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m05"
+  },
+  {
+    "id": "s04_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لكن الحلقة المائية أمامها.",
+    "suggested_path": "assets/production/audio/voice/s04_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m05"
+  },
+  {
+    "id": "s04_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "انتظري مرور الحلقة، ثم اقفزي.",
+    "suggested_path": "assets/production/audio/voice/s04_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m05"
+  },
+  {
+    "id": "s04_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "العلامة الثانية هنا!",
+    "suggested_path": "assets/production/audio/voice/s04_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m06"
+  },
+  {
+    "id": "s04_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سمعت ماءً! وأخيرًا سمعت بطني.",
+    "suggested_path": "assets/production/audio/voice/s04_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m06"
+  },
+  {
+    "id": "s04_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "المصعد المائي بدأ يتحرك.",
+    "suggested_path": "assets/production/audio/voice/s04_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m06"
+  },
+  {
+    "id": "s04_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أي الفقاعات تحملنا؟",
+    "suggested_path": "assets/production/audio/voice/s04_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m07"
+  },
+  {
+    "id": "s04_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "التي بداخلها زهرة.",
+    "suggested_path": "assets/production/audio/voice/s04_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m07"
+  },
+  {
+    "id": "s04_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "والقنديل يرسل الفقاعة الأخرى. انتبهي!",
+    "suggested_path": "assets/production/audio/voice/s04_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m07"
+  },
+  {
+    "id": "s04_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الحوت الصغير عالق!",
+    "suggested_path": "assets/production/audio/voice/s04_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m08"
+  },
+  {
+    "id": "s04_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ثلاث عقد مضيئة حوله.",
+    "suggested_path": "assets/production/audio/voice/s04_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m08"
+  },
+  {
+    "id": "s04_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأفتحها واحدة واحدة.",
+    "suggested_path": "assets/production/audio/voice/s04_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m08"
+  },
+  {
+    "id": "s04_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "اكتمل اللحن.",
+    "suggested_path": "assets/production/audio/voice/s04_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m09"
+  },
+  {
+    "id": "s04_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "اضغطي الأصداف بالترتيب اللامع.",
+    "suggested_path": "assets/production/audio/voice/s04_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m09"
+  },
+  {
+    "id": "s04_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أمه ستسمعه هذه المرة!",
+    "suggested_path": "assets/production/audio/voice/s04_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m09"
+  },
+  {
+    "id": "s04_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تسمح لنا بالركوب؟",
+    "suggested_path": "assets/production/audio/voice/s04_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m10"
+  },
+  {
+    "id": "s04_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "إنه يومئ برأسه!",
+    "suggested_path": "assets/production/audio/voice/s04_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m10"
+  },
+  {
+    "id": "s04_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ظهره أوسع من غرفتي!",
+    "suggested_path": "assets/production/audio/voice/s04_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m10"
+  },
+  {
+    "id": "s04_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_14",
+    "text_ar": "النغمات تدور في رأسي!",
+    "suggested_path": "assets/production/audio/voice/s04_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m11"
+  },
+  {
+    "id": "s04_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سنساعدك على الهدوء.",
+    "suggested_path": "assets/production/audio/voice/s04_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m11"
+  },
+  {
+    "id": "s04_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "الصخرة تحمينا من الموجة الكبيرة!",
+    "suggested_path": "assets/production/audio/voice/s04_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m11"
+  },
+  {
+    "id": "s04_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_15",
+    "text_ar": "شكرًا لأنك أعدت صوت صغيري.",
+    "suggested_path": "assets/production/audio/voice/s04_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m12"
+  },
+  {
+    "id": "s04_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تعرفين صاحب هذه الريشة؟",
+    "suggested_path": "assets/production/audio/voice/s04_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m12"
+  },
+  {
+    "id": "s04_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_15",
+    "text_ar": "نيلو. لم أسمع غناءه منذ رحيل صديقته.",
+    "suggested_path": "assets/production/audio/voice/s04_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m12"
+  },
+  {
+    "id": "s04_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "اسمعوا! القطار يطلب المساعدة.",
+    "suggested_path": "assets/production/audio/voice/s04_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s04_m12"
+  },
+  {
+    "id": "s05_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "أهلًا! هل تحبان السفر؟",
+    "suggested_path": "assets/production/audio/voice/s05_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m01"
+  },
+  {
+    "id": "s05_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل هذه العربة تثلج؟",
+    "suggested_path": "assets/production/audio/voice/s05_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m01"
+  },
+  {
+    "id": "s05_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "نعم. على البطيخ للأسف!",
+    "suggested_path": "assets/production/audio/voice/s05_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m01"
+  },
+  {
+    "id": "s05_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سنساعدك على وصل العربات.",
+    "suggested_path": "assets/production/audio/voice/s05_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m01"
+  },
+  {
+    "id": "s05_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "المسي رمز الربيع.",
+    "suggested_path": "assets/production/audio/voice/s05_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m02"
+  },
+  {
+    "id": "s05_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الأزهار تفتح لنا الطريق!",
+    "suggested_path": "assets/production/audio/voice/s05_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m02"
+  },
+  {
+    "id": "s05_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "يا ليت البطيخ يفتح نفسه أيضًا.",
+    "suggested_path": "assets/production/audio/voice/s05_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m02"
+  },
+  {
+    "id": "s05_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذه الوصلة الأولى.",
+    "suggested_path": "assets/production/audio/voice/s05_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m03"
+  },
+  {
+    "id": "s05_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "اسحبي المقبض حتى تضيء الزهرة.",
+    "suggested_path": "assets/production/audio/voice/s05_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m03"
+  },
+  {
+    "id": "s05_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "العربة توقفت عن الابتعاد!",
+    "suggested_path": "assets/production/audio/voice/s05_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m03"
+  },
+  {
+    "id": "s05_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "شمس وثلج في الرحلة نفسها!",
+    "suggested_path": "assets/production/audio/voice/s05_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m04"
+  },
+  {
+    "id": "s05_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأعبر فوق المظلات.",
+    "suggested_path": "assets/production/audio/voice/s05_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m04"
+  },
+  {
+    "id": "s05_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "وانتبهي إلى ركلة الرمل.",
+    "suggested_path": "assets/production/audio/voice/s05_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m04"
+  },
+  {
+    "id": "s05_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الغصن أقصر من الفجوة.",
+    "suggested_path": "assets/production/audio/voice/s05_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m05"
+  },
+  {
+    "id": "s05_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "بدّلي الفصل على اللوحة.",
+    "suggested_path": "assets/production/audio/voice/s05_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m05"
+  },
+  {
+    "id": "s05_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الآن صار جسرًا!",
+    "suggested_path": "assets/production/audio/voice/s05_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m05"
+  },
+  {
+    "id": "s05_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الوَصلة الثانية ثبتت.",
+    "suggested_path": "assets/production/audio/voice/s05_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m06"
+  },
+  {
+    "id": "s05_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "بقيت عربة واحدة!",
+    "suggested_path": "assets/production/audio/voice/s05_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m06"
+  },
+  {
+    "id": "s05_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأحرس الأوراق كي لا تهرب.",
+    "suggested_path": "assets/production/audio/voice/s05_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m06"
+  },
+  {
+    "id": "s05_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الأرض زلقة!",
+    "suggested_path": "assets/production/audio/voice/s05_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m07"
+  },
+  {
+    "id": "s05_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "الألواح الخشبية توقف الانزلاق.",
+    "suggested_path": "assets/production/audio/voice/s05_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m07"
+  },
+  {
+    "id": "s05_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "والكرة القادمة لا تتوقف وحدها!",
+    "suggested_path": "assets/production/audio/voice/s05_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m07"
+  },
+  {
+    "id": "s05_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "البخار يحجب المقبض.",
+    "suggested_path": "assets/production/audio/voice/s05_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m08"
+  },
+  {
+    "id": "s05_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "أغلقي الصمام أولًا.",
+    "suggested_path": "assets/production/audio/voice/s05_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m08"
+  },
+  {
+    "id": "s05_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ثم نستعمل المصعد، صحيح؟",
+    "suggested_path": "assets/production/audio/voice/s05_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m08"
+  },
+  {
+    "id": "s05_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "أي فصل يأتي بعد الربيع؟",
+    "suggested_path": "assets/production/audio/voice/s05_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m09"
+  },
+  {
+    "id": "s05_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الصيف. ثم الخريف والشتاء!",
+    "suggested_path": "assets/production/audio/voice/s05_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m09"
+  },
+  {
+    "id": "s05_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "والآن الوصلة الثالثة جاهزة.",
+    "suggested_path": "assets/production/audio/voice/s05_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m09"
+  },
+  {
+    "id": "s05_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أمسكت هذه الصورة قبل سقوطها!",
+    "suggested_path": "assets/production/audio/voice/s05_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m10"
+  },
+  {
+    "id": "s05_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الطفلة… إنها جدتي!",
+    "suggested_path": "assets/production/audio/voice/s05_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m10"
+  },
+  {
+    "id": "s05_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ومعها صاحب الريشة.",
+    "suggested_path": "assets/production/audio/voice/s05_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m10"
+  },
+  {
+    "id": "s05_m10_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "تمسكا! القنطرة أمامنا!",
+    "suggested_path": "assets/production/audio/voice/s05_m10_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m10"
+  },
+  {
+    "id": "s05_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_17",
+    "text_ar": "لن يأخذ أحد الشتاء!",
+    "suggested_path": "assets/production/audio/voice/s05_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m11"
+  },
+  {
+    "id": "s05_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الفصول تحتاج إلى دورها أيضًا.",
+    "suggested_path": "assets/production/audio/voice/s05_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m11"
+  },
+  {
+    "id": "s05_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "تحت تاجه ثمرة الفصول.",
+    "suggested_path": "assets/production/audio/voice/s05_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m11"
+  },
+  {
+    "id": "s05_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "استعدي، تلك كرة كبيرة!",
+    "suggested_path": "assets/production/audio/voice/s05_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m11"
+  },
+  {
+    "id": "s05_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_17",
+    "text_ar": "أشعر بدفء لطيف.",
+    "suggested_path": "assets/production/audio/voice/s05_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m12"
+  },
+  {
+    "id": "s05_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أريد معرفة ما حدث لجدتي ونيلو.",
+    "suggested_path": "assets/production/audio/voice/s05_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m12"
+  },
+  {
+    "id": "s05_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "الصورة تحمل حلمًا قديمًا.",
+    "suggested_path": "assets/production/audio/voice/s05_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m12"
+  },
+  {
+    "id": "s05_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل تأخذنا إليه؟",
+    "suggested_path": "assets/production/audio/voice/s05_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m12"
+  },
+  {
+    "id": "s05_m12_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "اعزفي نغمة الصدفة، وسأجد السكة.",
+    "suggested_path": "assets/production/audio/voice/s05_m12_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s05_m12"
+  },
+  {
+    "id": "s06_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "أهلًا بكم في مدينة… ززز.",
+    "suggested_path": "assets/production/audio/voice/s06_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m01"
+  },
+  {
+    "id": "s06_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل وصلنا إلى وقت النوم؟",
+    "suggested_path": "assets/production/audio/voice/s06_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m01"
+  },
+  {
+    "id": "s06_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لدينا صورة نبحث عن قصتها.",
+    "suggested_path": "assets/production/audio/voice/s06_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m01"
+  },
+  {
+    "id": "s06_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "هذا الباب أعرفه! نحتاج شظاياه الثلاث.",
+    "suggested_path": "assets/production/audio/voice/s06_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m01"
+  },
+  {
+    "id": "s06_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_19",
+    "text_ar": "صار منزلي كبيرًا جدًا!",
+    "suggested_path": "assets/production/audio/voice/s06_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m02"
+  },
+  {
+    "id": "s06_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأصل إلى رف دميتك.",
+    "suggested_path": "assets/production/audio/voice/s06_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m02"
+  },
+  {
+    "id": "s06_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "كوب الشاي هنا أكبر من بيت!",
+    "suggested_path": "assets/production/audio/voice/s06_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m02"
+  },
+  {
+    "id": "s06_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_19",
+    "text_ar": "وجدت هذه الشظية قرب دميتي.",
+    "suggested_path": "assets/production/audio/voice/s06_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m03"
+  },
+  {
+    "id": "s06_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أرى طفلة تضحك.",
+    "suggested_path": "assets/production/audio/voice/s06_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m03"
+  },
+  {
+    "id": "s06_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "احتفظي بها. إنها جزء من الباب.",
+    "suggested_path": "assets/production/audio/voice/s06_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m03"
+  },
+  {
+    "id": "s06_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_20",
+    "text_ar": "أرفرف، لكنني لا أطير.",
+    "suggested_path": "assets/production/audio/voice/s06_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m04"
+  },
+  {
+    "id": "s06_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لنجرّب هذه الفقاعة معًا.",
+    "suggested_path": "assets/production/audio/voice/s06_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m04"
+  },
+  {
+    "id": "s06_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أنا أطير أحيانًا. غالبًا بلا اختيار!",
+    "suggested_path": "assets/production/audio/voice/s06_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m04"
+  },
+  {
+    "id": "s06_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الجسر لا يصل إلى الحلم التالي.",
+    "suggested_path": "assets/production/audio/voice/s06_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m05"
+  },
+  {
+    "id": "s06_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "ضعي النجمتين قرب بعضهما.",
+    "suggested_path": "assets/production/audio/voice/s06_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m05"
+  },
+  {
+    "id": "s06_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "سأنظر بعين واحدة كي لا أنام.",
+    "suggested_path": "assets/production/audio/voice/s06_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m05"
+  },
+  {
+    "id": "s06_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_21",
+    "text_ar": "الفقاعة ستفرقع!",
+    "suggested_path": "assets/production/audio/voice/s06_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m06"
+  },
+  {
+    "id": "s06_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سألمسها معك. واحد… اثنان…",
+    "suggested_path": "assets/production/audio/voice/s06_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m06"
+  },
+  {
+    "id": "s06_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_21",
+    "text_ar": "هاها! دغدغت أنفي!",
+    "suggested_path": "assets/production/audio/voice/s06_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m06"
+  },
+  {
+    "id": "s06_m06_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "وظهرت الشظية الثانية.",
+    "suggested_path": "assets/production/audio/voice/s06_m06_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m06"
+  },
+  {
+    "id": "s06_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_22",
+    "text_ar": "أخاف أن أضيء وحدي.",
+    "suggested_path": "assets/production/audio/voice/s06_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m07"
+  },
+  {
+    "id": "s06_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سنضيء المصابيح معك.",
+    "suggested_path": "assets/production/audio/voice/s06_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m07"
+  },
+  {
+    "id": "s06_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وأنا سألمع بالضحك!",
+    "suggested_path": "assets/production/audio/voice/s06_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m07"
+  },
+  {
+    "id": "s06_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذا الغلاف يشبه صورتنا.",
+    "suggested_path": "assets/production/audio/voice/s06_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m08"
+  },
+  {
+    "id": "s06_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "افتحيه. الكتب هنا تصنع طرقًا.",
+    "suggested_path": "assets/production/audio/voice/s06_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m08"
+  },
+  {
+    "id": "s06_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "إلا كتب الطبخ. تصنع الجوع!",
+    "suggested_path": "assets/production/audio/voice/s06_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m08"
+  },
+  {
+    "id": "s06_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "هذه الشظية الثالثة.",
+    "suggested_path": "assets/production/audio/voice/s06_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m09"
+  },
+  {
+    "id": "s06_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "اكتملت الزهرة على الباب!",
+    "suggested_path": "assets/production/audio/voice/s06_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m09"
+  },
+  {
+    "id": "s06_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل سنرى جدتك صغيرة؟",
+    "suggested_path": "assets/production/audio/voice/s06_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m09"
+  },
+  {
+    "id": "s06_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_23",
+    "text_ar": "سأعود غدًا يا نيلو!",
+    "suggested_path": "assets/production/audio/voice/s06_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m10"
+  },
+  {
+    "id": "s06_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_24",
+    "text_ar": "سأنتظرك عند السور.",
+    "suggested_path": "assets/production/audio/voice/s06_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m10"
+  },
+  {
+    "id": "s06_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الباب أغلق… جدتي تحاول فتحه!",
+    "suggested_path": "assets/production/audio/voice/s06_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m10"
+  },
+  {
+    "id": "s06_m10_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ونيلو لم يرها من الجانب الآخر.",
+    "suggested_path": "assets/production/audio/voice/s06_m10_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m10"
+  },
+  {
+    "id": "s06_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_25",
+    "text_ar": "لا أستطيع ترك هذه الصور!",
+    "suggested_path": "assets/production/audio/voice/s06_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m11"
+  },
+  {
+    "id": "s06_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "دعنا نعيدها إلى أصحابها.",
+    "suggested_path": "assets/production/audio/voice/s06_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m11"
+  },
+  {
+    "id": "s06_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "الثمرة بين جناحيه. النور يزيل غبارها.",
+    "suggested_path": "assets/production/audio/voice/s06_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m11"
+  },
+  {
+    "id": "s06_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "جدتي لم تنسه. حاولت العودة!",
+    "suggested_path": "assets/production/audio/voice/s06_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m12"
+  },
+  {
+    "id": "s06_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "علينا أن نخبره.",
+    "suggested_path": "assets/production/audio/voice/s06_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m12"
+  },
+  {
+    "id": "s06_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_18",
+    "text_ar": "خذي مصباحي. سيكشف طريق الجبل.",
+    "suggested_path": "assets/production/audio/voice/s06_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m12"
+  },
+  {
+    "id": "s06_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أنا قادمة يا نيلو.",
+    "suggested_path": "assets/production/audio/voice/s06_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s06_m12"
+  },
+  {
+    "id": "s07_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "لم أعد أرى الطريق.",
+    "suggested_path": "assets/production/audio/voice/s07_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m01"
+  },
+  {
+    "id": "s07_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "المصباح يكشف علامات على الصخور.",
+    "suggested_path": "assets/production/audio/voice/s07_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m01"
+  },
+  {
+    "id": "s07_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هذه منارات الجبل. أصدقاؤنا سيعرفون مكاننا!",
+    "suggested_path": "assets/production/audio/voice/s07_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m01"
+  },
+  {
+    "id": "s07_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأنتظر حتى تتوقف الحصاة.",
+    "suggested_path": "assets/production/audio/voice/s07_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m02"
+  },
+  {
+    "id": "s07_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "ثم نقفز. خطوة خطوة.",
+    "suggested_path": "assets/production/audio/voice/s07_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m02"
+  },
+  {
+    "id": "s07_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "هل اشتقتما إلى سرعتي؟",
+    "suggested_path": "assets/production/audio/voice/s07_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m03"
+  },
+  {
+    "id": "s07_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أوصلنا إلى تلك المنارة!",
+    "suggested_path": "assets/production/audio/voice/s07_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m03"
+  },
+  {
+    "id": "s07_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "تمسكا. هذه قفزتي المفضلة.",
+    "suggested_path": "assets/production/audio/voice/s07_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m03"
+  },
+  {
+    "id": "s07_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الهواء يصعد من هنا.",
+    "suggested_path": "assets/production/audio/voice/s07_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m04"
+  },
+  {
+    "id": "s07_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأفتح المظلّة.",
+    "suggested_path": "assets/production/audio/voice/s07_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m04"
+  },
+  {
+    "id": "s07_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وأنا سأتمسك بخصلة شعرك!",
+    "suggested_path": "assets/production/audio/voice/s07_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m04"
+  },
+  {
+    "id": "s07_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "وصل القبطان إلى الجبل!",
+    "suggested_path": "assets/production/audio/voice/s07_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m05"
+  },
+  {
+    "id": "s07_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هل أنت خائف؟",
+    "suggested_path": "assets/production/audio/voice/s07_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m05"
+  },
+  {
+    "id": "s07_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "قليلًا… لكن صديقنا ينتظر.",
+    "suggested_path": "assets/production/audio/voice/s07_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m05"
+  },
+  {
+    "id": "s07_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "المنارة الثانية أضاءت.",
+    "suggested_path": "assets/production/audio/voice/s07_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m06"
+  },
+  {
+    "id": "s07_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "انظري! ألوان لولو بين الغيوم!",
+    "suggested_path": "assets/production/audio/voice/s07_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m06"
+  },
+  {
+    "id": "s07_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "اختاري اللون الذي يلمع على الصخرة.",
+    "suggested_path": "assets/production/audio/voice/s07_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m07"
+  },
+  {
+    "id": "s07_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الجسر ينمو!",
+    "suggested_path": "assets/production/audio/voice/s07_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m07"
+  },
+  {
+    "id": "s07_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "سنصل إليك من الطرف الآخر.",
+    "suggested_path": "assets/production/audio/voice/s07_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m07"
+  },
+  {
+    "id": "s07_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الحواف تظهر بنور المصباح.",
+    "suggested_path": "assets/production/audio/voice/s07_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m08"
+  },
+  {
+    "id": "s07_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "والثعلب سيقفز ثم يستريح. انتظريه.",
+    "suggested_path": "assets/production/audio/voice/s07_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m08"
+  },
+  {
+    "id": "s07_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "أفسحوا الطريق لقطار الإنقاذ!",
+    "suggested_path": "assets/production/audio/voice/s07_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m09"
+  },
+  {
+    "id": "s07_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "المنارة الثالثة تعمل!",
+    "suggested_path": "assets/production/audio/voice/s07_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m09"
+  },
+  {
+    "id": "s07_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "كلنا هنا. اذهبي إلى نيلو.",
+    "suggested_path": "assets/production/audio/voice/s07_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m09"
+  },
+  {
+    "id": "s07_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "من أين لك هذه الزهرة؟",
+    "suggested_path": "assets/production/audio/voice/s07_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m10"
+  },
+  {
+    "id": "s07_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "جدتي أعطتني إياها!",
+    "suggested_path": "assets/production/audio/voice/s07_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m10"
+  },
+  {
+    "id": "s07_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "الصورة! الريح خطفتها!",
+    "suggested_path": "assets/production/audio/voice/s07_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m10"
+  },
+  {
+    "id": "s07_m10_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "لن أتركها تضيع!",
+    "suggested_path": "assets/production/audio/voice/s07_m10_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m10"
+  },
+  {
+    "id": "s07_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "أنا خائف يا دِيم.",
+    "suggested_path": "assets/production/audio/voice/s07_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m11"
+  },
+  {
+    "id": "s07_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "وأنا أيضًا. سنعبر معًا.",
+    "suggested_path": "assets/production/audio/voice/s07_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m11"
+  },
+  {
+    "id": "s07_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "لا أستطيع إيقاف الريح!",
+    "suggested_path": "assets/production/audio/voice/s07_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m11"
+  },
+  {
+    "id": "s07_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأبعد الغبار حتى أصل إليك.",
+    "suggested_path": "assets/production/audio/voice/s07_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m11"
+  },
+  {
+    "id": "s07_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذه جدتي في الصورة. ما زالت تذكرك.",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s07_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "ظننتها نسيتني.",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s07_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الباب أغلق. لقد رأيتها تبحث عنك.",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s07_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "هل… أستطيع رؤيتها؟",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s07_m12_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "تعال معي. سنسألها معًا.",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s07_m12_l06",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "انظروا! الظلال صارت فراشات!",
+    "suggested_path": "assets/production/audio/voice/s07_m12_l06.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s07_m12"
+  },
+  {
+    "id": "s08_m01_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "الخمسة عادوا!",
+    "suggested_path": "assets/production/audio/voice/s08_m01_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m01"
+  },
+  {
+    "id": "s08_m01_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "ساعدني يا نيلو في وضع الثمار.",
+    "suggested_path": "assets/production/audio/voice/s08_m01_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m01"
+  },
+  {
+    "id": "s08_m01_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "كنت أخاف أن ينطفئ الضوء.",
+    "suggested_path": "assets/production/audio/voice/s08_m01_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m01"
+  },
+  {
+    "id": "s08_m01_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "انظر كيف يصل الآن إلى الجميع.",
+    "suggested_path": "assets/production/audio/voice/s08_m01_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m01"
+  },
+  {
+    "id": "s08_m02_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_07",
+    "text_ar": "المهرجان عاد! هل تساعديننا في الزينة؟",
+    "suggested_path": "assets/production/audio/voice/s08_m02_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m02"
+  },
+  {
+    "id": "s08_m02_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "أريد العودة إلى جدتي.",
+    "suggested_path": "assets/production/audio/voice/s08_m02_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m02"
+  },
+  {
+    "id": "s08_m02_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "نثبت جسر الفوانيس أولًا، ثم يصل بكما إلى السور.",
+    "suggested_path": "assets/production/audio/voice/s08_m02_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m02"
+  },
+  {
+    "id": "s08_m03_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_06",
+    "text_ar": "هذا أول شريط، وفراولة لك.",
+    "suggested_path": "assets/production/audio/voice/s08_m03_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m03"
+  },
+  {
+    "id": "s08_m03_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وفراولة للرفيق؟",
+    "suggested_path": "assets/production/audio/voice/s08_m03_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m03"
+  },
+  {
+    "id": "s08_m03_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_06",
+    "text_ar": "أنت أكلت اثنتين بالفعل!",
+    "suggested_path": "assets/production/audio/voice/s08_m03_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m03"
+  },
+  {
+    "id": "s08_m04_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "يمكنني حملك إلى الشرفة.",
+    "suggested_path": "assets/production/audio/voice/s08_m04_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m04"
+  },
+  {
+    "id": "s08_m04_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سنجد الشريط من الأعلى.",
+    "suggested_path": "assets/production/audio/voice/s08_m04_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m04"
+  },
+  {
+    "id": "s08_m04_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وأنا من الأسفل… قرب الطعام.",
+    "suggested_path": "assets/production/audio/voice/s08_m04_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m04"
+  },
+  {
+    "id": "s08_m05_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "رسمت لك مكانًا في المسرح.",
+    "suggested_path": "assets/production/audio/voice/s08_m05_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m05"
+  },
+  {
+    "id": "s08_m05_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "وأعددت سباقًا صغيرًا!",
+    "suggested_path": "assets/production/audio/voice/s08_m05_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m05"
+  },
+  {
+    "id": "s08_m05_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "بعد أن نثبت طريق العودة.",
+    "suggested_path": "assets/production/audio/voice/s08_m05_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m05"
+  },
+  {
+    "id": "s08_m05_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_10",
+    "text_ar": "سأحتفظ لك بخط البداية.",
+    "suggested_path": "assets/production/audio/voice/s08_m05_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m05"
+  },
+  {
+    "id": "s08_m06_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذا الشريط الثاني.",
+    "suggested_path": "assets/production/audio/voice/s08_m06_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m06"
+  },
+  {
+    "id": "s08_m06_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "الطبول تسمعه!",
+    "suggested_path": "assets/production/audio/voice/s08_m06_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m06"
+  },
+  {
+    "id": "s08_m06_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل يمكن أن ترقص الورقة؟ انظروا!",
+    "suggested_path": "assets/production/audio/voice/s08_m06_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m06"
+  },
+  {
+    "id": "s08_m07_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "البالون مربوط جيدًا هذه المرة.",
+    "suggested_path": "assets/production/audio/voice/s08_m07_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m07"
+  },
+  {
+    "id": "s08_m07_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هذه المرة؟",
+    "suggested_path": "assets/production/audio/voice/s08_m07_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m07"
+  },
+  {
+    "id": "s08_m07_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_13",
+    "text_ar": "قصة طويلة. اقفزي عندما يهبط.",
+    "suggested_path": "assets/production/audio/voice/s08_m07_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m07"
+  },
+  {
+    "id": "s08_m08_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "هذه عربة ألواننا.",
+    "suggested_path": "assets/production/audio/voice/s08_m08_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m08"
+  },
+  {
+    "id": "s08_m08_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "كل من ساعدناه صار هنا.",
+    "suggested_path": "assets/production/audio/voice/s08_m08_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m08"
+  },
+  {
+    "id": "s08_m08_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "لم أر الوادي سعيدًا هكذا منذ زمن.",
+    "suggested_path": "assets/production/audio/voice/s08_m08_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m08"
+  },
+  {
+    "id": "s08_m09_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "الشريط الثالث في مكانه.",
+    "suggested_path": "assets/production/audio/voice/s08_m09_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m09"
+  },
+  {
+    "id": "s08_m09_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_26",
+    "text_ar": "جاهز لعرض النور!",
+    "suggested_path": "assets/production/audio/voice/s08_m09_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m09"
+  },
+  {
+    "id": "s08_m09_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "هل العرض فيه بسكويت؟",
+    "suggested_path": "assets/production/audio/voice/s08_m09_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m09"
+  },
+  {
+    "id": "s08_m10_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_16",
+    "text_ar": "الفطر أولًا، ثم مصعد السحابة!",
+    "suggested_path": "assets/production/audio/voice/s08_m10_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m10"
+  },
+  {
+    "id": "s08_m10_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_09",
+    "text_ar": "وسنضيء لك مكان الهبوط.",
+    "suggested_path": "assets/production/audio/voice/s08_m10_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m10"
+  },
+  {
+    "id": "s08_m10_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هيا يا ورّوق، نعرف هذه القفزات!",
+    "suggested_path": "assets/production/audio/voice/s08_m10_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m10"
+  },
+  {
+    "id": "s08_m11_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_26",
+    "text_ar": "نلعب معًا؟ اضيئي فوانيسي واحدة بعد أخرى!",
+    "suggested_path": "assets/production/audio/voice/s08_m11_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m11"
+  },
+  {
+    "id": "s08_m11_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "هيا نبدأ!",
+    "suggested_path": "assets/production/audio/voice/s08_m11_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m11"
+  },
+  {
+    "id": "s08_m11_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_26",
+    "text_ar": "انتبهي للشرائط… والآن قصاصات المهرجان!",
+    "suggested_path": "assets/production/audio/voice/s08_m11_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m11"
+  },
+  {
+    "id": "s08_m11_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "كل فانوس يفتح جزءًا من الجسر!",
+    "suggested_path": "assets/production/audio/voice/s08_m11_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m11"
+  },
+  {
+    "id": "s08_m12_l01",
+    "kind": "dialogue",
+    "actor_id": "actor_05",
+    "text_ar": "هذا تاجك يا دِيم، بطلة الوادي.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l01.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l02",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "سأعود لزيارتكم.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l02.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l03",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "وأنا قادم لتفقد بسكويت جدتك.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l03.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l04",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "جدتي، أحضرت صديقًا للشاي.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l04.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l05",
+    "kind": "dialogue",
+    "actor_id": "actor_03",
+    "text_ar": "نيلو…؟",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l05.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l06",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "هل ما زلت تذكرينني؟",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l06.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l07",
+    "kind": "dialogue",
+    "actor_id": "actor_03",
+    "text_ar": "كلما رأيت هذه الزهرة.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l07.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l08",
+    "kind": "dialogue",
+    "actor_id": "actor_12",
+    "text_ar": "انتظرتك طويلًا.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l08.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l09",
+    "kind": "dialogue",
+    "actor_id": "actor_03",
+    "text_ar": "وبحثت عنك طويلًا. تعال.",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l09.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l10",
+    "kind": "dialogue",
+    "actor_id": "actor_02",
+    "text_ar": "لحظة… لماذا تتحرك الحقيبة؟",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l10.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s08_m12_l11",
+    "kind": "dialogue",
+    "actor_id": "actor_01",
+    "text_ar": "بيضة؟ من وضعها هنا؟",
+    "suggested_path": "assets/production/audio/voice/s08_m12_l11.ogg",
+    "actual_path": null,
+    "status": "not_recorded",
+    "scene_id": "s08_m12"
+  },
+  {
+    "id": "s01_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "كرة أوراق!",
+    "suggested_path": "assets/production/audio/voice/s01_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ورقة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s01_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتظري التدحرج!",
+    "suggested_path": "assets/production/audio/voice/s01_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "جذر أمامك!",
+    "suggested_path": "assets/production/audio/voice/s01_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ابتعدي عن اللقاح!",
+    "suggested_path": "assets/production/audio/voice/s01_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي!",
+    "suggested_path": "assets/production/audio/voice/s01_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "البذرة فوقك!",
+    "suggested_path": "assets/production/audio/voice/s01_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "بين الجذور!",
+    "suggested_path": "assets/production/audio/voice/s01_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "فقاعة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s02_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "فقاعة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s02_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "أرض زلقة!",
+    "suggested_path": "assets/production/audio/voice/s02_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "فقاعات أمامك!",
+    "suggested_path": "assets/production/audio/voice/s02_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتبهي للاندفاع!",
+    "suggested_path": "assets/production/audio/voice/s02_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "وسائد قادمة!",
+    "suggested_path": "assets/production/audio/voice/s02_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "وسادة قافزة!",
+    "suggested_path": "assets/production/audio/voice/s02_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s02_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "إلى الفتحة!",
+    "suggested_path": "assets/production/audio/voice/s02_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قطرة طلاء!",
+    "suggested_path": "assets/production/audio/voice/s03_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قطرة طلاء!",
+    "suggested_path": "assets/production/audio/voice/s03_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ابتعدي عن الخنفساء!",
+    "suggested_path": "assets/production/audio/voice/s03_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي فوق الذيل!",
+    "suggested_path": "assets/production/audio/voice/s03_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتظري الغصن!",
+    "suggested_path": "assets/production/audio/voice/s03_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "كرات قافزة!",
+    "suggested_path": "assets/production/audio/voice/s03_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "غبار فوقك!",
+    "suggested_path": "assets/production/audio/voice/s03_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s03_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ابتعدي عن العلامات!",
+    "suggested_path": "assets/production/audio/voice/s03_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "رشة ماء!",
+    "suggested_path": "assets/production/audio/voice/s04_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قطرة ماء!",
+    "suggested_path": "assets/production/audio/voice/s04_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قطرة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s04_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "حلقات أمامك!",
+    "suggested_path": "assets/production/audio/voice/s04_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "حلقة ماء!",
+    "suggested_path": "assets/production/audio/voice/s04_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي فوق الموجة!",
+    "suggested_path": "assets/production/audio/voice/s04_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "فقاعة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s04_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s04_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "خلف الصخرة!",
+    "suggested_path": "assets/production/audio/voice/s04_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "كرة ثلج!",
+    "suggested_path": "assets/production/audio/voice/s05_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "كرة ثلج!",
+    "suggested_path": "assets/production/audio/voice/s05_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ورقة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s05_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ابتعدي عن انزلاقه!",
+    "suggested_path": "assets/production/audio/voice/s05_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نفخة بتلات!",
+    "suggested_path": "assets/production/audio/voice/s05_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "ابتعدي عن العلامات!",
+    "suggested_path": "assets/production/audio/voice/s05_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "رمل أمامك!",
+    "suggested_path": "assets/production/audio/voice/s05_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s05_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "إلى المنصة!",
+    "suggested_path": "assets/production/audio/voice/s05_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "وسادة قافزة!",
+    "suggested_path": "assets/production/audio/voice/s06_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نجمة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s06_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "فقاعة قادمة!",
+    "suggested_path": "assets/production/audio/voice/s06_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "وسائد قادمة!",
+    "suggested_path": "assets/production/audio/voice/s06_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "حلقة خيط!",
+    "suggested_path": "assets/production/audio/voice/s06_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتبهي للفقاعات!",
+    "suggested_path": "assets/production/audio/voice/s06_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نجمة متدحرجة!",
+    "suggested_path": "assets/production/audio/voice/s06_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s06_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "إلى الفتحة!",
+    "suggested_path": "assets/production/audio/voice/s06_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "دوامة قريبة!",
+    "suggested_path": "assets/production/audio/voice/s07_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نفخة هواء!",
+    "suggested_path": "assets/production/audio/voice/s07_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "سحابة فوقك!",
+    "suggested_path": "assets/production/audio/voice/s07_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي فوق الريح!",
+    "suggested_path": "assets/production/audio/voice/s07_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "حصاة متدحرجة!",
+    "suggested_path": "assets/production/audio/voice/s07_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "دوامات قادمة!",
+    "suggested_path": "assets/production/audio/voice/s07_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتظري قفزته!",
+    "suggested_path": "assets/production/audio/voice/s07_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s07_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "إلى الضوء!",
+    "suggested_path": "assets/production/audio/voice/s07_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_minor1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قصاصات قادمة!",
+    "suggested_path": "assets/production/audio/voice/s08_minor1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_boss_attack1_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "قصاصات قادمة!",
+    "suggested_path": "assets/production/audio/voice/s08_boss_attack1_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_minor2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتظري الشريط!",
+    "suggested_path": "assets/production/audio/voice/s08_minor2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_boss_attack2_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "انتبهي للشريط!",
+    "suggested_path": "assets/production/audio/voice/s08_boss_attack2_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_minor3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي فوق الصوت!",
+    "suggested_path": "assets/production/audio/voice/s08_minor3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_boss_attack3_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي فوق الصوت!",
+    "suggested_path": "assets/production/audio/voice/s08_boss_attack3_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_minor4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نفخة هواء!",
+    "suggested_path": "assets/production/audio/voice/s08_minor4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s08_boss_attack4_warning",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "إلى المكان المضيء!",
+    "suggested_path": "assets/production/audio/voice/s08_boss_attack4_warning.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_01",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "استعدت بعض قوتي!",
+    "suggested_path": "assets/production/audio/voice/pickup_01.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_02",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "عدت بكامل قوتي!",
+    "suggested_path": "assets/production/audio/voice/pickup_02.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_03",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "فقاعة تحميني!",
+    "suggested_path": "assets/production/audio/voice/pickup_03.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_04",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "نوري أقوى الآن!",
+    "suggested_path": "assets/production/audio/voice/pickup_04.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_05",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "قدماي خفيفتان!",
+    "suggested_path": "assets/production/audio/voice/pickup_05.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_06",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "قفزة أخرى في الهواء!",
+    "suggested_path": "assets/production/audio/voice/pickup_06.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_07",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "النجوم تأتي إليّ!",
+    "suggested_path": "assets/production/audio/voice/pickup_07.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_08",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "قلبي يتسع للمغامرة!",
+    "suggested_path": "assets/production/audio/voice/pickup_08.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_09",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "نوري يعود أسرع!",
+    "suggested_path": "assets/production/audio/voice/pickup_09.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_10",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "البلّوطة تخفف الضربات!",
+    "suggested_path": "assets/production/audio/voice/pickup_10.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_11",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "قوة جديدة في زهرتي!",
+    "suggested_path": "assets/production/audio/voice/pickup_11.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "pickup_12",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "كل شيء يتحرك ببطء!",
+    "suggested_path": "assets/production/audio/voice/pickup_12.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_jump_tip",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقفزي مرة أخرى في الهواء!",
+    "suggested_path": "assets/production/audio/voice/general_jump_tip.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_light_tip",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "اقتربي واضغطي زرّ النور.",
+    "suggested_path": "assets/production/audio/voice/general_light_tip.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_safe_leaf",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "المظلّة ستبطئ نزولنا!",
+    "suggested_path": "assets/production/audio/voice/general_safe_leaf.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_health_low",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "هناك فراولة قرب الفانوس.",
+    "suggested_path": "assets/production/audio/voice/general_health_low.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_health_low_nosupply",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "لنرتح عند الفانوس القادم.",
+    "suggested_path": "assets/production/audio/voice/general_health_low_nosupply.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_retry",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "سأحاول مرة أخرى.",
+    "suggested_path": "assets/production/audio/voice/general_retry.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_fall",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "تمسكي بالسحابة!",
+    "suggested_path": "assets/production/audio/voice/general_fall.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_checkpoint",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "وصلنا إلى فانوس آمن!",
+    "suggested_path": "assets/production/audio/voice/general_checkpoint.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_secret",
+    "kind": "event_voice",
+    "actor_id": "actor_01",
+    "text_ar": "ممر صغير! ماذا يوجد هناك؟",
+    "suggested_path": "assets/production/audio/voice/general_secret.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_step_back",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "لننتظر حتى تمر الهجمة.",
+    "suggested_path": "assets/production/audio/voice/general_step_back.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_boss_recovery",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "الآن! نورك يا دِيم!",
+    "suggested_path": "assets/production/audio/voice/general_boss_recovery.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_finish",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "نجحنا! يا لها من مغامرة!",
+    "suggested_path": "assets/production/audio/voice/general_finish.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_idle",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "سأنتظرك هنا.",
+    "suggested_path": "assets/production/audio/voice/general_idle.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_idle_biscuit",
+    "kind": "event_voice",
+    "actor_id": "actor_02",
+    "text_ar": "هل بقيت قطعة بسكويت؟",
+    "suggested_path": "assets/production/audio/voice/general_idle_biscuit.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "general_hug",
+    "kind": "event_voice",
+    "actor_id": "actor_03",
+    "text_ar": "مكانك هنا، قربنا.",
+    "suggested_path": "assets/production/audio/voice/general_hug.ogg",
+    "actual_path": null,
+    "status": "not_recorded"
+  },
+  {
+    "id": "s01_world_music",
+    "kind": "world_music",
+    "mood_ar": "دفء وحديقة",
+    "suggested_path": "assets/production/audio/music/s01_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s01_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "دفء وحديقة",
+    "suggested_path": "assets/production/audio/music/s01_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s02_world_music",
+    "kind": "world_music",
+    "mood_ar": "غروب ونعاس",
+    "suggested_path": "assets/production/audio/music/s02_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s02_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "غروب ونعاس",
+    "suggested_path": "assets/production/audio/music/s02_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s03_world_music",
+    "kind": "world_music",
+    "mood_ar": "مرح ولون",
+    "suggested_path": "assets/production/audio/music/s03_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s03_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "مرح ولون",
+    "suggested_path": "assets/production/audio/music/s03_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s04_world_music",
+    "kind": "world_music",
+    "mood_ar": "ماء وسماء",
+    "suggested_path": "assets/production/audio/music/s04_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s04_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "ماء وسماء",
+    "suggested_path": "assets/production/audio/music/s04_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s05_world_music",
+    "kind": "world_music",
+    "mood_ar": "قطار وفصول",
+    "suggested_path": "assets/production/audio/music/s05_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s05_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "قطار وفصول",
+    "suggested_path": "assets/production/audio/music/s05_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s06_world_music",
+    "kind": "world_music",
+    "mood_ar": "أحلام ونجوم",
+    "suggested_path": "assets/production/audio/music/s06_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s06_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "أحلام ونجوم",
+    "suggested_path": "assets/production/audio/music/s06_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s07_world_music",
+    "kind": "world_music",
+    "mood_ar": "ريح وتوتر متدرج",
+    "suggested_path": "assets/production/audio/music/s07_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s07_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "ريح وتوتر متدرج",
+    "suggested_path": "assets/production/audio/music/s07_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s08_world_music",
+    "kind": "world_music",
+    "mood_ar": "مهرجان وعودة",
+    "suggested_path": "assets/production/audio/music/s08_world_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "s08_boss_music",
+    "kind": "boss_music",
+    "mood_ar": "مهرجان وعودة",
+    "suggested_path": "assets/production/audio/music/s08_boss_music.ogg",
+    "actual_path": null,
+    "status": "not_composed",
+    "loop": true
+  },
+  {
+    "id": "menu_theme",
+    "kind": "music",
+    "status": "not_composed",
+    "actual_path": null,
+    "loop": false
+  },
+  {
+    "id": "finale_theme",
+    "kind": "music",
+    "status": "not_composed",
+    "actual_path": null,
+    "loop": false
+  },
+  {
+    "id": "sfx_jump",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/jump.ogg"
+  },
+  {
+    "id": "sfx_double_jump",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/double_jump.ogg"
+  },
+  {
+    "id": "sfx_land_wood",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/land_wood.ogg"
+  },
+  {
+    "id": "sfx_land_stone",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/land_stone.ogg"
+  },
+  {
+    "id": "sfx_land_snow",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/land_snow.ogg"
+  },
+  {
+    "id": "sfx_land_cushion",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/land_cushion.ogg"
+  },
+  {
+    "id": "sfx_light_attack",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/light_attack.ogg"
+  },
+  {
+    "id": "sfx_light_hit",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/light_hit.ogg"
+  },
+  {
+    "id": "sfx_player_hurt",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/player_hurt.ogg"
+  },
+  {
+    "id": "sfx_shield_break",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/shield_break.ogg"
+  },
+  {
+    "id": "sfx_heal",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/heal.ogg"
+  },
+  {
+    "id": "sfx_pickup_coin",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/pickup_coin.ogg"
+  },
+  {
+    "id": "sfx_pickup_gem",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/pickup_gem.ogg"
+  },
+  {
+    "id": "sfx_pickup_story",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/pickup_story.ogg"
+  },
+  {
+    "id": "sfx_powerup",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/powerup.ogg"
+  },
+  {
+    "id": "sfx_checkpoint",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/checkpoint.ogg"
+  },
+  {
+    "id": "sfx_door_open",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/door_open.ogg"
+  },
+  {
+    "id": "sfx_gate_unlock",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/gate_unlock.ogg"
+  },
+  {
+    "id": "sfx_mushroom_bounce",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/mushroom_bounce.ogg"
+  },
+  {
+    "id": "sfx_glide",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/glide.ogg"
+  },
+  {
+    "id": "sfx_water_rescue",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/water_rescue.ogg"
+  },
+  {
+    "id": "sfx_boss_warn_simple",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/boss_warn_simple.ogg"
+  },
+  {
+    "id": "sfx_boss_warn_medium",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/boss_warn_medium.ogg"
+  },
+  {
+    "id": "sfx_boss_warn_strong",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/boss_warn_strong.ogg"
+  },
+  {
+    "id": "sfx_boss_clear",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/boss_clear.ogg"
+  },
+  {
+    "id": "sfx_stage_clear",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/stage_clear.ogg"
+  },
+  {
+    "id": "sfx_menu_click",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/menu_click.ogg"
+  },
+  {
+    "id": "sfx_menu_back",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/menu_back.ogg"
+  },
+  {
+    "id": "sfx_bell",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/bell.ogg"
+  },
+  {
+    "id": "sfx_shell_note",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/shell_note.ogg"
+  },
+  {
+    "id": "sfx_train_whistle",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/train_whistle.ogg"
+  },
+  {
+    "id": "sfx_nilo_wingbeat",
+    "kind": "sfx",
+    "status": "not_created",
+    "actual_path": null,
+    "suggested_path": "assets/production/audio/sfx/nilo_wingbeat.ogg"
+  }
+]

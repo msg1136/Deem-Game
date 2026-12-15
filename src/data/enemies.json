@@ -1,0 +1,962 @@
+[
+  {
+    "id": "s01_minor1",
+    "stage_id": "s01",
+    "name_ar": "جندي البلوط",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s01_minor1_only_attack",
+      "name_ar": "كرة أوراق",
+      "damage": 5,
+      "pattern": "single",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 1,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s01_minor2",
+    "stage_id": "s01",
+    "name_ar": "قنفذ الأغصان",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s01_minor2_only_attack",
+      "name_ar": "تدحرج",
+      "damage": 8,
+      "pattern": "rolling_dash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 0.5,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 1,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s01_minor3",
+    "stage_id": "s01",
+    "name_ar": "فطر اللقاح",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 5,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s01_minor3_only_attack",
+      "name_ar": "نفخة لقاح",
+      "damage": 5,
+      "pattern": "short_cloud",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 1,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s01_minor4",
+    "stage_id": "s01",
+    "name_ar": "طائر البذور",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": true,
+    "attack": {
+      "id": "s01_minor4_only_attack",
+      "name_ar": "إسقاط بذرة",
+      "damage": 6,
+      "pattern": "drop_seed",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 1,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s02_minor1",
+    "stage_id": "s02",
+    "name_ar": "سحابة صغيرة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s02_minor1_only_attack",
+      "name_ar": "فقاعة نوم",
+      "damage": 5,
+      "pattern": "single",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 2,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s02_minor2",
+    "stage_id": "s02",
+    "name_ar": "حلزون النعاس",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 3,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s02_minor2_only_attack",
+      "name_ar": "أثر زلق",
+      "damage": 6,
+      "pattern": "ground_trail",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 2,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s02_minor3",
+    "stage_id": "s02",
+    "name_ar": "خنفساء الساعة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 5,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s02_minor3_only_attack",
+      "name_ar": "اندفاعة",
+      "damage": 8,
+      "pattern": "dash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 0.5,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 2,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s02_minor4",
+    "stage_id": "s02",
+    "name_ar": "فأر الوسادة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s02_minor4_only_attack",
+      "name_ar": "وثبة بالوسادة",
+      "damage": 8,
+      "pattern": "jump_slam",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 2,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s03_minor1",
+    "stage_id": "s03",
+    "name_ar": "يرقة الألوان",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s03_minor1_only_attack",
+      "name_ar": "قطرة طلاء",
+      "damage": 5,
+      "pattern": "single",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 3,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s03_minor2",
+    "stage_id": "s03",
+    "name_ar": "خنفساء التوت",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s03_minor2_only_attack",
+      "name_ar": "نطحة",
+      "damage": 8,
+      "pattern": "dash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 0.5,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 3,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s03_minor3",
+    "stage_id": "s03",
+    "name_ar": "زهرة الكرمة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 6,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s03_minor3_only_attack",
+      "name_ar": "تلويحة غصن",
+      "damage": 7,
+      "pattern": "ground_sweep",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 3,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s03_minor4",
+    "stage_id": "s03",
+    "name_ar": "خفاش الطلاء",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 8,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": true,
+    "attack": {
+      "id": "s03_minor4_only_attack",
+      "name_ar": "غبار ملوّن",
+      "damage": 6,
+      "pattern": "air_trail",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 3,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s04_minor1",
+    "stage_id": "s04",
+    "name_ar": "سلطعون الأصداف",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s04_minor1_only_attack",
+      "name_ar": "رشقة ماء",
+      "damage": 6,
+      "pattern": "short_splash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 4,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s04_minor2",
+    "stage_id": "s04",
+    "name_ar": "سمكة القطرة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s04_minor2_only_attack",
+      "name_ar": "بصقة ماء",
+      "damage": 5,
+      "pattern": "single",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 4,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s04_minor3",
+    "stage_id": "s04",
+    "name_ar": "سلحفاة الموج",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 5,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s04_minor3_only_attack",
+      "name_ar": "حلقة ماء",
+      "damage": 8,
+      "pattern": "ring",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 4,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s04_minor4",
+    "stage_id": "s04",
+    "name_ar": "قنديل الفقاعات",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s04_minor4_only_attack",
+      "name_ar": "فقاعة طافية",
+      "damage": 7,
+      "pattern": "slow_bubble",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s01-s04",
+      "row": 4,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s05_minor1",
+    "stage_id": "s05",
+    "name_ar": "كرة الثلج",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s05_minor1_only_attack",
+      "name_ar": "تدحرج ثلجي",
+      "damage": 8,
+      "pattern": "rolling_projectile",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 1,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s05_minor2",
+    "stage_id": "s05",
+    "name_ar": "قنفذ الخريف",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 6,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s05_minor2_only_attack",
+      "name_ar": "رمي ورقة",
+      "damage": 5,
+      "pattern": "single",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 1,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s05_minor3",
+    "stage_id": "s05",
+    "name_ar": "برعم الربيع",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s05_minor3_only_attack",
+      "name_ar": "نفخة بتلات",
+      "damage": 6,
+      "pattern": "short_cloud",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 1,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s05_minor4",
+    "stage_id": "s05",
+    "name_ar": "سحلية الصيف",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s05_minor4_only_attack",
+      "name_ar": "ركلة رمل",
+      "damage": 7,
+      "pattern": "short_splash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 1,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s06_minor1",
+    "stage_id": "s06",
+    "name_ar": "مشاغب الوسادة",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s06_minor1_only_attack",
+      "name_ar": "وثبة",
+      "damage": 8,
+      "pattern": "jump_slam",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 2,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s06_minor2",
+    "stage_id": "s06",
+    "name_ar": "دمية الجورب",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s06_minor2_only_attack",
+      "name_ar": "نفخة فقاعة",
+      "damage": 5,
+      "pattern": "slow_bubble",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 2,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s06_minor3",
+    "stage_id": "s06",
+    "name_ar": "عثّة اللحاف",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 6,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s06_minor3_only_attack",
+      "name_ar": "حلقة خيط",
+      "damage": 7,
+      "pattern": "ring",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 2,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s06_minor4",
+    "stage_id": "s06",
+    "name_ar": "مشاغب الهلال",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s06_minor4_only_attack",
+      "name_ar": "نجمة متدحرجة",
+      "damage": 6,
+      "pattern": "rolling_projectile",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 2,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s07_minor1",
+    "stage_id": "s07",
+    "name_ar": "دوامة الريح",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s07_minor1_only_attack",
+      "name_ar": "لفّة هواء",
+      "damage": 7,
+      "pattern": "ground_ring",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 3,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s07_minor2",
+    "stage_id": "s07",
+    "name_ar": "طائر الغيم",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 6,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": true,
+    "attack": {
+      "id": "s07_minor2_only_attack",
+      "name_ar": "إسقاط سحابة",
+      "damage": 6,
+      "pattern": "drop_seed",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 3,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s07_minor3",
+    "stage_id": "s07",
+    "name_ar": "حصاة الطحلب",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s07_minor3_only_attack",
+      "name_ar": "تدحرج قصير",
+      "damage": 8,
+      "pattern": "rolling_dash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 0.5,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 3,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s07_minor4",
+    "stage_id": "s07",
+    "name_ar": "ثعلب الضباب",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 8,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s07_minor4_only_attack",
+      "name_ar": "وثبة رياح",
+      "damage": 9,
+      "pattern": "jump_slam",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 3,
+      "column": 4,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s08_minor1",
+    "stage_id": "s08",
+    "name_ar": "الفانوس الصغير",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 2,
+    "move_speed": 75,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s08_minor1_only_attack",
+      "name_ar": "رشقة قصاصات",
+      "damage": 5,
+      "pattern": "short_splash",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 150,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 4,
+      "column": 1,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s08_minor2",
+    "stage_id": "s08",
+    "name_ar": "مشاغب الشرائط",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 4,
+    "move_speed": 87,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s08_minor2_only_attack",
+      "name_ar": "تلويحة شريط",
+      "damage": 7,
+      "pattern": "ground_sweep",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 165,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 4,
+      "column": 2,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s08_minor3",
+    "stage_id": "s08",
+    "name_ar": "عازف الطبل",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 6,
+    "move_speed": 99,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s08_minor3_only_attack",
+      "name_ar": "موجة صوت",
+      "damage": 8,
+      "pattern": "ring",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 180,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 4,
+      "column": 3,
+      "status": "concept_only"
+    }
+  },
+  {
+    "id": "s08_minor4",
+    "stage_id": "s08",
+    "name_ar": "البالون المشاغب",
+    "health": 10,
+    "contact_damage": 0,
+    "first_segment": 7,
+    "move_speed": 111,
+    "patrol_width": 180,
+    "airborne": false,
+    "attack": {
+      "id": "s08_minor4_only_attack",
+      "name_ar": "نفخة هواء",
+      "damage": 6,
+      "pattern": "short_cloud",
+      "telegraph_seconds": 1.2,
+      "active_seconds": 1.0,
+      "recovery_seconds": 2.2,
+      "max_range": 360,
+      "projectile_speed": 195,
+      "hit_once_per_attack_instance": true,
+      "destroy_on_hit": true
+    },
+    "art": {
+      "asset_id": "minor-roster-s05-s08",
+      "row": 4,
+      "column": 4,
+      "status": "concept_only"
+    }
+  }
+]
