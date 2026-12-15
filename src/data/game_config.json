@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "viewport": {
+    "logical_width": 1280,
+    "logical_height": 720,
+    "landscape": true,
+    "scale_mode": "contain_safe_ui_then_expand_world",
+    "safe_area_css_pixels_min": 16
+  },
+  "player": {
+    "health": 100,
+    "max_health_cap": 120,
+    "walk_speed": 265,
+    "base_jumps": 2,
+    "jump_velocity": 690,
+    "gravity": 1640,
+    "dream_gravity": 1250,
+    "fall_speed_cap": 900,
+    "coyote_seconds": 0.12,
+    "jump_buffer_seconds": 0.15,
+    "body_width": 42,
+    "body_height": 86,
+    "base_light_damage": 10,
+    "base_light_range": 200,
+    "base_light_cooldown": 0.85,
+    "hurt_invulnerability": 2,
+    "stomp_damage": 10
+  },
+  "combat": {
+    "contact_damage": 0,
+    "boss_telegraph": [
+      0.8,
+      1.2,
+      1.5,
+      2.5
+    ],
+    "boss_damage": [
+      5,
+      10,
+      15,
+      25
+    ],
+    "fall_damage": 5,
+    "max_simultaneous_minor_attackers": 2,
+    "minimum_strong_interval_seconds": 12,
+    "per_attack_instance_hit_once": true
+  },
+  "progression": {
+    "unlock_policy": "sequential_then_free_roam",
+    "required_story_tokens_per_stage": 3,
+    "coin_gate": false,
+    "time_limit": false,
+    "save_checkpoint_ordinals": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12
+    ]
+  },
+  "tuning_status": "initial_unplaytested_targets",
+  "runtime_assets_status": "concept_sheets_not_final_atlases"
+}

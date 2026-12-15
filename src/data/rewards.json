@@ -1,0 +1,108 @@
+[
+  {
+    "id": "s01_reward",
+    "name_ar": "مظلّة الأوراق",
+    "stage_id": "s01",
+    "effect": {
+      "kind": "glide",
+      "maximum_fall_speed": 250
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s01_m12"
+  },
+  {
+    "id": "s02_reward",
+    "name_ar": "جرس الندى",
+    "stage_id": "s02",
+    "effect": {
+      "kind": "pickup_radius",
+      "radius": 80
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s02_m12"
+  },
+  {
+    "id": "s03_reward",
+    "name_ar": "فرشاة لولو",
+    "stage_id": "s03",
+    "effect": {
+      "kind": "light_range",
+      "radius": 270
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s03_m12"
+  },
+  {
+    "id": "s04_reward",
+    "name_ar": "صدفة الغناء",
+    "stage_id": "s04",
+    "effect": {
+      "kind": "light_cooldown",
+      "cooldown_seconds": 0.55
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s04_m12"
+  },
+  {
+    "id": "s05_reward",
+    "name_ar": "تذكرة الفصول",
+    "stage_id": "s05",
+    "effect": {
+      "kind": "move_speed",
+      "walk_speed": 295
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s05_m12"
+  },
+  {
+    "id": "s06_reward",
+    "name_ar": "مصباح الأحلام",
+    "stage_id": "s06",
+    "effect": {
+      "kind": "hurt_invulnerability",
+      "duration_seconds": 3
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s06_m12"
+  },
+  {
+    "id": "s07_reward",
+    "name_ar": "جناحا نيلو",
+    "stage_id": "s07",
+    "effect": {
+      "kind": "extra_jump",
+      "total_jumps": 3,
+      "free_flight": "epilogue_and_designated_setpieces_only"
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s07_m12"
+  },
+  {
+    "id": "s08_reward",
+    "name_ar": "تاج الوادي",
+    "stage_id": "s08",
+    "effect": {
+      "kind": "completion",
+      "free_roam": true,
+      "cosmetic": "valley_crown"
+    },
+    "permanent": true,
+    "earned_on": "first_stage_complete",
+    "replay_duplicate_reward": false,
+    "tutorial_segment": "s08_m12"
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "id": "s08",
+  "ordinal": 8,
+  "name_ar": "مهرجان عودة الحياة",
+  "region_ar": "قرية الندى المزدهرة وطريق العودة",
+  "target_main_minutes": [
+    24,
+    30
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "إتمام المهرجان وفتح العودة إلى الجدة مع نيلو.",
+  "main_mechanic_ar": "تجميع القدرات في مسارات احتفالية ثم تحدي أخير اختياري الإعادة",
+  "entry_from": "s07",
+  "exit_to": "epilogue",
+  "boss_id": "s08_boss",
+  "minor_enemy_ids": [
+    "s08_minor1",
+    "s08_minor2",
+    "s08_minor3",
+    "s08_minor4"
+  ],
+  "reward_id": "s08_reward",
+  "required_story_tokens": [
+    "s08_token1",
+    "s08_token2",
+    "s08_token3"
+  ],
+  "segments": [
+    {
+      "id": "s08_m01",
+      "ordinal": 1,
+      "title_ar": "شجرة الحياة",
+      "layout_description_ar": "تعيد دِيم الثمار الخمس في مواضعها مع مشهد إزهار تفاعلي قصير.",
+      "gameplay_description_ar": "يمكن تدوير اختيار الثمار بين خمسة رموز كبيرة، دون مؤقت أو ترتيب يعاقب على الخطأ.",
+      "story_beat_ar": "اكتمال الثمار يعيد انتظام شجرة الوادي",
+      "dialogue_scene_id": "s08_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m02",
+      "ordinal": 2,
+      "title_ar": "شارع الزينة",
+      "layout_description_ar": "أسطح ملونة وحبال أعلام تشكل منصّات، مع ممر أرضي يتيح الاستراحة.",
+      "gameplay_description_ar": "الفانوس الصغير يقذف قصاصات. تساعد دِيم على تعليق زينة واحدة كي يفتح المسرح الصغير.",
+      "story_beat_ar": "الزينة تقود إلى آلة المهرجان التي تفتح طريق العودة",
+      "dialogue_scene_id": "s08_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s08_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m03",
+      "ordinal": 3,
+      "title_ar": "سوق الهدايا",
+      "layout_description_ar": "مسار قفز قصير بين أكشاك وهدايا متحركة ببطء على عربات.",
+      "gameplay_description_ar": "تستعيد دِيم شريط المهرجان الأول. فانوس حفظ، وفراولة مجانية من الخباز.",
+      "story_beat_ar": "الشريط الأول يصل جزءًا من زينة القنطرة",
+      "dialogue_scene_id": "s08_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s08_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m04",
+      "ordinal": 4,
+      "title_ar": "حديقة الشرائط",
+      "layout_description_ar": "أرجوحات ثابتة الإيقاع ومنصّات على شكل بكرات، مع بوابات ورد مرئية.",
+      "gameplay_description_ar": "مشاغب الشرائط يلوح مرة واحدة ثم يتراجع. مسار أعلى يجمع فيه نيلو ودِيم تذكارات إضافية.",
+      "story_beat_ar": "نيلو يساعد في بلوغ شرائط كانت مرتفعة",
+      "dialogue_scene_id": "s08_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s08_minor2"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m05",
+      "ordinal": 5,
+      "title_ar": "مسرح الأصدقاء",
+      "layout_description_ar": "ساحة آمنة تظهر فيها لولو وفلفل ومشمش وتوتة مع ألعاب قفز صغيرة اختيارية.",
+      "gameplay_description_ar": "تختار دِيم لعبة مصغرة أو تتابع المسار الرئيسي. فانوس حفظ ومقعد يسمح بإعادة أغنية الأصدقاء.",
+      "story_beat_ar": "الأصدقاء يردون المساعدة بألعاب وهدايا",
+      "dialogue_scene_id": "s08_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m06",
+      "ordinal": 6,
+      "title_ar": "قنطرة الطبول",
+      "layout_description_ar": "منصّات عريضة تتوهج بالتتابع مع الإيقاع، ولا تسقط عند الخطأ.",
+      "gameplay_description_ar": "عازف الطبل يطلق موجة صوت. تقفز دِيم فوقها وتجمع شريط المهرجان الثاني.",
+      "story_beat_ar": "الشريط الثاني يعيد إيقاع الطبول إلى الموكب",
+      "dialogue_scene_id": "s08_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s08_minor3"
+      ],
+      "story_token_id": "s08_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m07",
+      "ordinal": 7,
+      "title_ar": "ممر البالونات",
+      "layout_description_ar": "بالونات كبيرة مربوطة تعمل كمصاعد قصيرة، ومصاطب سحب ثابتة بينها.",
+      "gameplay_description_ar": "البالون المشاغب ينفخ الهواء مرة واحدة. فانوس حفظ عند الشرفة المرتفعة قبل النزول.",
+      "story_beat_ar": "مصاعد البالونات ترفع دِيم نحو الشريط الأخير",
+      "dialogue_scene_id": "s08_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s08_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m08",
+      "ordinal": 8,
+      "title_ar": "ساحة المواكب",
+      "layout_description_ar": "عرض جانبي بطيء لعربات مزينة، تقفز دِيم من سطح إلى آخر.",
+      "gameplay_description_ar": "تستخدم المظلة لتصل إلى عربة لولو ثم تقفز على جسر صغير. مسار صعب اختياري لجواهر إضافية.",
+      "story_beat_ar": "عربة لولو تحمل اللون اللازم لإنارة آلة العرض",
+      "dialogue_scene_id": "s08_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m09",
+      "ordinal": 9,
+      "title_ar": "قمة شجرة الفوانيس",
+      "layout_description_ar": "صعود على فروع مزهرة مضاءة نهارًا، مع أعشاش هدايا خلفية.",
+      "gameplay_description_ar": "تجد الشريط الثالث والفانوس الذي يفتح ساحة ختام المهرجان. نقطة حفظ وعلاج.",
+      "story_beat_ar": "الشريط الثالث يجهز الآلة لعرض النور",
+      "dialogue_scene_id": "s08_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s08_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m10",
+      "ordinal": 10,
+      "title_ar": "موكب الألوان الأخير",
+      "layout_description_ar": "مقطع يستعيد قفزة الفطر ومصعد السحابة ومظلة الريح في ثلاث مجموعات متتالية.",
+      "gameplay_description_ar": "تستخدم دِيم ما تعلمته مع مساحات استراحة واضحة. التصفيق يتدرج مع إتمام كل مجموعة.",
+      "story_beat_ar": "موكب الختام يجمع ما تعلمته دِيم في الرحلة",
+      "dialogue_scene_id": "s08_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m11",
+      "ordinal": 11,
+      "title_ar": "عرض مشاغب الفوانيس",
+      "layout_description_ar": "مسرح عريض بثلاث منصّات جانبية وممر أرضي واضح في وسطه.",
+      "gameplay_description_ar": "فانوس ومقوّيات. مواجهة احتفالية بهجمات الشرائط والصوت وقصاصة المهرجان القوية. لا تُعد نهاية القصة ناجحة إلا بعد إتمام التحدي أول مرة.",
+      "story_beat_ar": "مواجهة احتفالية تشعل الفوانيس وتثبت قنطرة العودة",
+      "dialogue_scene_id": "s08_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s08_m12",
+      "ordinal": 12,
+      "title_ar": "تاج الوادي والعودة",
+      "layout_description_ar": "تحتفل الشخصيات بدِيم ثم تعود مع نيلو إلى منزل الجدة عبر السور الأول.",
+      "gameplay_description_ar": "تحصل على تاج الوادي، ويُعرض لقاء الجدة ونيلو. تفتح خريطة استكشاف حر وإعادة المراحل واللعب المصغر، ثم تلميح بيضة المغامرة القادمة.",
+      "story_beat_ar": "تاج ومشهد لقاء الجدة ونيلو ونهاية كاملة مع تلميح البيضة",
+      "dialogue_scene_id": "s08_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s08_secret1",
+      "branch_segment": 4,
+      "description_ar": "مسار نيلو العلوي في المقطع ٤ يمنح شارة الطيران.",
+      "optional": true
+    },
+    {
+      "id": "s08_secret2",
+      "branch_segment": 5,
+      "description_ar": "الألعاب المصغرة في المقطع ٥ تكافئ ملصقات دون اشتراط رقم قياسي.",
+      "optional": true
+    },
+    {
+      "id": "s08_secret3",
+      "branch_segment": 8,
+      "description_ar": "العربة السرية في المقطع ٨ تكمل ألبوم الأصدقاء، دون حجب نهاية القصة.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "الوعد الذي عاد إلى البيت",
+    "text": "وضعت دِيم الثمار الخمس على الشجرة. صعد الضوء من الجذور إلى أطراف الأغصان، وبدأت الشمس تتحرك.\nصاح أرنب من بين الحشود «إذن هذا هو الصباح!».\nوبدأت الاستعدادات لمهرجان توقف قبل أن يكتمل. كانت آلة الفوانيس، التي تشبه تنينًا ورقيًا ممتلئ البطن، تنتظر شرائطها الثلاثة لتضيء القنطرة المؤدية إلى السور.\nأرادت دِيم العودة إلى الجدة فورًا، لكن الطريق لم يثبت بعد. ساعدت أصدقاءها في إكمال الموكب. علقت الزينة، وقفزت بين عربات الاحتفال، وأعادت الشرائط إلى الآلة. صار لكل مكان ساعدته دور في عودتها، من سلال الخباز إلى قارب مشمش وألوان لولو.\nوحين دارت آلة الفوانيس، انحنت لها بشريط ذهبي.\n«يا حاملة الزهرة! بقي عرض النور الأخير».\nكانت هذه مواجهة احتفالية متفقًا عليها. تلوح الشرائط وتدوي الطبول وتتناثر القصاصات، ودِيم تقفز بين أضوائها وترسل نورها إلى الفوانيس حتى تشتعل جميعًا.\nحملت آخر قصاصة تاج الوادي إلى يديها. وعلى القنطرة أهدى ورّوق لها رسمة صنعها سرًا طوال الرحلة. كانوا جميعًا فيها، حتى مشمش وطوقه.\nعادت دِيم إلى المنزل ونيلو يختبئ خلف كتفها.\n«جدّتي، هل يمكن أن يأتي صديق لتناول الشاي؟»\nالتفتت الجدة، وسقطت كرة الصوف من يدها.\nرفع نيلو الزهرة التي يعرفها الاثنان.\n«لقد جئتِ أخيرًا».\nفتحت الجدة ذراعيها. ووسط الضحك والدموع، قفز ورّوق داخل طبق البسكويت.\nوفي الحقيبة البنية، تحركت بيضة صغيرة لم يضعها أحد هناك.\n",
+    "question": "مَن وضع البيضة في الحقيبة؟ سؤال صغير لمغامرة لاحقة بعد اكتمال هذه الحكاية.",
+    "bridge": "تكتمل القصة بلقاء الجدة ونيلو. تُفتح إعادة المراحل والاستكشاف والألعاب المصغرة من خريطة الوادي."
+  },
+  "art_color": "#a37938"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "runtime_frames",
+    "description_ar": "إنتاج إطارات دِيم والرفاق والخصوم ومحاذاة pivot والشفافية",
+    "status": "design_references_ready; production_missing"
+  },
+  {
+    "id": "environment_layers",
+    "description_ar": "فصل طبقات العوالم وقطع التصادم والمنصّات",
+    "status": "design_references_ready; production_missing"
+  },
+  {
+    "id": "level_geometry",
+    "description_ar": "تأليف هندسة ٩٦ مقطعًا و٢٤ سرًا وفق المخطط",
+    "status": "layout_descriptions_ready; geometry_missing"
+  },
+  {
+    "id": "ui_runtime",
+    "description_ar": "تنفيذ الواجهات والأيقونات والمناطق الآمنة",
+    "status": "spec_and_icon_concepts_ready; implementation_missing"
+  },
+  {
+    "id": "combat_runtime",
+    "description_ar": "تنفيذ الحياة والخصوم والهجمات والمقوّيات",
+    "status": "numeric_data_ready; implementation_missing"
+  },
+  {
+    "id": "narrative_runtime",
+    "description_ar": "تسلسل المشاهد والحوارات والشروط",
+    "status": "script_and_ids_ready; implementation_missing"
+  },
+  {
+    "id": "voice",
+    "description_ar": "تسجيل جميع الجمل ومعالجة الصوت",
+    "status": "script_ready; recording_missing"
+  },
+  {
+    "id": "music",
+    "description_ar": "تأليف الموسيقى الأصلية والحلقات",
+    "status": "brief_ready; audio_missing"
+  },
+  {
+    "id": "sfx",
+    "description_ar": "إنتاج المؤثرات وربطها بأحداث الحركة",
+    "status": "manifest_ready; audio_missing"
+  },
+  {
+    "id": "qa",
+    "description_ar": "اختبارات أجهزة ومدة وتوازن مع اللاعبة",
+    "status": "acceptance_plan_ready; final_game_missing"
+  }
+]

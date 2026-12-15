@@ -1,0 +1,248 @@
+{
+  "id": "s05",
+  "ordinal": 5,
+  "name_ar": "رحلة الفصول الأربعة",
+  "region_ar": "قطار توتة",
+  "target_main_minutes": [
+    26,
+    32
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "إعادة وصل العربات وترتيب الفصول واسترداد ثمرة الفصول.",
+  "main_mechanic_ar": "قفز فوق عربات ووصلها وتغيير عناصر الفصل",
+  "entry_from": "s04",
+  "exit_to": "s06",
+  "boss_id": "s05_boss",
+  "minor_enemy_ids": [
+    "s05_minor1",
+    "s05_minor2",
+    "s05_minor3",
+    "s05_minor4"
+  ],
+  "reward_id": "s05_reward",
+  "required_story_tokens": [
+    "s05_token1",
+    "s05_token2",
+    "s05_token3"
+  ],
+  "segments": [
+    {
+      "id": "s05_m01",
+      "ordinal": 1,
+      "title_ar": "المحطة الخضراء",
+      "layout_description_ar": "رصيف آمن يتبعه سطح عربة ثابتة قبل بدء الحركة.",
+      "gameplay_description_ar": "توتة تشرح بالصور أربعة رموز للفصول. تظهر الأرضية تحت العربة شبكة إنقاذ تعيد دِيم إلى أقرب سطح.",
+      "story_beat_ar": "توتة تكشف أن وصلات القطار تعطلت مع اختلال الفصول",
+      "dialogue_scene_id": "s05_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m02",
+      "ordinal": 2,
+      "title_ar": "عربة الربيع",
+      "layout_description_ar": "أزهار تتحول إلى منصّات عند لمس مفتاح الربيع، وجسور بتلات تفتح ببطء.",
+      "gameplay_description_ar": "برعم الربيع يطلق نفخة بتلات واحدة. تساعد دِيم أرنبين على عبور نفس الجسر لتتعلم توقيته.",
+      "story_beat_ar": "تفتح زهرات الربيع طريق أول عربة",
+      "dialogue_scene_id": "s05_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s05_minor3"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m03",
+      "ordinal": 3,
+      "title_ar": "وصلة الربيع",
+      "layout_description_ar": "داخل عربة قصيرة بدرج جانبي وصندوق يمكن دفعه أسفل مقبض كبير.",
+      "gameplay_description_ar": "تشد دِيم الوصلة الأولى ويثبت جزء من القطار. فانوس حفظ يعلّق على نهاية العربة.",
+      "story_beat_ar": "الوصلة الأولى تمنع انفصال الذيل",
+      "dialogue_scene_id": "s05_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s05_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m04",
+      "ordinal": 4,
+      "title_ar": "سقف الصيف",
+      "layout_description_ar": "سطح عربة طويل مع مظلات متحركة وبطيخ ضخم يشكل منصّات.",
+      "gameplay_description_ar": "سحلية الصيف تركل الرمل أمامها. تتوقف دِيم خلف صندوق ثم تقفز بعد الهجمة، مع مسار علوي سري.",
+      "story_beat_ar": "فوضى الصيف تظهر أثر فقدان تنظيم الفصول",
+      "dialogue_scene_id": "s05_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s05_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m05",
+      "ordinal": 5,
+      "title_ar": "صالون الفصول",
+      "layout_description_ar": "مقصورة آمنة ذات نوافذ كبيرة تري العربة التالية، ومدخلان واضحان للأعلى والأسفل.",
+      "gameplay_description_ar": "تبدل دِيم رمز الصيف إلى الخريف لتمد شجرة جسرًا نحو العربة التالية. فانوس حفظ.",
+      "story_beat_ar": "تبديل الرمز يمد الشجرة بدل انتظار طريق غائب",
+      "dialogue_scene_id": "s05_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m06",
+      "ordinal": 6,
+      "title_ar": "عربة الخريف",
+      "layout_description_ar": "أوراق كبيرة تهبط ببطء، وقفزات قصيرة بين أغصان تتحرك حركة دورية.",
+      "gameplay_description_ar": "قنفذ الخريف يرمي ورقة واحدة. تستعيد دِيم الوصلة الثانية بعد المرور بثلاث منصّات آمنة.",
+      "story_beat_ar": "الوصلة الثانية تثبت عربتي الخريف والصيف",
+      "dialogue_scene_id": "s05_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s05_minor2"
+      ],
+      "story_token_id": "s05_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m07",
+      "ordinal": 7,
+      "title_ar": "سطح الشتاء",
+      "layout_description_ar": "سطح عربة ثلجي، يسبقه جزء قصير يشرح الانزلاق مع حواجز توقف.",
+      "gameplay_description_ar": "كرة الثلج تدحرج كرة صغيرة. يوجد ممر خشبي جاف بديل وفانوس حفظ في المنتصف.",
+      "story_beat_ar": "ثلج الشتاء يمنع الوصول إلى لوحة القيادة",
+      "dialogue_scene_id": "s05_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s05_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m08",
+      "ordinal": 8,
+      "title_ar": "ممر العجلات",
+      "layout_description_ar": "داخل عربة فيها ترس كبير بطيء ومصعد صندوق يوصل إلى السقف.",
+      "gameplay_description_ar": "تغلق دِيم صمام بخار ثم تقفز عبر ألواح الترس. البخار يتوقف بإشارة واضحة قبل كل عبور.",
+      "story_beat_ar": "إيقاف البخار يفتح طريق العربة الأمامية",
+      "dialogue_scene_id": "s05_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m09",
+      "ordinal": 9,
+      "title_ar": "لوحة توتة",
+      "layout_description_ar": "مقصورة بها الرموز الأربعة وصور تبيّن ترتيب الربيع والصيف والخريف والشتاء.",
+      "gameplay_description_ar": "ترتب دِيم أربع بطاقات دون مؤقت، فتستعيد الوصلة الثالثة. فانوس حفظ ومفتاح يفتح سطح القاطرة.",
+      "story_beat_ar": "الوصلة الثالثة تسمح بإعادة ترتيب العربات",
+      "dialogue_scene_id": "s05_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s05_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m10",
+      "ordinal": 10,
+      "title_ar": "قفزات القنطرة",
+      "layout_description_ar": "تنفصل ثلاث فجوات بين العربات، وبينها أسطح طويلة للاستعداد.",
+      "gameplay_description_ar": "القطار يبطئ تلقائيًا عند كل فجوة. تقفز دِيم أو تستخدم المظلة، ثم يصل القطار إلى ميدان جليدي.",
+      "story_beat_ar": "في هزة القنطرة تنفتح عربة الأمتعة وتظهر صورة الجدة",
+      "dialogue_scene_id": "s05_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m11",
+      "ordinal": 11,
+      "title_ar": "ميدان ملك الصقيع",
+      "layout_description_ar": "أرض جافة وسط الثلج، وثلاث منصّات عريضة تسمح بتجنب الانزلاق والكرة.",
+      "gameplay_description_ar": "فانوس وعلاج ودرع. تهرب دِيم من أثر الكرة الكبيرة إلى المنصّة المعلنة، ثم تنزل لإطلاق النور أثناء راحته.",
+      "story_beat_ar": "تاج ملك الصقيع يحتجز ثمرة الفصول",
+      "dialogue_scene_id": "s05_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s05_m12",
+      "ordinal": 12,
+      "title_ar": "الوعد في الصورة",
+      "layout_description_ar": "تدخل دِيم عربة ذكريات فيها صورة الجدة الصغيرة ونيلو.",
+      "gameplay_description_ar": "تحصل على ثمرة الفصول وتذكرة تزيد سرعة الجري، مع تجربة قصيرة على رصيف خالٍ من المخاطر.",
+      "story_beat_ar": "نغمة الصدفة والصورة القديمة تفتحان مسار الأحلام",
+      "dialogue_scene_id": "s05_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s05_secret1",
+      "branch_segment": 4,
+      "description_ar": "المظلة العالية في المقطع ٤ تخفي زهرة قوة دائمة.",
+      "optional": true
+    },
+    {
+      "id": "s05_secret2",
+      "branch_segment": 7,
+      "description_ar": "ممر الخدمة أسفل المقطع ٧ يضم هدية تجميلية لحقيبة دِيم.",
+      "optional": true
+    },
+    {
+      "id": "s05_secret3",
+      "branch_segment": 9,
+      "description_ar": "صندوق الأمتعة في المقطع ٩ يضم صفحة من دفتر الجدة ولا يمنع التقدم.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "القطار الذي نسي وجهته",
+    "text": "وصل القطار بالربيع في عربة، والصيف في أخرى، بينما تساقط ثلج الشتاء على صندوق بطيخ. أطلّت توتة من نافذة القاطرة، تمسك قبعتها بيد ومقودًا أكبر منها بالأخرى.\n«أهلًا! هل تحبان السفر؟ ممتاز، لأن الفرامل لا تحبّه اليوم!»\nكانت ثمرة الفصول محبوسة داخل تاج ملك الصقيع، وقد جمّد ملكه وصلات القطار خوفًا من رحيل الشتاء. قطعت العاصفة الوصلات الثلاث، وصار ترتيب العربات يتبدل كلما عبر القطار نفقًا.\nتنقلت دِيم بين الربيع والخريف والشتاء. فتحت الزهرات لتصبح جسورًا، وقفزت فوق البطيخ، وأعادت وصل العربات الواحدة تلو الأخرى. وتولت توتة إبطاء القطار كلما اقتربت فجوة كبيرة.\nفي عربة الأمتعة، عثرت دِيم على صندوق انفتح بفعل اهتزاز القطار. تطايرت منه صورة والتقطها ورّوق قبل سقوطها تحت العجلات.\nطفلة تضحك بجوار نيلو.\nوفي شعر الطفلة زهرة بلون الخوخ.\nعرفتها دِيم فورًا. لقد رأت هذه الابتسامة في ألبوم منزلها.\n«جدّتي؟!»\nمال القطار عند القنطرة، واضطرت دِيم إلى وضع الصورة في حقيبتها والركض إلى القاطرة. هناك أوقف ملك الصقيع الطريق بكرته الثلجية العملاقة. وبعد المواجهة، ذابت عقدة الغبار عن تاجه وعادت الثمرة إلى النور.\nعند تشغيل لوحة الفصول، أضاءت الصورة من داخل الحقيبة. قالت توتة إن الورق يحمل أثر حلم قديم، وإن القطار يستطيع بلوغ مدينة الأحلام إذا سمع نغمة الطريق.\nرفعت دِيم صدفة الحوت إلى أذنها.\n",
+    "question": "لماذا لم تخبر الجدة دِيم عن نيلو؟ وهل يظهر الحلم ما حدث لهما؟",
+    "bridge": "تعزف دِيم نغمة الصدفة، وتمد ثمرة الفصول مسارًا إلى محطة الأحلام. الصورة هي دليل الباب المطلوب هناك."
+  },
+  "art_color": "#a36e38"
+}

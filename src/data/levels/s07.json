@@ -1,0 +1,248 @@
+{
+  "id": "s07",
+  "ordinal": 7,
+  "name_ar": "قلب العاصفة",
+  "region_ar": "جبل الغيوم",
+  "target_main_minutes": [
+    28,
+    35
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "الوصول إلى نيلو وتبديد العاصفة واسترداد ثمرة النور.",
+  "main_mechanic_ar": "صعود وجسور هوائية وتعاون الرفاق ومظلّة فوق الرياح",
+  "entry_from": "s06",
+  "exit_to": "s08",
+  "boss_id": "s07_boss",
+  "minor_enemy_ids": [
+    "s07_minor1",
+    "s07_minor2",
+    "s07_minor3",
+    "s07_minor4"
+  ],
+  "reward_id": "s07_reward",
+  "required_story_tokens": [
+    "s07_token1",
+    "s07_token2",
+    "s07_token3"
+  ],
+  "segments": [
+    {
+      "id": "s07_m01",
+      "ordinal": 1,
+      "title_ar": "سفح الغيوم",
+      "layout_description_ar": "منحدر صخري بدرجات قصيرة وسياج جذور، مع رؤية واضحة للقمة في الخلف.",
+      "gameplay_description_ar": "ورّوق يوضح اتجاه الريح بسهم من أوراق ثابت عند مدخل كل مجموعة قفز.",
+      "story_beat_ar": "المصباح يضيء العلامات القديمة التي يعرفها نيلو",
+      "dialogue_scene_id": "s07_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m02",
+      "ordinal": 2,
+      "title_ar": "سلم الصخور",
+      "layout_description_ar": "منصّات صخرية عريضة ترتفع تدريجيًا، وبينها فجوات صغيرة لا تحركها الريح.",
+      "gameplay_description_ar": "حصاة الطحلب تنفذ تدحرجًا قصيرًا ثم تستريح. تعبر دِيم بعد الاستراحة أو تقفز فوقها.",
+      "story_beat_ar": "الجبل يختبر توقيت القفز قبل دخول الريح",
+      "dialogue_scene_id": "s07_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s07_minor3"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m03",
+      "ordinal": 3,
+      "title_ar": "محطة فلفل",
+      "layout_description_ar": "فلفل يحمل دِيم فوق حافة واحدة، ثم تقفز بنفسها إلى جسر قريب.",
+      "gameplay_description_ar": "تحصل على منارة الريح الأولى بعد تفعيل طاحونة صغيرة. فانوس حفظ وبستان علاج.",
+      "story_beat_ar": "المنارة الأولى توجه قارب مشمش إلى دِيم",
+      "dialogue_scene_id": "s07_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s07_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m04",
+      "ordinal": 4,
+      "title_ar": "ممر تيارات الريح",
+      "layout_description_ar": "ثلاث فتحات هواء ترتفع دوريًا، وتتخللها صخور استراحة لا تتأثر بالهواء.",
+      "gameplay_description_ar": "دوامة الريح تهاجم بلفة واحدة. تستعمل دِيم المظلة داخل تيار مناسب بعد رؤية سهمه.",
+      "story_beat_ar": "المظلة تعبر تيارًا لا يعبره القفز وحده",
+      "dialogue_scene_id": "s07_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s07_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m05",
+      "ordinal": 5,
+      "title_ar": "رصيف مشمش المعلّق",
+      "layout_description_ar": "قارب مشمش يعبر فجوة كبيرة ثم يثبت عند ثلاث محطات صخرية.",
+      "gameplay_description_ar": "تظل الحركة ذاتية التحكم على الرصيف. فانوس حفظ قبل النزول إلى مسار السحاب.",
+      "story_beat_ar": "مشمش يصل استجابة للمنارة وينقل الأصدقاء",
+      "dialogue_scene_id": "s07_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m06",
+      "ordinal": 6,
+      "title_ar": "أعشاش الغيم",
+      "layout_description_ar": "صعود على فروع وصخور، مع أسقف صخرية تتيح الاحتماء.",
+      "gameplay_description_ar": "طائر الغيم يسقط سحابة واحدة من موضع محدد. تصل دِيم إلى المنارة الثانية خلف العش.",
+      "story_beat_ar": "المنارة الثانية تمنح لولو موضعًا لمد قوسها",
+      "dialogue_scene_id": "s07_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s07_minor2"
+      ],
+      "story_token_id": "s07_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m07",
+      "ordinal": 7,
+      "title_ar": "قوس لولو",
+      "layout_description_ar": "جسر ملون ينمو على أجزاء ثابتة، ثم شرفتان مرتفعتان.",
+      "gameplay_description_ar": "تضغط دِيم مفاتيح ألوان بسيطة لمد الجزء التالي. فانوس حفظ في شرفة الوسط ومسار تذكارات جانبي.",
+      "story_beat_ar": "ألوان لولو تعيد جسرًا قطعته العاصفة",
+      "dialogue_scene_id": "s07_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m08",
+      "ordinal": 8,
+      "title_ar": "ممر الضباب",
+      "layout_description_ar": "الضباب خلف المنصّات، بينما تبقى حوافها مضاءة بمصباح دِيم.",
+      "gameplay_description_ar": "ثعلب الضباب يقفز بهجمة رياح واحدة ثم يتوقف. تختلف منصة مواجهته عن منصة الهبوط الآمن.",
+      "story_beat_ar": "المصباح يكشف حواف طريق ضبابي كان غائبًا",
+      "dialogue_scene_id": "s07_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s07_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m09",
+      "ordinal": 9,
+      "title_ar": "قطار فوق السحاب",
+      "layout_description_ar": "تصل توتة بعربة ثابتة قرب صخرة أخيرة، ثم جسر قصير إلى نقطة التجمع.",
+      "gameplay_description_ar": "تنشط دِيم المنارة الثالثة، فيضيء طريق القمة. فانوس حفظ وحوار دعم قصير من الأصدقاء.",
+      "story_beat_ar": "المنارة الثالثة تجمع مساعدات الأصدقاء عند القمة",
+      "dialogue_scene_id": "s07_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s07_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m10",
+      "ordinal": 10,
+      "title_ar": "اندفاعة العاصفة",
+      "layout_description_ar": "ثلاثة مقاطع قصيرة تنهار منصّاتها خلف دِيم بعد تأخير واضح، بينها جزر ثابتة.",
+      "gameplay_description_ar": "الفراشات الذهبية تحدد القفزات. تسبق الكاميرا دِيم قليلًا وتبطئ حركة المنصّات إذا تكرر التعثر.",
+      "story_beat_ar": "العاصفة تخطف الصورة فتطاردها دِيم",
+      "dialogue_scene_id": "s07_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m11",
+      "ordinal": 11,
+      "title_ar": "قلب العاصفة",
+      "layout_description_ar": "ثلاث صخور آمنة تبقى في مكانها، مع ساحة منخفضة واسعة وإضاءة توضح عين الإعصار.",
+      "gameplay_description_ar": "فانوس ومقوّيات. تبعد دِيم الضباب بالنور، وتلجأ إلى الصخرة المعلنة في الهجمة القوية. لا تؤذي نيلو، ويظهر عداد تبديد العاصفة.",
+      "story_beat_ar": "تُبدد عقد الريح ويُتاح الوصول إلى نيلو والصورة",
+      "dialogue_scene_id": "s07_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s07_m12",
+      "ordinal": 12,
+      "title_ar": "الزهرة والوعد",
+      "layout_description_ar": "تهدأ الريح ويظهر نيلو الصغير، ثم تضع دِيم زهرتها بين جناحيه.",
+      "gameplay_description_ar": "تحصل على ثمرة النور وجناحي نيلو. تجربة طيران قصيرة موجهة بين ثلاث سحب، ثم عودة إلى القرية.",
+      "story_beat_ar": "صدق الزهرة يعيد ثمرة النور وطريق الهبوط",
+      "dialogue_scene_id": "s07_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s07_secret1",
+      "branch_segment": 4,
+      "description_ar": "كهف جانبي في المقطع ٤ يحوي ريشة ذهبية لتزيين الحقيبة.",
+      "optional": true
+    },
+    {
+      "id": "s07_secret2",
+      "branch_segment": 7,
+      "description_ar": "شرفة القوس في المقطع ٧ تحوي آخر جزء من تميمة الحياة.",
+      "optional": true
+    },
+    {
+      "id": "s07_secret3",
+      "branch_segment": 9,
+      "description_ar": "ركن الأصدقاء في المقطع ٩ يجمع تذكارات المساعدات الأربع في ألبوم واحد.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "إلى قلب الريح",
+    "text": "كان الجبل يلمع من بعيد، لكن كلما اقتربت دِيم، بدا الطريق كأنه يبتعد. كانت العاصفة تقطع الجسور وتدور بالصخور، بينما تتوهج ثمرة النور في أعلاها.\nأرشدها ورّوق إلى ثلاث منارات قديمة. إذا أعادوا إضاءتها، أمكن لأصدقائهم رؤية الطريق والوصول إليهم.\nقاد فلفل القفزة الأولى. وعندما أضاءت المنارة، ظهر قارب مشمش بين الغيوم. كان البحار يضع طوق النجاة فوق قبعته.\n«احتياط بحري».\nمدّت لولو قوسها إلى الصخور التالية، ووصلت توتة بآخر عربة من القطار. بدأت الأضواء الثلاثة ترسم خطًا واضحًا إلى القمة، وصار ورّوق يلمع كأنه ورقة من الشمس.\nثم ظهر نيلو.\nرأى الزهرة والصورة، فتوقف خفق جناحيه لحظة.\n«هل… أعادتها إليّ؟»\nكادت دِيم تجيب، لكن العاصفة سحبته إلى الداخل وانتزعت الصورة من يدها. اندفعت وراءها عبر الصخور التي تتفكك، فيما ثبت الأصدقاء الجسور ما استطاعوا.\nفي قلب الريح، لم تعد ترى سوى نجمة نيلو الزرقاء تومض وتختفي. قفزت فوق موجات الهواء وأطلقت النور على عقد الغبار، حتى ظهر الطريق إلى العين الهادئة للإعصار.\nهناك كان نيلو صغيرًا، يحتضن ثمرة النور.\nجلست دِيم قربه ومدت له الصورة.\n«إنها جدّتي. ما زالت تحتفظ بزهرتك».\nنظر إلى شعرها، ثم إلى الصورة. ارتجفت أذناه الطويلتان.\n«ظننتها نسيت».\n«هل تريد أن نسألها معًا؟»\nفتح جناحيه ببطء، وانفكت العاصفة إلى فراشات ذهبية.\n",
+    "question": "هل تفتح العودة الباب للجدة ونيلو بعد كل هذه السنوات؟",
+    "bridge": "تضيء الثمرة الخامسة طريق الهبوط. يحمل نيلو دِيم إلى شجرة الوادي، حيث ينتظر الجميع بدء المهرجان."
+  },
+  "art_color": "#496778"
+}

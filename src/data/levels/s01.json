@@ -1,0 +1,248 @@
+{
+  "id": "s01",
+  "ordinal": 1,
+  "name_ar": "الورقة التي ضحكت",
+  "region_ar": "المنزل وبستان السور",
+  "target_main_minutes": [
+    20,
+    25
+  ],
+  "target_optional_minutes": [
+    5,
+    10
+  ],
+  "goal_ar": "فتح طريق قرية الندى بعد إيقاظ جذور الشجرة.",
+  "main_mechanic_ar": "تعلّم القفز المزدوج والفطر القافز والمنصّات المتحرّكة",
+  "entry_from": "home",
+  "exit_to": "s02",
+  "boss_id": "s01_boss",
+  "minor_enemy_ids": [
+    "s01_minor1",
+    "s01_minor2",
+    "s01_minor3",
+    "s01_minor4"
+  ],
+  "reward_id": "s01_reward",
+  "required_story_tokens": [
+    "s01_token1",
+    "s01_token2",
+    "s01_token3"
+  ],
+  "segments": [
+    {
+      "id": "s01_m01",
+      "ordinal": 1,
+      "title_ar": "سور البداية",
+      "layout_description_ar": "مسار حجري آمن بمحاذاة المنزل، بدرجتين قصيرتين وأرجوحة يمكن التوقف عندها.",
+      "gameplay_description_ar": "تلتقط دِيم الورقة في مشهد تفاعلي، ثم تمشي وتقفز وراء ورّوق. أول زهرات ترسم قوس القفزة.",
+      "story_beat_ar": "الزهرة توقظ الورقة؛ أول دليل إلى الوادي",
+      "dialogue_scene_id": "s01_m01",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m02",
+      "ordinal": 2,
+      "title_ar": "حديقة البذور",
+      "layout_description_ar": "ثلاث شرفات ترابية تتدرج إلى أعلى، ومسار سفلي يعيد الطفلة إذا أخطأت القفزة.",
+      "gameplay_description_ar": "جندي البلوط وحده يعلن رميته قبل تنفيذها. تقفز دِيم فوق كرة الأوراق أو تستخدم النور.",
+      "story_beat_ar": "مخلوقات البستان تحمي البذور التي بعثرتها العاصفة",
+      "dialogue_scene_id": "s01_m02",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s01_minor1"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m03",
+      "ordinal": 3,
+      "title_ar": "طاحونة الريح الصغيرة",
+      "layout_description_ar": "مصعد خشبي بطيء يمر بين نافذتين، ومفتاح على شرفة واضحة.",
+      "gameplay_description_ar": "تضغط دِيم زرًا كبيرًا فتتحرك الطاحونة، ثم تلتقط بذرة الفجر الأولى. فانوس حفظ وفراولة عند الخروج.",
+      "story_beat_ar": "بذرة أولى تعيد نبض أحد جذور الباب",
+      "dialogue_scene_id": "s01_m03",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s01_token1",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m04",
+      "ordinal": 4,
+      "title_ar": "سقف الحظيرة",
+      "layout_description_ar": "قفزات أفقية على القرميد، تتخللها فجوتان بقاع عشبي قابل للخروج.",
+      "gameplay_description_ar": "قنفذ الأغصان يتدحرج على سطح مستقيم. مسار علوي اختياري يقود إلى ريشة النسيم وجوهرة.",
+      "story_beat_ar": "ارتفاع الحظيرة يتيح رؤية الساقية الجافة",
+      "dialogue_scene_id": "s01_m04",
+      "checkpoint": false,
+      "first_enemy_ids": [
+        "s01_minor2"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m05",
+      "ordinal": 5,
+      "title_ar": "كهف الفطر",
+      "layout_description_ar": "هبوط إلى غرفة جذرية تتفرع إلى ثلاث منصّات فطر متفاوتة الارتفاع.",
+      "gameplay_description_ar": "تتعلم دِيم القفز المزدوج للوصول إلى الحافة، ويظهر فطر اللقاح بهجمة واحدة بطيئة. فانوس حفظ.",
+      "story_beat_ar": "الفطر نما قرب جذور فقدت ماءها",
+      "dialogue_scene_id": "s01_m05",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s01_minor3"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m06",
+      "ordinal": 6,
+      "title_ar": "مجرى الساقية",
+      "layout_description_ar": "جذوع عائمة تتحرك أفقيًا فوق ماء ضحل، مع حجر ثابت بين كل جذعين.",
+      "gameplay_description_ar": "تضبط دِيم توقيت قفزتين ثم ترفع بوابة الماء بعجلة واحدة، وتجد بذرة الفجر الثانية.",
+      "story_beat_ar": "إعادة الماء تكشف البذرة الثانية",
+      "dialogue_scene_id": "s01_m06",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": "s01_token2",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m07",
+      "ordinal": 7,
+      "title_ar": "جذع البلوط المجوّف",
+      "layout_description_ar": "برج قصير من الداخل، تصعد فيه دِيم على فروع ملتفة حول فتحة مضاءة.",
+      "gameplay_description_ar": "طائر البذور يطير في دورة ثابتة ويسقط بذرة واحدة. منصة استراحة وفانوس في المنتصف.",
+      "story_beat_ar": "ارتفاع الجذع يكشف اتجاه نور البذرة الأخيرة",
+      "dialogue_scene_id": "s01_m07",
+      "checkpoint": true,
+      "first_enemy_ids": [
+        "s01_minor4"
+      ],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m08",
+      "ordinal": 8,
+      "title_ar": "جسر القرع",
+      "layout_description_ar": "صناديق قرع كبيرة متباعدة، ورافعة تحول ثمرة ضخمة إلى جسر.",
+      "gameplay_description_ar": "تدفع دِيم صندوقًا إلى موضعه لتصل إلى الرافعة. تختار مسارًا علويًا أصعب للحصول على درع الزهرة.",
+      "story_beat_ar": "جسر القرع يتجاوز حافة قطعتها الجذور",
+      "dialogue_scene_id": "s01_m08",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m09",
+      "ordinal": 9,
+      "title_ar": "ممر الجذور المتشابكة",
+      "layout_description_ar": "ثلاثة أقواس جذور منخفضة، بينها منصّات آمنة واسعة.",
+      "gameplay_description_ar": "تستخدم دِيم القفز والنور بعد رؤية كل هجمة سابقًا. تحصل على بذرة الفجر الثالثة وفانوس حفظ.",
+      "story_beat_ar": "عودة البذرة الثالثة توقظ الحارس المحاصر بالغبار",
+      "dialogue_scene_id": "s01_m09",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": "s01_token3",
+      "kind": "platforming",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m10",
+      "ordinal": 10,
+      "title_ar": "عودة نحو الشجرة",
+      "layout_description_ar": "مطاردة قصيرة بورقة عملاقة تدفع الهواء خلف دِيم، وجسور جذور تنفتح بالتتابع.",
+      "gameplay_description_ar": "علامة ورّوق تسبق الفجوة التالية. عند التعثر تُعاد دِيم إلى بداية هذا المقطع القصير، ثم تدخل ردهة الأمان.",
+      "story_beat_ar": "الحارس المضطرب يحرك الجذور، فتسبقها دِيم إلى جذعه",
+      "dialogue_scene_id": "s01_m10",
+      "checkpoint": false,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "setpiece",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m11",
+      "ordinal": 11,
+      "title_ar": "ساحة حارس الجذور",
+      "layout_description_ar": "أرضية عريضة مع جزيرتين مرتفعتين، وفانوس وفراولة ودرع قبل الباب.",
+      "gameplay_description_ar": "تضع دِيم البذور الثلاث. يتعلم اللاعب تجنب موجة الأوراق بالقفز والاحتماء بين أعمدة الجذور، ثم يرسل النور في فترات الراحة.",
+      "story_beat_ar": "نور الزهرة يكشف عقدة الغبار ويسمح بالمرور",
+      "dialogue_scene_id": "s01_m11",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "boss",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    },
+    {
+      "id": "s01_m12",
+      "ordinal": 12,
+      "title_ar": "بوابة الوادي",
+      "layout_description_ar": "تتفتح الشجرة ويظهر سلّم مضيء تحت السور، مع منصة نهاية واضحة.",
+      "gameplay_description_ar": "تحصل دِيم على مظلّة الأوراق وتجرب الهبوط البطيء في نزلة قصيرة آمنة، ثم يفتح مدخل قرية الندى.",
+      "story_beat_ar": "هدية الحارس تتيح الهبوط إلى القرية",
+      "dialogue_scene_id": "s01_m12",
+      "checkpoint": true,
+      "first_enemy_ids": [],
+      "story_token_id": null,
+      "kind": "reward",
+      "collision_geometry_status": "to_be_authored_from_this_layout",
+      "mandatory_pickup_count": 0
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s01_secret1",
+      "branch_segment": 4,
+      "description_ar": "علّية الحظيرة عند المقطع ٤، عودة من مزلاق قصير إلى بداية المقطع ٥.",
+      "optional": true
+    },
+    {
+      "id": "s01_secret2",
+      "branch_segment": 7,
+      "description_ar": "جيب داخل الجذع عند المقطع ٧ يحتوي أول جزء من تميمة اللوتس، ويعود إلى المسار نفسه.",
+      "optional": true
+    },
+    {
+      "id": "s01_secret3",
+      "branch_segment": 6,
+      "description_ar": "مخبأ خلف شلال الساقية يُفتح من الجهة الأخرى ويمنح صورة تذكارية.",
+      "optional": true
+    }
+  ],
+  "story": {
+    "title": "الباب الذي يحرسه الجذع",
+    "text": "لم ينفتح الممر تحت الشجرة كما توقع ورّوق. بدلًا من ذلك، خرجت جذور غليظة من التراب، وارتفع خلفها وجه خشبي عابس.\n«ارجعا. الطريق إلى الوادي مغلق».\nهمس ورّوق بأن هذا حارس الجذور، وأن عاصفة جاءت من جبل الغيوم أربكت الوادي وقطعت طريقه إلى البيت. وحين حاول إظهار شجاعته أمام الحارس، خبّأ رأسه خلف الزهرة.\nكانت ثلاث بذور مضيئة قد تطايرت من قلب الجذع، وتوقفت الساقية عن سقي جذوره. اقترحت دِيم إعادتها، لكن الجذع هزّ أغصانه، فاندفعت أوراقه خلفهما.\nهرب الاثنان إلى الحديقة، ومنها بدأت رحلة فوق الحظيرة وداخل الفطر وعلى جذوع الساقية. وحين رأى ورّوق قنفذ الأغصان يتدحرج أمامهما، حاول تقليده فانتهى عالقًا في شجيرة.\nاستعادت دِيم البذور، وأعادت الماء إلى الشجرة. إلا أن الغبار البنفسجي التف حول الحارس، واندفعت جذوره من جديد. قفزت بين أعمدتها، وأطلقت نور زهرتها كلما انكشفت عقدة الغبار على صدره.\nتفتحت زهرة فوق رأسه. نظر إلى دِيم طويلًا ثم انحنى.\n«هذه الزهرة… أعرف من كان يحملها».\nوقبل أن تسأله، فتح جذعه ممرًا يتردد فيه رنين جرس بعيد. مدّ لها مظلّة من أوراقه، ثم حذّرها «الغبار يربك من يلمسه. تذكّري ذلك».\nمن أسفل الدرج جاء صوت يقول «هل حان الصباح أخيرًا؟».\n",
+    "question": "كيف يعرف الحارس زهرة الجدة؟ ولماذا لا يأتي الصباح في الوادي؟",
+    "bridge": "مظلّة الحارس تحمل دِيم إلى ساحة قرية الندى، ويقود رنين الجرس إلى العم بندق."
+  },
+  "art_color": "#517740"
+}

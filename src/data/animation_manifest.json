@@ -1,0 +1,3206 @@
+[
+  {
+    "entity_id": "deem",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "walk",
+    "target_frames": 8,
+    "target_fps": 10,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "run",
+    "target_frames": 8,
+    "target_fps": 10,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "jump_start",
+    "target_frames": 3,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "jump_air",
+    "target_frames": 2,
+    "target_fps": 8,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "fall",
+    "target_frames": 2,
+    "target_fps": 8,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "land",
+    "target_frames": 3,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "light",
+    "target_frames": 5,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "hurt",
+    "target_frames": 3,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "interact",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "glide",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "deem",
+    "clip": "celebrate",
+    "target_frames": 5,
+    "target_fps": 8,
+    "loop": false,
+    "status": "requires_production_frames",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor1",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor2",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor3",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "telegraph",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "attack",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "recover",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "hit",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_minor4",
+    "clip": "resolve",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s01_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s02_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s03_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s04_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s05_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s06_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s07_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "loop": true,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "hit",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "resolve",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack1_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack1_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack1_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack2_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack2_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack2_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack3_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack3_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack3_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack4_telegraph",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack4_active",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "s08_boss",
+    "clip": "attack4_recover",
+    "target_frames": 6,
+    "target_fps": 8,
+    "loop": false,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "warrouq",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "warrouq",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "warrouq",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "warrouq",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "nilo",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "nilo",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "nilo",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "nilo",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "lulu",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "lulu",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "lulu",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "lulu",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "folfol",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "folfol",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "folfol",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "folfol",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "mishmish",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "mishmish",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "mishmish",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "mishmish",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "toota",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "toota",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "toota",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "toota",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "noasa",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "noasa",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "noasa",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "noasa",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "bundoq",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "bundoq",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "bundoq",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "bundoq",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "grandmother",
+    "clip": "idle",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "grandmother",
+    "clip": "move",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "grandmother",
+    "clip": "talk",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  },
+  {
+    "entity_id": "grandmother",
+    "clip": "special_action",
+    "target_frames": 4,
+    "target_fps": 8,
+    "status": "concept_only",
+    "pivot": "bottom_center"
+  }
+]
